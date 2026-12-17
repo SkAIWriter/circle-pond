@@ -1,0 +1,175 @@
+{
+  "id": "14895cb6-7021-4f16-a6df-be6352dda500",
+  "status": "committed",
+  "createdAt": "2026-12-04T16:16:06.107Z",
+  "updatedAt": "2026-12-04T17:36:47.114Z",
+  "baseVersion": 6,
+  "intents": [
+    {
+      "id": "f3dac017",
+      "source": "image",
+      "summary": "Use picture 2 for “No turtle on the log, just a big juicy worm wiggling in the shadows at the very end.”",
+      "detail": "The author chose a different attempt for a picture already in the draft. Nothing in the text changes.",
+      "verbatim": [],
+      "path": "output/v0006/draft/section-06.md",
+      "authorRef": "author/images/2026-12-04T16-16-06-107Z-no-turtle-on-the-log-just-a-big-juicy-wo.md",
+      "createdAt": "2026-12-04T16:16:06.108Z",
+      "dropped": false,
+      "webSources": [],
+      "imagesOnly": true
+    },
+    {
+      "id": "89c01f01",
+      "source": "image",
+      "summary": "Use picture 4 for “Flip's right fin has a ragged edge, and Flirt looks at her own small right fin.”",
+      "detail": "The author chose a different attempt for a picture already in the draft. Nothing in the text changes.",
+      "verbatim": [],
+      "path": "output/v0006/draft/section-08.md",
+      "authorRef": "author/images/2026-12-04T16-24-01-408Z-flip-s-right-fin-has-a-ragged-edge-and-f.md",
+      "createdAt": "2026-12-04T16:24:01.410Z",
+      "dropped": false,
+      "webSources": [],
+      "imagesOnly": true
+    },
+    {
+      "id": "eb7d39cf",
+      "source": "image",
+      "summary": "Use picture 2 for “The turtle digs a side loop, the elders bunch up to stop him, and Jack pushes to the front.”",
+      "detail": "The author chose a different attempt for a picture already in the draft. Nothing in the text changes.",
+      "verbatim": [],
+      "path": "output/v0006/draft/section-10.md",
+      "authorRef": "author/images/2026-12-04T16-26-43-405Z-the-turtle-digs-a-side-loop-the-elders-b.md",
+      "createdAt": "2026-12-04T16:26:43.406Z",
+      "dropped": false,
+      "webSources": [],
+      "imagesOnly": true
+    }
+  ],
+  "comments": [],
+  "proposal": {
+    "createdAt": "2026-12-04T17:31:59.772Z",
+    "summary": "Pictures only, so no model was called. New or changed: “No turtle on the log, just a big juicy worm wiggling in the shadows at the very end.” (picture 2), “Flip's right fin has a ragged edge, and Flirt looks at her own small right fin.” (picture 4), “The turtle digs a side loop, the elders bunch up to stop him, and Jack pushes to the front.” (picture 2).",
+    "fileChanges": [],
+    "findings": [],
+    "questions": [],
+    "decisions": [],
+    "proposedFixes": [],
+    "ensembles": [],
+    "sauceFromDraft": [],
+    "runPath": "assistant/runs/2026-12-04T17-31-59-669Z-14895cb6",
+    "earlierRuns": [],
+    "authorShare": [],
+    "intentIds": [
+      "f3dac017",
+      "89c01f01",
+      "eb7d39cf"
+    ],
+    "webSources": [],
+    "benchmarkRefs": [],
+    "images": [
+      {
+        "id": "pond-from-above-29ea",
+        "caption": "From up high, Circle Pond looks like a donut, and a little fish flies right over the sleepy turtle's log.",
+        "attempt": 1,
+        "source": "assistant/images/pond-from-above-29ea/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "rowdy-little-koi-90c5",
+        "caption": "The little fish jump and splash, and the grown-ups swim one way only, meeting face to face.",
+        "attempt": 1,
+        "source": "assistant/images/rowdy-little-koi-90c5/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "elders-judge-fins-9bcf",
+        "caption": "On Fin day the elders float in a row and look at a young fish's fins.",
+        "attempt": 1,
+        "source": "assistant/images/elders-judge-fins-9bcf/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "flip-squirts-turtle-1b81",
+        "caption": "Squirt! Flip gets the sleepy old turtle right between the eyes.",
+        "attempt": 1,
+        "source": "assistant/images/flip-squirts-turtle-1b81/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "flip-flirt-practice-72c7",
+        "caption": "Flip and Flirt practice their Fin day flips, until Big Jack pushes right between them.",
+        "attempt": 1,
+        "source": "assistant/images/flip-flirt-practice-72c7/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "worm-at-log-end-453e",
+        "caption": "No turtle on the log, just a big juicy worm wiggling in the shadows at the very end.",
+        "attempt": 2,
+        "source": "assistant/images/worm-at-log-end-453e/a2.jpg",
+        "changed": true
+      },
+      {
+        "id": "raccoon-claw-e1e9",
+        "caption": "That was not a worm. That was a raccoon's claw!",
+        "attempt": 1,
+        "source": "assistant/images/raccoon-claw-e1e9/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "torn-fin-at-rock-9aa6",
+        "caption": "Flip's right fin has a ragged edge, and Flirt looks at her own small right fin.",
+        "attempt": 4,
+        "source": "assistant/images/torn-fin-at-rock-9aa6/a4.jpg",
+        "changed": true
+      },
+      {
+        "id": "fin-day-pairing-b67e",
+        "caption": "Jack and Flirt meet nose to nose. All Flip can see of Flirt is her tail.",
+        "attempt": 1,
+        "source": "assistant/images/fin-day-pairing-b67e/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "turtle-digs-loop-20eb",
+        "caption": "The turtle digs a side loop, the elders bunch up to stop him, and Jack pushes to the front.",
+        "attempt": 2,
+        "source": "assistant/images/turtle-digs-loop-20eb/a2.jpg",
+        "changed": true
+      },
+      {
+        "id": "loop-opens-32cb",
+        "caption": "The loop is open! Fish go in coming and come out going, and Flip goes around on a fin and a half.",
+        "attempt": 1,
+        "source": "assistant/images/loop-opens-32cb/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "flood-newcomers-d7b1",
+        "caption": "After the big rain the ponds join up, and a stripy newcomer looks Flip right in the eye.",
+        "attempt": 1,
+        "source": "assistant/images/flood-newcomers-d7b1/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "flirt-catfish-4e83",
+        "caption": "Flirt calls Flip down to the catfish, and their whiskers tickle his belly.",
+        "attempt": 1,
+        "source": "assistant/images/flirt-catfish-4e83/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "pond-now-4fc8",
+        "caption": "A little fish splashes the old turtle right on the nose, and the turtle just sits back and grins.",
+        "attempt": 1,
+        "source": "assistant/images/pond-now-4fc8/a1.jpg",
+        "changed": false
+      }
+    ],
+    "plannedImages": [],
+    "plannedImagesUsd": 0,
+    "plannedImagesModel": ""
+  },
+  "stale": false,
+  "committedVersion": 7
+}

@@ -1,0 +1,22 @@
+# Relationships
+
+- Flip and Flirt are friends who really want to be paired with each other. {story · author · planned · fact}
+- Flip and Flirt always have such a good time together, and they want to stay that way forever. {story · author · committed · fact}
+- Flip's being named a coming fish would let Flip and Flirt swim happily ever after together. {belief:flip · author · planned · fact}
+- Flip secretly wishes his fins were something else so he could be with Flirt. Flirt knows he is sad and always cheers him up. {story · author · committed · fact}
+- Jack likes Flirt too. {story · author · committed · fact}
+- Jack calls Flip "squirt" and pushes between Flip and Flirt. {story · ai · committed · fact}
+- When Jack compliments Flirt's flips, she looks at Flip, not knowing what to say. {story · author · committed · fact}
+- Because Flip and Flirt are both made going fish on Fin Day, they cannot be paired. Jack becomes Flirt's pair instead. {story · author · planned · fact}
+- After Fin Day, swimming the same way, Flip can see Jack's face but only Flirt's tail. {story · ai · committed · fact}
+- When Jack meets Flirt nose to nose on Fin Day, her tail is not moving. {story · author · committed · fact}
+- Years later, Flirt is still friends with Flip but lives in a school of catfish. {story · author · committed · fact}
+- Flip teases the turtle by squirting water at him, and he copies the turtle's way of snatching bugs off the log. {story · author · planned · fact}
+- The turtle cares about Flip: he asks after his fin, tells him he saw the raccoon, and digs the loop because it is not fair that Flip can't play with Flirt. He knows Flirt as "that one you call Flirt." {story · author · committed · fact}
+- Years later, the turtle sometimes winks at Flip, for old times. {story · author · committed · fact}
+- Flip helps other little fish. For example, he shows them how to snatch bugs. {story · ai · committed · fact}
+- Jack saved an elder from a raccoon, and the elders call him a hero. {story · author · committed · fact}
+- Jack sides with the turtle against the elders over the digging of the loop. {story · author · planned · fact}
+- Others picked on Jack, and that is why he was a bully. {story · author · planned · fact}
+- In the big new world, Jack swims off with a tadpole who wants to hear his story. {story · ai · committed · fact}
+- The old fish disapprove of Flip, and Flip does not care what they think. {story · author · planned · fact}

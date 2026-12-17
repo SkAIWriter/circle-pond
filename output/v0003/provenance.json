@@ -1,0 +1,523 @@
+{
+  "format": 1,
+  "version": 3,
+  "committedAt": "2026-12-03T02:03:38.890Z",
+  "changeSetId": "103f757a-6f44-445a-a27a-d11f07fd57ae",
+  "baseVersion": 2,
+  "previous": {
+    "version": 2,
+    "sha256": "5e50226495f8ecebf90796bdb61b10a0a509a2b18af227a84e4fd3fed3a0e999"
+  },
+  "reconstructed": false,
+  "human": {
+    "inputs": [
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-02T23-27-47-624Z-section-01.md",
+        "sha256": "e928e2c9dc0ba8827a866bbc27e1833a7cc41fba8dbeb4891f3b4591729621dd",
+        "at": "2026-12-02T23:27:47.626Z",
+        "summary": "Direct edit to the draft: section-01.md",
+        "intentIds": [
+          "73a66151"
+        ],
+        "path": "output/v0002/draft/section-01.md",
+        "verbatimWords": 0
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-02T23-28-08-795Z-section-03.md",
+        "sha256": "c101b3151564f4198d17ca385bc240000d507f58f672d874670f73413272cf4f",
+        "at": "2026-12-02T23:28:08.798Z",
+        "summary": "Direct edit to the draft: section-03.md",
+        "intentIds": [
+          "4cdfa93a"
+        ],
+        "path": "output/v0002/draft/section-03.md",
+        "verbatimWords": 0
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-02T23-44-38-674Z-section-02.md",
+        "sha256": "870db4d21b149640d9e754e1f506688a1b6342501a94b12cb2ece2e9467f8962",
+        "at": "2026-12-02T23:44:38.679Z",
+        "summary": "Direct edit to the draft: section-02.md",
+        "intentIds": [
+          "a4c3c99e"
+        ],
+        "path": "output/v0002/draft/section-02.md",
+        "verbatimWords": 9
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-03T01-10-49-887Z-section-05.md",
+        "sha256": "7a8eece160b692d03e9880491f24dbdc4da4ac4a2d294d01fa4b12f9726d6302",
+        "at": "2026-12-03T01:10:49.889Z",
+        "summary": "Direct edit to the draft: section-05.md",
+        "intentIds": [
+          "2ed7ad31"
+        ],
+        "path": "output/v0002/draft/section-05.md",
+        "verbatimWords": 5
+      }
+    ],
+    "dropped": [],
+    "keptExact": [],
+    "delegations": "# Standing authorizations\n\nWhat the Producer may decide on its own during a merge run, without asking.\nEverything it decides is still only a proposal: you review and approve every\nchange-set before it is committed.\n\nWrite one rule per line. The Producer adds rules here only when you tell it to.\n\n- Make the book the right length to tell the story: the Producer decides the word count and number of sections/spreads.\n",
+    "decisionsAccepted": [
+      "Carried the spelling \"doughnut\" into section 14 and recorded it in style.md.",
+      "Left the caption on images/pond-from-above-29ea saying \"donut\": picture lines are never altered, and you kept that caption in your own edit.",
+      "Left map.md's \"donut-shaped\" as it is, since that is your original sauce wording.",
+      "Replaced the AI-written culture fact about looking face to face \"not at the tail\" with your line \"so when they meet they can look at each other,\" and updated the tail motif in style.md to match.",
+      "Recorded \"never both\" and \"Circle Pond is beautiful and fun!\" (as an opinion) as committed facts.",
+      "Recorded that Jack won the raccoon fight and is already a hero, in jack.md and timeline.md.",
+      "Removed \"stays to watch her\" from jack.md and timeline.md, because you cut those lines. \"Jack has his eye on Flirt\" stays planned.",
+      "Kept your wording in sections 1, 2, 3 and 5 exactly as typed: double spaces, \"little guys,\" the fragment \"And swam the coming way already,\" and the shorter section 5 ending.",
+      "Section 5 ending on \"Nice flips, Flirt\" is a fine, quieter page-turn. No change.",
+      "Section 2 no longer says outright that little fish turn any which way, but \"Little fish can still turn around\" covers it. No change."
+    ],
+    "acceptedAt": "2026-12-03T02:03:38.890Z"
+  },
+  "ai": {
+    "calls": [
+      {
+        "agent": "continuity",
+        "purpose": "sauce-update",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "drafter",
+        "purpose": "draft",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "voice",
+        "purpose": "check",
+        "model": "openai/gpt-6.2-sol",
+        "calls": 1
+      },
+      {
+        "agent": "audience",
+        "purpose": "check",
+        "model": "gemini/gemini-4-hydrogen",
+        "calls": 1
+      },
+      {
+        "agent": "continuity",
+        "purpose": "check",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "continuity",
+        "purpose": "sauce-catchup",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "fact-checker",
+        "purpose": "plan",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "fact-checker",
+        "purpose": "verify",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "producer",
+        "purpose": "merge-summary",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      }
+    ],
+    "ensembles": []
+  },
+  "sources": {
+    "web": [
+      {
+        "url": "https://soiltesting.tamu.edu/soiltesting/wp-content/uploads/sites/13/2023/05/SCS-2013-02.pdf",
+        "title": "tamu.edu",
+        "query": "fish stirring up sediment pond turbidity",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/improve-your-property/habitat-management/pond-and-stream-management/ponds-water-quality/clearing",
+        "title": "mo.gov",
+        "query": "fish stirring up sediment pond turbidity",
+        "use": "consulted"
+      },
+      {
+        "url": "https://srac.msstate.edu/pdfs/Fact%20Sheets/460%20Control%20of%20Clay%20Turbidity%20in%20Ponds.pdf",
+        "title": "msstate.edu",
+        "query": "fish stirring up sediment pond turbidity",
+        "use": "cited"
+      },
+      {
+        "url": "https://uapb.edu/academics/safhs/department-of-aquaculture-fisheries/pond-management/muddy-water/",
+        "title": "uapb.edu",
+        "query": "fish stirring up sediment pond turbidity",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/sites/default/files/2020-06/4886.pdf",
+        "title": "mo.gov",
+        "query": "bottom-feeding fish cause muddy water visibility",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.southamptontownny.gov/DocumentCenter/View/17929/Mill-Pond-Water-Quality-Application----Presentation",
+        "title": "southamptontownny.gov",
+        "query": "bottom-feeding fish cause muddy water visibility",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/carp-suckers",
+        "title": "michigan.gov",
+        "query": "bottom-feeding fish cause muddy water visibility",
+        "use": "consulted"
+      },
+      {
+        "url": "https://extension.psu.edu/pond-and-lake-wildlife-northern-water-snakes",
+        "title": "psu.edu",
+        "query": "water snakes ponds swimming behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.clemson.edu/extension/water/stormwater-ponds/problem-solving/nuisance-wildlife/snakes.html",
+        "title": "clemson.edu",
+        "query": "water snakes ponds swimming behavior",
+        "use": "cited"
+      },
+      {
+        "url": "https://ourjourneywestward.com/water-snakes-nature-study/",
+        "title": "ourjourneywestward.com",
+        "query": "water snakes ponds swimming behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.biokids.umich.edu/critters/Nerodia_sipedon/",
+        "title": "umich.edu",
+        "query": "water snakes ponds swimming behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13096984/",
+        "title": "nih.gov",
+        "query": "do snakes swim in ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12940559/",
+        "title": "nih.gov",
+        "query": "do snakes swim in ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39476761/",
+        "title": "nih.gov",
+        "query": "do snakes swim in ponds",
+        "use": "consulted"
+      }
+    ],
+    "uploads": []
+  },
+  "files": [
+    {
+      "path": "draft/section-01.md",
+      "sha256": "87f311943dc0426d6a2b1933985c6435d6c988bdf1e2ccbb543f93572f4d4f1e",
+      "words": 176,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-02.md",
+      "sha256": "aac515040227eca0eebe2d933f755ea360ebf7d26e7428abf965f2006e48b7b1",
+      "words": 214,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-03.md",
+      "sha256": "62b7d2ca95fd2f2e5742cc5409949c8ac6bd1444fcf689d4ab670c66aafb0f3f",
+      "words": 188,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-04.md",
+      "sha256": "b18f623c6896a403c4ebb8735d2a834de51fc225c7f6e437bb7d0c8a4b577b46",
+      "words": 190,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-05.md",
+      "sha256": "739dd1797716e23a3335ca12ff444586ed6e6c2b618c4d738558cff5dc4e5bb7",
+      "words": 174,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-06.md",
+      "sha256": "e2ad12330812dd7b5f157cabde7ced36fd7fb93852437457d77302b883d09e59",
+      "words": 187,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-07.md",
+      "sha256": "9342f097b62f4f8631a377391ac79c2291ba3dcff03ea5385ded39288952c258",
+      "words": 115,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-08.md",
+      "sha256": "1ef4aee9579b145630f069b459ec85fcd74684baab35e48778cc4606181d4dbb",
+      "words": 182,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-09.md",
+      "sha256": "6e8c08e2bc0eff2ba8a2ce21d975f6058e8cc8e8555ebea08e219be3e29c3132",
+      "words": 186,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-10.md",
+      "sha256": "9f63c1dda349932bbce97dad5e30a70f68cb026f2f98c93cfd9ff93953662c62",
+      "words": 198,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-11.md",
+      "sha256": "b9c10ceb9834a301811ae4365dcd22f4768e4719769e17dc493720a47efd1163",
+      "words": 193,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-12.md",
+      "sha256": "8d637be43c6b98aa651fae51ff66dabcbdb7db7c638afad1c79def5a3faaf036",
+      "words": 189,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-13.md",
+      "sha256": "7703c9b421c1816002b1245656e2e29dd32a7ae997c2074ef0c15ad1fb6bea42",
+      "words": 180,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-14.md",
+      "sha256": "e885cdf0f32f17b24346d48f5d88e46337bbe3712c6719077e50b4578113e938",
+      "words": 188,
+      "changed": true,
+      "intentIds": [
+        "73a66151"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 13
+    },
+    {
+      "path": "sauce/art.md",
+      "sha256": "44c787e5db0f4459d116ad0b6d603d2d0f84459f5adecb8b868ee99a24474f1a",
+      "words": 307,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/elders.md",
+      "sha256": "9274430bc1dc565f795c03f25d5bcd29afb3057123021544ffd902253b82c312",
+      "words": 328,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/flip.md",
+      "sha256": "f4e3c077720722e307b7208c4a8c50eddbe296ab81a5665ed0ae1ba957b50c5f",
+      "words": 631,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/flirt.md",
+      "sha256": "7bc2281806ef15ec9b44635b5bb3e641acd6e2fe342fc1ebc7d243ab1b0377e9",
+      "words": 250,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/jack.md",
+      "sha256": "c6d3fdc55300bfe057df99d1fe233044842923f7cb7515e05b98c95b007e878a",
+      "words": 366,
+      "changed": true,
+      "intentIds": [
+        "2ed7ad31"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/others.md",
+      "sha256": "e36bff5be15edb4009c06d87049a6420f80f59306ad4350f1f107904db3500ee",
+      "words": 147,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/turtle.md",
+      "sha256": "89286dba35c00e9eb4ee3f8335ee37d67422cb2a2ae9b49b6f6ac6a62b924bfb",
+      "words": 287,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/creatures.md",
+      "sha256": "3aa52a3f1b125af4f6af3c7076314eb4ed01861d007fbd27bbee9f635a2559c6",
+      "words": 246,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/culture.md",
+      "sha256": "4d3a7bae3fa058b71c345a50bfb6ed7624db04347ae2357cd2dbe1b41e424374",
+      "words": 736,
+      "changed": true,
+      "intentIds": [
+        "a4c3c99e"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/genre.md",
+      "sha256": "13b4cd2026759c55b1baf7e5bcad263715b520f87e4c4a041e6c7d924e23a681",
+      "words": 1023,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/map.md",
+      "sha256": "3b7699018802f357be8783ed4f4d0d6e04a8890b5e9ff9f3beee50f1e3603ad0",
+      "words": 347,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/physics.md",
+      "sha256": "dec6a8fc8f7120509f5b3fccda084918e828aeea2a170d37504e5aca056c6707",
+      "words": 202,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/plot.md",
+      "sha256": "da4369ed498cc5dd93ca55c3b7bf7f7203aaa3124ebb52bfc101b9efdcdff42d",
+      "words": 328,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/relationships.md",
+      "sha256": "d58966edb384d9b41f2482ff69226ed72bad494b47e2b4e45f889facbeaea65f",
+      "words": 282,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/style.md",
+      "sha256": "df95f32e391f8288f7e0205953758b585d3b8e37837f15ff560b35ca2d27b896",
+      "words": 231,
+      "changed": true,
+      "intentIds": [
+        "73a66151",
+        "a4c3c99e"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/timeline.md",
+      "sha256": "1b4f86acab50a27b85cfd0970d30b134ea64c60046fb35910ff674df692a4232",
+      "words": 1005,
+      "changed": true,
+      "intentIds": [
+        "2ed7ad31"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    }
+  ],
+  "runPath": "assistant/runs/2026-12-03T01-28-19-940Z-103f757a",
+  "traceId": "85d9947435e12908140354b8372fcac9"
+}

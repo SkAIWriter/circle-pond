@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Grandstander:ital,wght@0,600;0,800;1,500&display=block');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,500;0,700;1,500&display=block');
+
+/* Font stacks: the Google faces first, then rounded system faces so any fallback stays soft and playful. */
+:root {
+  --display-face: 'Grandstander', 'Arial Rounded MT Bold', 'Varela Round', 'Quicksand', 'Trebuchet MS', sans-serif;
+  --text-face: 'Nunito', 'Arial Rounded MT Bold', 'Varela Round', 'Quicksand', 'Trebuchet MS', sans-serif;
+}
+
+.cover .art { object-position: center center; }
+
+/* ---------- FRONT ---------- */
+.front {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.22in 0.18in 0.28in;
+  text-align: center;
+}
+
+.front .title {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 12pt 12pt 2pt;
+  font-family: var(--display-face);
+  font-weight: 800;
+  font-size: 46pt;
+  line-height: 1.05;
+  letter-spacing: 0.5pt;
+  color: #2f4a1f;
+  background: rgba(255, 250, 236, 0.82);
+  border-radius: 14pt 14pt 0 0;
+  text-shadow: 0 1pt 0 rgba(255,255,255,0.7);
+  --fit-min: 30pt;
+}
+
+.front .subtitle {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 2pt 12pt 12pt;
+  font-family: var(--display-face);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 17pt;
+  line-height: 1.2;
+  color: #b4521e;
+  background: rgba(255, 250, 236, 0.82);
+  border-radius: 0 0 14pt 14pt;
+  --fit-min: 12pt;
+}
+
+/* Only when no subtitle follows, round the title band fully */
+.front .title:not(:has(+ .subtitle)) { border-radius: 14pt; padding-bottom: 12pt; }
+
+/* Push the author to the bottom */
+.front .subtitle + .author,
+.front .title + .author { margin-top: auto; }
+
+.front .author {
+  margin: 0;
+  padding: 6pt 18pt;
+  font-family: var(--text-face);
+  font-weight: 700;
+  font-size: 19pt;
+  letter-spacing: 1.5pt;
+  color: #2f4a1f;
+  background: rgba(255, 250, 236, 0.8);
+  border-radius: 20pt;
+  max-width: 100%;
+  box-sizing: border-box;
+  --fit-min: 13pt;
+}
+
+/* ---------- BACK ---------- */
+.back {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 0.45in 0.3in 0.3in;
+}
+
+.back .back-text {
+  box-sizing: border-box;
+  width: 88%;
+  margin-inline: auto;
+  max-height: 4.6in;
+  padding: 14pt 16pt;
+  background: rgba(255, 250, 236, 0.72);
+  border-radius: 12pt;
+  font-family: var(--text-face);
+  font-weight: 500;
+  font-size: 14pt;
+  line-height: 1.45;
+  color: #2e3a24;
+  text-shadow: 0 0 3pt rgba(255, 252, 240, 0.9);
+  --fit-min: 10pt;
+}
+
+.back .back-text p { margin: 0 0 9pt; text-wrap: pretty; }
+.back .back-text p:first-child {
+  font-family: var(--display-face);
+  font-weight: 600;
+  font-size: 1.15em;
+  color: #2f4a1f;
+}
+.back .back-text p:last-child {
+  margin-bottom: 0;
+  font-style: italic;
+  font-weight: 700;
+  color: #b4521e;
+  text-wrap: balance;
+}
+
+/* ---------- SPINE ---------- */
+.spine .spine-text { display: none; }

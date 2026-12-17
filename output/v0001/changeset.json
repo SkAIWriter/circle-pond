@@ -1,0 +1,1961 @@
+{
+  "id": "2b8cd176-cab9-422c-bf70-d350b8818236",
+  "status": "committed",
+  "createdAt": "2026-12-02T16:20:44.502Z",
+  "updatedAt": "2026-12-02T21:20:44.119Z",
+  "baseVersion": 0,
+  "intents": [
+    {
+      "id": "2bbea316",
+      "source": "chat",
+      "summary": "Setting: Circle Pond, a donut-shaped pond around a big island with a big old tree, home of the predators",
+      "detail": "The story is about some fish (the author thinks they look like Koi) that live in a pond that is mostly round, with a BIG island in the middle taking up most of the water, so it is kind of a donut-shaped pond. It's called Circle Pond. There's a big old tree on the island. That's where the predators live: the raccoons and kingfishers. There's a sleepy old turtle on a log. The ring of water is narrow, too narrow for the very oldest, biggest fish to turn around.",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T16-20-08-211Z-its-about-some-fish-i-m-thinking-they-l.md",
+      "createdAt": "2026-12-02T16:20:44.503Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "b97749a6",
+      "source": "chat",
+      "summary": "The fish of Circle Pond: young fish play freely, adults swim one way only, as 'coming' or 'going' fish paired face to face",
+      "detail": "There are some young fish and lots of adult fish; a few adults are old. The fish grow larger their whole lives, so the oldest ones are the biggest. The young fish swim around any which way they want. They play a lot, jumping out of the water and splashing. They get rowdy. They make fun of the sleepy turtle. The adult fish swim only in one direction around the pond. The very oldest ones can't even turn around because the pond is too narrow, so they can only move forward. The adult fish partner up in couples with a fish that goes in the opposite direction, because otherwise they could never look face to face at their partner. One direction is called 'coming' and the other is called 'going'. Every coming fish is paired up with a going fish, and that's the way it's always been. The predators are after the young fish; the adults are too big and too smart. The adults look over the little guys when they are sleeping. They move rocks around so the little guys can get worms. They teach the youngsters and give them advice, unless the little guys act bad. Then the youngsters are in trouble!",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T16-20-08-211Z-its-about-some-fish-i-m-thinking-they-l.md",
+      "createdAt": "2026-12-02T16:20:44.503Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "7e94817a",
+      "source": "chat",
+      "summary": "Fin day: the elders judge each young fish's fins and decide its direction for life",
+      "detail": "Fin day is a special day when the oldest fish get together and look at each of the young fish that have come of age. They decide which way that fish will swim for the rest of its life. Until that day, young fish can turn around, jump and play. After that day they have to stick to the rules and be either a coming fish or a going one, not both and never changing direction. Some young fish are legitimately getting too large by Fin day, so Fin day is just their last chance to turn around. It's a celebration: they flip around a few times, then settle in one direction with a mate that goes the other way. But lots of them are still small enough to turn around, and in fact many adults are small enough to turn around for a long time after they have been Finned. They just are not allowed to, because the old fish set the rules. The elders decide by looking at the young fish's fins. Most fish's fins are about the same size, but the elders say they can tell which is bigger, and that's how they decide. (The author has not said which bigger fin maps to which direction, beyond what follows from Flirt: a smaller right fin means 'going'.)",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T16-20-08-211Z-its-about-some-fish-i-m-thinking-they-l.md",
+      "createdAt": "2026-12-02T16:20:44.503Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "bbd9fe1e",
+      "source": "chat",
+      "summary": "Main characters: Flip (bold, smart, identical fins), his friend Flirt (a sure 'going' fish), and Jack the one-finned bully",
+      "detail": "Flip is a young fish and the special one (name 'Flip' is provisional: 'call him Flip for now'). He's super bold. He's always squirting water at the turtle and jumping over the log. He likes to spin around in circles making waves and blocking traffic. He's fun, super smart and friendly. The old fish don't like that. He makes a lot of noise and stirs up mud, then lurks in the mud and waits for an old fish to come by and surprise! Flip does not care what they think, and he knows enough to stay safe without them. He sleeps under a rock that's just the right size. He learned to snatch bugs right off the log like the turtle does. He's already learned everything he can from the old fish. He's just waiting to be named a coming fish so he can be a grown-up paired with Flirt for good. Flip's fins are identical. Flirt is Flip's friend (she). She has one right fin that is smaller, so she's for sure a 'going' fish. Flip and Flirt are super excited: their Fin day is coming up and they have been practicing for the big moment. They really want to be paired to each other, so they both really want Flip to be a 'coming' fish so they can swim happily ever after. They are super nervous. Jack is another young fish. He's a bully who does not have a left fin because he fought off a raccoon and lost it. He's big and he's been acting like a 'coming' fish already. Everybody knows he'll be a coming fish on Fin day. And he has his eye on Flirt too.",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T16-20-08-211Z-its-about-some-fish-i-m-thinking-they-l.md",
+      "createdAt": "2026-12-02T16:20:44.503Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "e2091169",
+      "source": "chat",
+      "summary": "Plot: the day before Fin day, a raccoon fakes a worm and bites off half of Flip's right fin",
+      "detail": "The day before Fin day, Flip wakes up hungry. He heads over to the log, but the turtle is not there. That's weird, but he shrugs it off. He's distracted by the big juicy worm that's wiggling right at the end of the log. He goes for it. But it's not a worm: it's a raccoon using his claw to fake a wiggly worm. At the last minute Flip sees the deception, but it's almost too late. He dives down hard, but CHOMP, the raccoon gets a big bite before Flip gets away. Ouch! After he gets over the panic, and the joy of not having been caught, Flip realizes he's now missing half of his right fin. The author's story stops here; what happens next (Fin day) has not been decided yet.",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T16-20-08-211Z-its-about-some-fish-i-m-thinking-they-l.md",
+      "createdAt": "2026-12-02T16:20:44.503Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "f7109a39",
+      "source": "chat",
+      "summary": "Format profile: children's book",
+      "detail": "Record what this target format is in sauce (e.g. genre.md), so every agent writes to it. Researched profile:\n\n- \"Children's book\" covers several distinct formats, each tied to a reader age band and its own length conventions: board books (ages 0–3), picture books (ages 3–8), early or beginning readers (ages 5–8), chapter books (ages 6–10) and middle grade (ages 8–12). {real · web:https://blog.chapter.pub/children-s-book-page-count-standards/ · planned · fact}\n- The target age band sets the book's vocabulary, plot complexity, format and word-count limits, so it is chosen first. {real · web:https://scholars.direct/Articles/how-to-publish-a-childrens-book/childrens-book-age-groups-and-word-count/ · planned · fact}\n- For readers under 8, the formats that fit are the picture book (ages 3–8) and the early or beginning reader (ages 5–8). {real · web:https://writeforkids.online/childrens-book-word-counts-by-age-group/ · planned · fact}\n- Board books (ages 0–3) have durable cardboard pages, typically 8–20 pages and up to about 100–200 words, focused on simple concepts, first words or routines. {real · web:https://emmawaltonhamilton.com/blog/understanding-the-childrens-book-market-age-categories-and-genres/ · planned · fact}\n- Picture books are built around a 32-page printing convention, because paper is folded in signatures of 8. Books of 24, 40 or 48 pages also occur. {real · web:https://xinyiprint.com/picture-book-printing-guide/ · planned · fact}\n- In a picture book, the story runs across roughly 14–17 double-page spreads after the front matter. {real · web:https://xinyiprint.com/picture-book-printing-guide/ · planned · fact}\n- Picture books typically run 1,000 words or fewer, often 300–800 words, and frequently about 500. {real · web:https://selfpublishing.com/how-many-words-in-a-childrens-book/ · planned · fact}\n- Early or beginning readers typically run 32–64 pages and roughly 200–2,500 words. They use controlled vocabulary and sentence structures matched to emerging readers. {real · web:https://writeforkids.online/childrens-book-word-counts-by-age-group/ · planned · fact}\n- Chapter books (ages 6–10) run about 5,000–15,000 words. {real · web:https://scholars.direct/Articles/how-to-publish-a-childrens-book/childrens-book-age-groups-and-word-count/ · planned · fact}\n- The unit of structure in a picture book is the spread and the page turn, not the chapter. Each spread carries a small beat of story, and the page turn is used for reveals, surprises and punchlines. {real · web:https://vermontbookpublishers.com/blogs/childrens-book-structure/ · planned · fact}\n- In picture books, text and illustration interact. A scene or joke can be set up in words and completed in the picture across a page turn. {real · web:https://vermontbookpublishers.com/blogs/childrens-book-structure/ · planned · fact}\n- Writers leave room for illustrations to tell part of the story rather than describing everything in the text. {real · web:https://childrenspublishingacademy.com/how-long-should-a-childrens-book-be-a-clear-and-practical-guide-to-length-format-genres-and-age-ranges/ · planned · fact}\n- A strong children's book centers on one simple, strong idea and one relatable main character who faces clear obstacles. {real · web:https://childrenspublishingacademy.com/how-long-should-a-childrens-book-be-a-clear-and-practical-guide-to-length-format-genres-and-age-ranges/ · planned · fact}\n- Front matter in a picture book is usually brief: title page, copyright and often a dedication. The story then begins on a spread. {real · ai · planned · fact}\n- Under-8 books are usually read aloud by an adult to a child, often repeatedly, so the text must sound good spoken. Rhythm, repetition, refrains and a satisfying sound matter as much as meaning. {real · ai · planned · fact}\n- The voice is simple and concrete. It uses short sentences, everyday words with an occasional delicious new word, little interior explanation, and lots of action, dialogue and sensory detail. {real · ai · planned · fact}\n- The typical arc is compact. A child protagonist wants something or fears something, tries and fails (often in a pattern of three), then succeeds or changes, and ends with a warm, reassuring close that often echoes the opening. {real · ai · planned · fact}\n- Coming of age for under-8 readers usually means one small step of growth, such as a first brave act, learning to share, accepting a change or doing something alone. It is shown through what the child does rather than stated as a lesson. {real · ai · planned · fact}\n- The child protagonist solves the problem themselves. Adults support but do not rescue. {real · ai · planned · fact}\n- Reading aloud to young children runs at roughly 100–130 words per minute, slower with pauses for pictures and talk. A 20-minute read therefore implies about 1,500–2,500 words. That is longer than a standard picture book and in early-reader or short chapter-book territory. {real · ai · planned · forecast}",
+      "verbatim": [],
+      "authorRef": "author/fields/2026-12-02T16-20-04-709Z-new-project.json",
+      "createdAt": "2026-12-02T16:21:31.798Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [
+        {
+          "url": "https://vermontbookpublishers.com/blogs/childrens-book-structure/",
+          "title": "vermontbookpublishers.com",
+          "query": "children's book literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://xinyiprint.com/picture-book-printing-guide/",
+          "title": "xinyiprint.com",
+          "query": "children's book literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://writeforkids.online/childrens-book-word-counts-by-age-group/",
+          "title": "writeforkids.online",
+          "query": "children's book literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://blog.chapter.pub/children-s-book-page-count-standards/",
+          "title": "chapter.pub",
+          "query": "children's book literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://emmawaltonhamilton.com/blog/understanding-the-childrens-book-market-age-categories-and-genres/",
+          "title": "emmawaltonhamilton.com",
+          "query": "children's book literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://scholars.direct/Articles/how-to-publish-a-childrens-book/childrens-book-age-groups-and-word-count/",
+          "title": "scholars.direct",
+          "query": "how to write a children's book",
+          "use": "consulted"
+        },
+        {
+          "url": "https://selfpublishing.com/how-many-words-in-a-childrens-book/",
+          "title": "selfpublishing.com",
+          "query": "how to write a children's book",
+          "use": "consulted"
+        },
+        {
+          "url": "https://journeytokidlit.com/age-levels-for-childrens-books/",
+          "title": "journeytokidlit.com",
+          "query": "how to write a children's book",
+          "use": "consulted"
+        },
+        {
+          "url": "https://falconbookpublishing.com/blogs/childrens-book-word-count/",
+          "title": "falconbookpublishing.com",
+          "query": "how to write a children's book",
+          "use": "consulted"
+        },
+        {
+          "url": "https://childrenspublishingacademy.com/how-long-should-a-childrens-book-be-a-clear-and-practical-guide-to-length-format-genres-and-age-ranges/",
+          "title": "childrenspublishingacademy.com",
+          "query": "how to write a children's book",
+          "use": "consulted"
+        },
+        {
+          "url": "https://blog.chapter.pub/children-s-book-page-count-standards/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://scholars.direct/Articles/how-to-publish-a-childrens-book/childrens-book-age-groups-and-word-count/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://writeforkids.online/childrens-book-word-counts-by-age-group/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://emmawaltonhamilton.com/blog/understanding-the-childrens-book-market-age-categories-and-genres/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://xinyiprint.com/picture-book-printing-guide/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://xinyiprint.com/picture-book-printing-guide/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://selfpublishing.com/how-many-words-in-a-childrens-book/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://writeforkids.online/childrens-book-word-counts-by-age-group/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://scholars.direct/Articles/how-to-publish-a-childrens-book/childrens-book-age-groups-and-word-count/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://vermontbookpublishers.com/blogs/childrens-book-structure/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://vermontbookpublishers.com/blogs/childrens-book-structure/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://childrenspublishingacademy.com/how-long-should-a-childrens-book-be-a-clear-and-practical-guide-to-length-format-genres-and-age-ranges/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://childrenspublishingacademy.com/how-long-should-a-childrens-book-be-a-clear-and-practical-guide-to-length-format-genres-and-age-ranges/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        }
+      ],
+      "imagesOnly": false
+    },
+    {
+      "id": "8b069df7",
+      "source": "chat",
+      "summary": "Fin day outcome: Flip and Flirt get the same direction, so they can't pair; Jack becomes Flirt's pair",
+      "detail": "Refines e2091169. Because Flip lost half his right fin, the elders give him the same direction as Flirt (going). So Flip and Flirt are not paired together. Instead the bully, Jack, becomes Flirt's pair.",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T20-55-55-294Z-lets-do-illustrations-on-every-other-pag.md",
+      "createdAt": "2026-12-02T20:56:15.273Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "139c608c",
+      "source": "chat",
+      "summary": "The turtle saw the raccoon attack and digs a turn-around side loop that changes everything",
+      "detail": "The sleepy old turtle, who was missing from the log the morning of the raccoon attack, actually saw what happened. He is busy digging a turn-around side loop for the pond. This changes everything: anyone can now go any direction they want. The old guard is upset, but some of them change direction too.",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T20-55-55-294Z-lets-do-illustrations-on-every-other-pag.md",
+      "createdAt": "2026-12-02T20:56:15.273Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "bd49f07e",
+      "source": "chat",
+      "summary": "A big rain joins the ponds; Circle Pond is forever changed and everyone is free",
+      "detail": "Then the craziest thing happens: a big rain raises the water level and a lot of ponds are all joined up. New creatures arrive: fish, 'shakes' (probably snakes; asked the author), tadpoles, otters and all sorts of other new kinds of fish. Circle Pond is forever changed. The good parts, like cultural Fin day, still get celebrated, but now anyone can swim wherever they want, leave the pond and go learn things, and change who they play with. The turtle just sits back and grins.",
+      "verbatim": [
+        "The turtle just sits back and grins."
+      ],
+      "authorRef": "author/chat/2026-12-02T20-55-55-294Z-lets-do-illustrations-on-every-other-pag.md",
+      "createdAt": "2026-12-02T20:56:15.273Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "86d0893a",
+      "source": "chat",
+      "summary": "Format: illustrated read-aloud storybook, about 2,000 words in short sections, illustrations on every other page",
+      "detail": "Refines f7109a39. The author wants illustrations on every other page. The author accepted the Producer's recommendation on format and length: a read-aloud storybook of about 2,000 words in short sections (about 15–20 minutes read aloud).",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T20-55-55-294Z-lets-do-illustrations-on-every-other-pag.md",
+      "createdAt": "2026-12-02T20:56:15.273Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "a4c21537",
+      "source": "chat",
+      "summary": "Format profile: illustrated read-aloud storybook, illustration on every other page",
+      "detail": "Record what this target format is in sauce (e.g. genre.md), so every agent writes to it. Researched profile:\n\n- A storybook is told mainly in words: the text can be understood without the art, and the pictures amplify it rather than carry the story. {real · web:https://api.pageplace.de/preview/DT0400.9780313363566_A23646743/preview-9780313363566_A23646743.pdf · planned · fact}\n- This differs from a picture book, where words and images depend on each other and share the storytelling equally on every spread. In an illustrated book or storybook, larger blocks of text dominate. {real · web:https://www.hbook.com/story/picture-book-illustrated-book · planned · fact}\n- Scholars and practitioners make this storybook versus picture book distinction, including Matulka in A Picture Book Primer and Nikolajeva & Scott in How Picturebooks Work. {real · web:https://pdfs.semanticscholar.org/189f/69fa8ff10dc4f4839c8ec951e8b3b240532c.pdf · planned · fact}\n- \"Illustration on every other page\" matches the adjacent-page layout. Text sits on one page and the illustration on the facing page, so each scene takes one spread. {real · web:https://www.writersonthemove.com/2026/04/illustrations-or-layout-which-comes.html · planned · fact}\n- The adjacent-page layout gives about 12 interior illustrations instead of 24, roughly halving illustration volume and cost. {real · web:https://oldmatemedia.com/guides/art-and-text-layout-design-ideas/ · planned · fact}\n- Giving text and art separate pages doubles the page count per scene. This gets expensive for long stories. {real · web:https://oldmatemedia.com/guides/art-and-text-layout-design-ideas/ · planned · fact}\n- A standard children's picture book has 32 pages, which leaves 12–14 story spreads after front and back matter. {real · web:https://www.storyquestbooks.com/blog/how-to-illustrate-a-childrens-book · planned · fact}\n- The basic unit of the draft is a short section: one block of text sized for one text page, with one illustrated scene opposite it. {story · ai · planned · fact}\n- At about 2,000 words over 12–14 spreads, each text page carries roughly 140–170 words. Spreading the same words over more spreads, for example a 40- or 48-page book, would mean about 80–120 words per page. {real · ai · planned · fact}\n- Each section works best as one scene or moment that a single picture can show. The section should name what the child will see on the facing page, such as a place, a character or an action. {real · ai · planned · opinion}\n- Each section should end on a small pull forward, such as a question, a sound or a half-finished action, so the page turn carries the listener on. {real · ai · planned · opinion}\n- An adult usually reads this kind of book aloud while a child under 8 listens and looks at the facing illustration. The text is written for the ear first. {real · ai · planned · fact}\n- Read-aloud voice uses short, mostly simple sentences with clear rhythm. It favours concrete nouns and active verbs, and uses dialogue with speakers who are easy to tell apart. {real · ai · planned · opinion}\n- Repetition and refrains help young listeners follow along and join in: a repeated phrase, a pattern of three, or a recurring sound word. Occasional words just above the child's level are fine when context or the picture explains them. {real · ai · planned · opinion}\n- The arc is simple and linear, with one main character a young child can identify with. It moves from a familiar opening, through a problem or challenge met in a few attempts, to a warm, settled ending. {real · ai · planned · opinion}\n- For readers under 8, coming of age usually means one small, concrete step in growing up: a first time, a fear faced, a new responsibility, or letting go of something. It does not mean adolescent themes. {real · ai · planned · opinion}\n- Front and back matter usually appear outside the story spreads: title page, copyright and dedication. They do not count toward the story's word budget. {real · ai · planned · fact}",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T20-55-55-294Z-lets-do-illustrations-on-every-other-pag.md",
+      "createdAt": "2026-12-02T20:57:37.673Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [
+        {
+          "url": "https://www.hbook.com/story/picture-book-illustrated-book",
+          "title": "hbook.com",
+          "query": "illustrated read-aloud storybook, illustration on every other page literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://www.scribd.com/document/902726307/Rewiew-how-Picturebooks-Work",
+          "title": "scribd.com",
+          "query": "illustrated read-aloud storybook, illustration on every other page literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://pdfs.semanticscholar.org/189f/69fa8ff10dc4f4839c8ec951e8b3b240532c.pdf",
+          "title": "semanticscholar.org",
+          "query": "illustrated read-aloud storybook, illustration on every other page literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://api.pageplace.de/preview/DT0400.9780313363566_A23646743/preview-9780313363566_A23646743.pdf",
+          "title": "pageplace.de",
+          "query": "illustrated read-aloud storybook, illustration on every other page literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://www.scribd.com/document/963522544/Writing-With-Pictures-How-to-Write-and-Illustrate-Uri-Shulevitz",
+          "title": "scribd.com",
+          "query": "illustrated read-aloud storybook, illustration on every other page literary form structure conventions",
+          "use": "consulted"
+        },
+        {
+          "url": "https://bookzeta.ai/blog/how-to-illustrate-a-childrens-book",
+          "title": "bookzeta.ai",
+          "query": "how to write a illustrated read-aloud storybook, illustration on every other page",
+          "use": "consulted"
+        },
+        {
+          "url": "https://www.storyquestbooks.com/blog/how-to-illustrate-a-childrens-book",
+          "title": "storyquestbooks.com",
+          "query": "how to write a illustrated read-aloud storybook, illustration on every other page",
+          "use": "consulted"
+        },
+        {
+          "url": "https://www.writersonthemove.com/2026/04/illustrations-or-layout-which-comes.html",
+          "title": "writersonthemove.com",
+          "query": "how to write a illustrated read-aloud storybook, illustration on every other page",
+          "use": "consulted"
+        },
+        {
+          "url": "https://writersonthemovepress.com/writers-on-the-move-press-what-we-offer/",
+          "title": "writersonthemovepress.com",
+          "query": "how to write a illustrated read-aloud storybook, illustration on every other page",
+          "use": "consulted"
+        },
+        {
+          "url": "https://oldmatemedia.com/guides/art-and-text-layout-design-ideas/",
+          "title": "oldmatemedia.com",
+          "query": "how to write a illustrated read-aloud storybook, illustration on every other page",
+          "use": "consulted"
+        },
+        {
+          "url": "https://api.pageplace.de/preview/DT0400.9780313363566_A23646743/preview-9780313363566_A23646743.pdf",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://www.hbook.com/story/picture-book-illustrated-book",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://pdfs.semanticscholar.org/189f/69fa8ff10dc4f4839c8ec951e8b3b240532c.pdf",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://www.writersonthemove.com/2026/04/illustrations-or-layout-which-comes.html",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://oldmatemedia.com/guides/art-and-text-layout-design-ideas/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://oldmatemedia.com/guides/art-and-text-layout-design-ideas/",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        },
+        {
+          "url": "https://www.storyquestbooks.com/blog/how-to-illustrate-a-childrens-book",
+          "title": "",
+          "query": "",
+          "use": "cited"
+        }
+      ],
+      "imagesOnly": false
+    },
+    {
+      "id": "9d462ff6",
+      "source": "chat",
+      "summary": "Snakes are among the new creatures after the big rain (refines bd49f07e)",
+      "detail": "Refines bd49f07e (the big rain joins the ponds). The author confirmed that 'shakes' meant snakes: after the ponds join up there are fish, snakes, tadpoles, otters and all sorts of other new kinds of fish.",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T21-01-43-428Z-yes-snakes-flirt-is-friends-with-flip-bu.md",
+      "createdAt": "2026-12-02T21:01:56.998Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "c6a24027",
+      "source": "chat",
+      "summary": "Flirt stays friends with Flip but chooses to join a school of catfish (refines 8b069df7 and bd49f07e)",
+      "detail": "Refines 8b069df7 (Fin day outcome: Jack becomes Flirt's pair) and bd49f07e (everyone is free after the flood). In the ending, Flirt stays friends with Flip but chooses to join a school of catfish. The catfish are fun, they swim deep, and they tickle when you swim past them.",
+      "verbatim": [
+        "flirt is friends with flip but chooses to join a school of cat fish - they are fun, swim deep and tickle when you swim past them"
+      ],
+      "authorRef": "author/chat/2026-12-02T21-01-43-428Z-yes-snakes-flirt-is-friends-with-flip-bu.md",
+      "createdAt": "2026-12-02T21:01:56.998Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "84455948",
+      "source": "chat",
+      "summary": "The turtle finishes the loop after Fin day; the elders try to stop the work, but Jack thinks it's wrong to block expansion (refines 139c608c)",
+      "detail": "Refines 139c608c (the turtle digs a turn-around side loop). Timing: the turtle finishes the loop after Fin day, so Fin day's ruling stands first. The elders try to stop the digging. Jack, 'of all people' (the bully), thinks it's wrong to block expansion and stands against the elders on it.",
+      "verbatim": [
+        "turtle finishes the loop after fin day.  the elders try to stop the work but Jack of all people thinks its wrong to block expansion"
+      ],
+      "authorRef": "author/chat/2026-12-02T21-01-43-428Z-yes-snakes-flirt-is-friends-with-flip-bu.md",
+      "createdAt": "2026-12-02T21:01:56.998Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "2a804c0b",
+      "source": "chat",
+      "summary": "Ending: Flip is the youngest elder ever elected to run the pond",
+      "detail": "In the changed, open pond after the turtle's loop and the big rain, Flip is elected to run the pond. He is the youngest elder ever. This is Flip's ending, now that Flirt has joined the catfish (see c6a24027).",
+      "verbatim": [
+        "flip is the youngest elder ever elected to run the pond!"
+      ],
+      "authorRef": "author/chat/2026-12-02T21-04-43-423Z-flip-is-the-youngest-elder-ever-elected.md",
+      "createdAt": "2026-12-02T21:04:59.810Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "2e94a93c",
+      "source": "chat",
+      "summary": "Jack decides to leave the pond; he was only a bully because others picked on him (refines 8b069df7 and bd49f07e)",
+      "detail": "After the ponds join up, Jack chooses to leave Circle Pond. He was only a bully because people picked on him. Out in the big new world, he gets to just be another dude with a good story. His lost left fin from fighting off a raccoon is part of that story.",
+      "verbatim": [
+        "Jack decided to leave!  he was only a bully because people picked on him.  Out in the big new world, he gets to just be another dude with a good story"
+      ],
+      "authorRef": "author/chat/2026-12-02T21-04-43-423Z-flip-is-the-youngest-elder-ever-elected.md",
+      "createdAt": "2026-12-02T21:04:59.810Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "cd9c2179",
+      "source": "chat",
+      "summary": "Why Jack backs the turtle: he sees the turtle breaking new ground and recognizes it as progress (refines 84455948)",
+      "detail": "When the elders try to stop the turtle digging the turn-around loop, Jack speaks up because he sees that the turtle is breaking new ground, literally, and he recognizes that it's progress, whether others agree with it or not.",
+      "verbatim": [
+        "jack sees that the turtle is breaking new ground - literally - and recognizes that its progress, whether its progress others agree with or not"
+      ],
+      "authorRef": "author/chat/2026-12-02T21-04-43-423Z-flip-is-the-youngest-elder-ever-elected.md",
+      "createdAt": "2026-12-02T21:04:59.810Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    }
+  ],
+  "comments": [],
+  "proposal": {
+    "createdAt": "2026-12-02T21:20:07.043Z",
+    "summary": "This first merge turned your whole story into a 14-page read-aloud storybook of about 2,000 words. Each short text page faces one illustration. Sauce now records the pond, the fish and their customs, the characters, the plot, the timeline and the format, all still pending your review.\n\nWhat each intent became:\n- **Circle Pond (2bbea316):** Page 1 shows the donut-shaped pond with the big island, the old tree where the raccoons and kingfishers live, the sleepy turtle on his log, and a ring too narrow for the biggest fish to turn around.\n- **The fish (b97749a6):** Page 2 shows the rowdy little fish playing any which way, and the grown-ups swimming one way in coming/going pairs. It sets up the refrain \"That's the way it's always been.\"\n- **Fin day (7e94817a):** Page 3 explains Fin day. The elders peer at fins they claim they can tell apart.\n- **Flip, Flirt and Jack (bbd9fe1e):** Pages 4–5 introduce bold Flip (the mud BOO, squirting the turtle, traffic jams, identical fins), Flirt with her smaller right fin, and Jack with no left fin and his eye on Flirt.\n- **The raccoon (e2091169):** Pages 6–8 tell the attack. The turtle is missing, the fake worm is a claw, then CHOMP, the escape, and Flip and Flirt realising he'll be made a going fish.\n- **Fin day outcome (8b069df7):** Page 9 is Fin day itself. Flirt and Flip are both called \"Going!\" and Jack is paired with Flirt.\n- **The turtle's loop (139c608c, 84455948, cd9c2179):** Pages 10–11 cover it. The turtle saw the attack and digs a loop after Fin day. The elders try to block him, and Jack speaks up for \"breaking new ground\". Once the loop opens, fish of every kind, even two old ones, turn around. Flip's answer is \"Both!\"\n- **The big rain (bd49f07e, 9d462ff6):** Page 12 brings the rain, which joins the ponds. Snakes, otters, tadpoles and new fish arrive.\n- **Endings (c6a24027, 2e94a93c):** Page 13 keeps Fin day as a celebration. Flirt joins the catfish and stays Flip's friend, and Jack leaves with a good story.\n- **Flip's ending (2a804c0b):** Page 14 has Flip elected the youngest elder ever. The book ends on your line, \"The turtle just sits back and grins.\"\n- **Format (f7109a39, 86d0893a, a4c21537):** The format is recorded in sauce/genre.md.\n\nWhat the checkers found:\n- **Fixed already:** Pages 7 and 8 told the escape twice. That is now resolved.\n- **Still open:**\n  - The tense jumps around. Pages 1–4 and 13–14 are in present tense, pages 5–12 in past.\n  - Page 3 describes the Fin day ritual in a different order from how it happens on page 9.\n  - Flip's lunge restarts across the turn from page 6 to page 7.\n  - Page 13 crowds three scenes onto one picture.\n  - \"people\" for fish is jarring. Jack being picked on also comes out of nowhere.\n  - River otters don't float on their backs (that's sea otters).\n  - The read-aloud speed and words-per-page figures in genre.md are unsourced or off.\n  - Fourteen general format claims rest only on the AI.\n\nThe fixes I recommend are listed below. They are not yet in the files.\n\nI need one real decision from you: what Flip himself does to earn being elected elder.",
+    "fileChanges": [
+      {
+        "path": "sauce/characters/elders.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# The elders (the oldest fish)\n\n- The elders are the oldest, and so the biggest, fish of Circle Pond. They are too big to turn around in the ring. {story · author · planned · fact}\n- The elders set the rules. {story · author · planned · fact}\n- On Fin day the elders gather, look at each young fish's fins, and decide its direction for life. {story · author · planned · fact}\n- The old fish do not like Flip's noisy, muddy, bold behavior. {story · author · planned · fact}\n- The elders try to stop the turtle digging the turn-around loop. {story · author · planned · fact}\n- The old guard is upset when the loop opens, but some of them change direction too. {story · author · planned · fact}\n- On Fin day the elders gather in the narrow ring and float there in a row, looking solemn. {story · ai · committed · fact}\n- To judge a fish, the elders look at the left fin, then the right fin, then the left fin again, and say \"Coming\" or \"Going.\" {story · ai · committed · fact}\n- The oldest elder does the judging on Fin day. He peers at each young fish's fins, calls its direction, and calls out the pairs (\"Jack with Flirt!\"). {story · ai · committed · fact}\n- When Flip says his right fin has been smaller \"only since yesterday,\" the oldest elder is already looking at the next fish. {story · ai · committed · fact}\n- When the elders come to stop the digging, they bunch up in front of the new channel. The biggest elder (a he) booms, \"Stop that digging! That is not the way it has always been!\" {story · ai · committed · fact}\n- When the loop opens and the young fish start turning, the oldest fish cry, \"No turning! You've had your Fin day!\" {story · ai · committed · fact}\n- One old fish, slow and wide, is the first old fish to try the loop. He swings his great tail around without touching the bank and says, \"Well. Look at that.\" A second old fish then tries it. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "b97749a6",
+          "7e94817a",
+          "bbd9fe1e",
+          "84455948",
+          "139c608c"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/characters/flip.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Flip\n\n- Flip is a young fish and the main character, the special one. {story · author · planned · fact}\n- 'Flip' is a provisional name: the author said 'call him Flip for now'. {story · author · planned · fact}\n- Flip is a he. {story · author · planned · fact}\n- Flip is super bold, fun, super smart and friendly. {story · author · planned · fact}\n- He is always squirting water at the turtle and jumping over the log. {story · author · planned · fact}\n- He likes to spin around in circles, making waves and blocking traffic. {story · author · planned · fact}\n- He makes a lot of noise and stirs up mud, then lurks in the mud and waits to surprise an old fish coming by. {story · author · planned · fact}\n- The old fish do not like how he behaves, and Flip does not care what they think. {story · author · planned · fact}\n- He knows enough to stay safe without the old fish. {story · author · planned · fact}\n- He sleeps under a rock that is just the right size. {story · author · planned · fact}\n- He learned to snatch bugs right off the log, the way the turtle does. {story · author · planned · fact}\n- He has already learned everything he can from the old fish. {story · author · planned · fact}\n- Before Fin day, he is waiting to be named a coming fish so he can be a grown-up, paired with Flirt for good. {story · author · planned · fact}\n- Until the raccoon's bite, Flip's two fins are identical. {story · author · planned · fact}\n- The day before Fin day, a raccoon bites off half of Flip's right fin. {story · author · planned · fact}\n- On Fin day the elders make Flip a going fish, the same direction as Flirt. {story · author · planned · fact}\n- In the end, Flip is elected to run the pond. He is the youngest elder ever. {story · author · planned · fact}\n- He squirts the turtle right between the eyes. {story · ai · committed · fact}\n- His spinning makes the grown-up fish pile up nose to tail, coming and going fish alike: a traffic jam. {story · ai · committed · fact}\n- When he hides in his cloud of mud and an old fish comes by, he shouts \"BOO!\" He \"doesn't care one bubble\" when the old fish frown. {story · ai · committed · fact}\n- When another little fish asks how to snatch bugs off the log, Flip shows them: \"Wait till it gets to the edge. Now!\" {story · ai · committed · fact}\n- Before Fin day practice he is nervous: he nods, shakes his head, then says \"Ready!\" {story · ai · committed · fact}\n- On the morning before Fin day he fills his mouth with water to squirt the turtle before breakfast. {story · ai · committed · fact}\n- After the bite, his spin goes wobbly and he tips sideways. He knows at once that his smaller right fin makes him a going fish and that the elders will notice. {story · ai · committed · fact}\n- On Fin day he flips highest of all, torn fin and all, and tells the elder his fin has been smaller \"only since yesterday.\" {story · ai · committed · fact}\n- After Fin day he swims the going way, the only way he is allowed, until the loop opens. {story · ai · committed · fact}\n- In the loop he goes around both ways on a fin and a half. Asked whether he is coming or going, he calls, \"Both!\" {story · ai · committed · fact}\n- After the rain he talks with a stripy newcomer fish and swims out over the flooded grass. {story · ai · committed · fact}\n- He visits Flirt among the catfish; their whiskers brush his belly and he laughs bubbles. {story · ai · committed · fact}\n- As the youngest elder, he does not scold a little fish who spins and stirs up mud in front of him. He asks, \"Can you see where you're going?\" and, when she says no, answers, \"Me neither.\" Then they swim opposite ways. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "bbd9fe1e",
+          "e2091169",
+          "8b069df7",
+          "2a804c0b"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/characters/flirt.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Flirt\n\n- Flirt is a young fish and Flip's friend. She is a she. {story · author · planned · fact}\n- One of her fins, the right one, is smaller, so she is for sure a going fish. {story · author · planned · fact}\n- Before Fin day she is super excited and super nervous, and she has been practicing for the big moment with Flip. {story · author · planned · fact}\n- She wants Flip to be named a coming fish so the two of them can be paired. {story · author · planned · fact}\n- On Fin day she is made a going fish and is paired with Jack. {story · author · planned · fact}\n- In the end, she stays friends with Flip but chooses to join a school of catfish. {story · author · planned · fact}\n- She tells Flip, \"So you have to be coming. Then we can be partners,\" and calls for their Fin day flip practice. {story · ai · committed · fact}\n- She giggles bubbles when she and Flip come up nose to nose in practice. {story · ai · committed · fact}\n- After the raccoon attack she finds Flip at his rock and is the first to notice his torn fin. She says, \"Maybe the elders won't notice.\" {story · ai · committed · fact}\n- On Fin day, once she is called going, she wiggles her tail at Flip. {story · ai · committed · fact}\n- On the morning after the big rain she calls Flip to look at the joined-up ponds. {story · ai · committed · fact}\n- From among the catfish she calls Flip, \"Come down and see!\" {story · ai · committed · fact}\n",
+        "intentIds": [
+          "bbd9fe1e",
+          "8b069df7",
+          "c6a24027"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/characters/jack.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Jack\n\n- Jack is a young fish and a bully. {story · author · planned · fact}\n- Jack has no left fin. He lost it fighting off a raccoon. {story · author · planned · fact}\n- Jack is big, and he has already been acting like a coming fish. {story · author · planned · fact}\n- Jack will be a coming fish on Fin day. {belief:everybody · author · planned · fact}\n- Jack has his eye on Flirt. {story · author · planned · fact}\n- On Fin day Jack is made a coming fish and is paired with Flirt. {story · author · planned · fact}\n- When the elders try to stop the turtle's digging, Jack, of all fish, thinks it is wrong to block expansion and stands against the elders. {story · author · planned · fact}\n- Jack sees that the turtle is breaking new ground, literally, and recognizes it as progress, whether others agree with it or not. {story · author · planned · fact}\n- Jack was only a bully because others picked on him. {story · author · planned · fact}\n- After the ponds join up, Jack decides to leave Circle Pond. Out in the big new world he gets to be just another dude with a good story, and his lost left fin is part of that story. {story · author · planned · fact}\n- He is called \"Big Jack.\" Before Fin day he already swims the coming way. {story · ai · committed · fact}\n- He calls Flip \"squirt,\" swims right between Flip and Flirt during their practice so his wake sends Flip bobbing, says \"Nice flips, Flirt,\" and stays to watch her. {story · ai · committed · fact}\n- On Fin day the elder peers at the place where his left fin used to be and calls him coming. Jack puffs up big and swims up to Flirt nose to nose. {story · ai · committed · fact}\n- At the digging he pushes to the front and says: \"Let him dig.\" \"It's wrong to block him. He's breaking new ground.\" \"That's progress, whether you agree with it or not.\" {story · ai · committed · fact}\n- When a tadpole asks how he lost his fin, Jack says, \"Raccoon. Want to hear about it?\" and they swim off together, Jack talking the whole way. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "bbd9fe1e",
+          "8b069df7",
+          "84455948",
+          "cd9c2179",
+          "2e94a93c"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/characters/others.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Other fish and newcomers\n\n- A grown-up fish calls rowdy little fish to order: \"Down here. Now.\" One little fish does a whole loop on the way down. {story · ai · committed · fact}\n- A small going fish (a she) is the first to try the turtle's loop. She swims around the bend and comes out coming. {story · ai · committed · fact}\n- A stripy newcomer fish, after the rain, is not sure which pond it came from: \"That one. No, wait. The one past that one!\" {story · ai · committed · fact}\n- A tadpole asks Jack how he lost his fin and swims off with him to hear the story. {story · ai · committed · fact}\n- At the end, a little fish (a she) spins in circles in front of Flip, stirs up mud, and asks, \"Am I in trouble?\" She then jumps over the log and splashes the turtle. {story · ai · committed · fact}\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/characters/turtle.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# The turtle\n\n- The turtle is a sleepy old turtle who sits on a log in Circle Pond. {story · author · planned · fact}\n- The turtle snatches bugs right off the log. {story · author · planned · fact}\n- The young fish make fun of the turtle, and Flip squirts water at him. {story · author · planned · fact}\n- On the morning of the raccoon attack, the turtle is not on his log. {story · author · planned · fact}\n- The turtle sees the raccoon attack Flip. {story · author · planned · fact}\n- The turtle is away from his log that morning because he is busy digging the turn-around loop. {story · ai · planned · fact}\n- The turtle digs a turn-around side loop for the pond. The elders try to stop the work, and he finishes it after Fin day. {story · author · planned · fact}\n- In the end, the turtle just sits back and grins. {story · author · planned · fact}\n- On his log he opens one eye and shuts it again. When he opens an eye, a little fish yells, \"The log has eyes!\" {story · ai · committed · fact}\n- When Flip squirts him between the eyes, he blinks: drip, drip. {story · ai · committed · fact}\n- After Fin day, digging by the bank, he asks Flip, \"How's your fin?\" and tells him, \"I saw that raccoon.\" He explains the loop: \"Swim out, swim around, come back the other way.\" {story · ai · committed · fact}\n- When the elders order him to stop, he goes right on digging. {story · ai · committed · fact}\n- He scoops out the last lump of mud and water rushes through, opening the loop. {story · ai · committed · fact}\n- At the end he is back on his log, and a little fish jumps over it and splashes him right on the nose. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "2bbea316",
+          "b97749a6",
+          "bbd9fe1e",
+          "e2091169",
+          "139c608c",
+          "84455948",
+          "bd49f07e"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/creatures.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Creatures of Circle Pond and beyond\n\n- Raccoons live on the island at the big old tree and hunt the young fish. {story · author · planned · fact}\n- Kingfishers live on the island at the big old tree and hunt the young fish. {story · author · planned · fact}\n- A raccoon fakes a wiggly worm with its claw at the end of the log to catch a young fish. {story · author · planned · fact}\n- After the big rain joins the ponds, new creatures arrive: fish, snakes, tadpoles, otters and all sorts of other new kinds of fish. {story · author · planned · fact}\n- Among the newcomers is a school of catfish. They are fun, they swim deep, and they tickle when you swim past them. {story · author · planned · fact}\n- The raccoons and kingfishers watch the water, because they like a little fish for breakfast. Kingfishers fly over the pond. {story · ai · committed · fact}\n- The raccoon that attacks Flip has two shiny eyes in a black mask and a wet, furry paw with a hard, hooked claw. It splashes down into the water after Flip. {story · ai · committed · fact}\n- Among the newcomers: a crowd of tadpoles wiggling through the grass, a snake swimming with its chin held high, two otters floating on their backs, little silver fish, and a stripy fish. {story · ai · committed · fact}\n- The catfish have whiskers that brush past a swimming fish. {story · ai · committed · fact}\n- The otters know things that some fish leave the pond to learn. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "2bbea316",
+          "e2091169",
+          "bd49f07e",
+          "9d462ff6",
+          "c6a24027"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/culture.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Culture: the ways of Circle Pond\n\n## Young fish and adults\n- There are some young fish and lots of adult fish. A few of the adults are old. {story · author · planned · fact}\n- Young fish swim around any which way they want. They play a lot, jumping out of the water and splashing, and they get rowdy. {story · author · planned · fact}\n- Young fish make fun of the sleepy old turtle. {story · author · planned · fact}\n- Adult fish swim in only one direction around the pond. {story · author · planned · fact}\n- One direction is called 'coming' and the other is called 'going'. {story · author · planned · fact}\n- Adults partner up in couples with a fish that goes the opposite way, because otherwise they could never look their partner face to face. {story · author · planned · fact}\n- Partners who meet can look each other in the face, \"and not at the tail.\" {story · ai · committed · fact}\n- Every coming fish is paired with a going fish, and that is the way it has always been. {story · author · planned · fact}\n- The fish say, \"Coming and going, going and coming. That's the way it's always been.\" {story · ai · committed · fact}\n- The adults look after the young fish while they sleep. {story · author · planned · fact}\n- The adults move rocks around so the young fish can get worms. {story · author · planned · fact}\n- The adults teach the young fish and give them advice. When the young fish act bad, they are in trouble instead. {story · author · planned · fact}\n- The adults teach the young fish where to hide when a kingfisher flies over. {story · ai · committed · fact}\n- The old fish set the rules. {story · author · planned · fact}\n\n## Fin day\n- Fin day is a special day. The oldest fish get together and look at each young fish that has come of age, and they decide which way that fish will swim for the rest of its life. {story · author · planned · fact}\n- Until Fin day, young fish can turn around, jump and play. After it, they must stick to the rules: coming or going, never both, never changing direction. {story · author · planned · fact}\n- Fin-ed adults who are still small enough to turn around are not allowed to. {story · author · planned · fact}\n- Fin day is a celebration. The young fish flip around a few times, then settle in one direction with a partner who goes the other way. {story · author · planned · fact}\n- Before Fin day, young fish practice their flips: \"Flip, flip, settle.\" {story · ai · committed · fact}\n- On Fin day the young fish line up in a row. First comes the flipping, a few last flips each; then comes the looking. {story · ai · committed · fact}\n- After judging, the elder calls out each pair. Two going fish cannot be a pair. {story · ai · committed · fact}\n- For young fish already getting too large, Fin day is their last chance to turn around. {story · author · planned · fact}\n- The elders decide a fish's direction by looking at its fins and judging which fin is bigger. {story · author · planned · fact}\n- The elders can tell which of a fish's fins is bigger. {belief:elders · author · planned · fact}\n- A smaller right fin means a 'going' fish. {story · author · planned · fact}\n- A smaller left fin means a 'coming' fish. Inferred from Jack, who has no left fin and will be coming. {story · ai · planned · fact}\n\n## After the turtle's loop and the big rain\n- Once the turtle's turn-around loop is finished, anyone can go any direction they want. {story · author · planned · fact}\n- The old guard is upset about the loop, but some of the old fish change direction too. {story · author · planned · fact}\n- After the big rain, Circle Pond is forever changed. {story · author · planned · fact}\n- The good parts are still celebrated, like Fin day as a cultural day. {story · author · planned · fact}\n- Now anyone can swim wherever they want, leave the pond to go and learn things, and change who they play with. {story · author · planned · fact}\n- Fin day now: the young fish flip and splash, everybody cheers, and then they swim whichever way they like. Some leave the pond to learn what the otters know. {story · ai · committed · fact}\n- The fish of the pond elect Flip to run it, calling \"Flip! Flip!\" {story · ai · committed · fact}\n",
+        "intentIds": [
+          "b97749a6",
+          "7e94817a",
+          "bbd9fe1e",
+          "139c608c",
+          "bd49f07e"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/genre.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Genre and format\n\n## This book\n- Working title: circle pond. {story · author · planned · fact}\n- Format: an illustrated read-aloud storybook for children under 8, with an illustration on every other page. {story · author · planned · fact}\n- Length: about 2,000 words in short sections, about 15–20 minutes read aloud. {story · author · planned · fact}\n- Layout: 14 sections, one per spread. Each text page carries about 140–150 words and faces one illustration, so the book has 14 interior illustrations. {story · ai · planned · fact}\n- Genre and subject: coming of age. {story · author · planned · fact}\n\n## The storybook format\n- A storybook is told mainly in words: the text can be understood without the art, and the pictures amplify it rather than carry the story. {real · web:https://api.pageplace.de/preview/DT0400.9780313363566_A23646743/preview-9780313363566_A23646743.pdf · planned · fact}\n- This differs from a picture book, where words and images depend on each other and share the storytelling equally on every spread. In an illustrated book or storybook, larger blocks of text dominate. {real · web:https://www.hbook.com/story/picture-book-illustrated-book · planned · fact}\n- Scholars and practitioners make this storybook versus picture book distinction, including Matulka in A Picture Book Primer and Nikolajeva & Scott in How Picturebooks Work. {real · web:https://pdfs.semanticscholar.org/189f/69fa8ff10dc4f4839c8ec951e8b3b240532c.pdf · planned · fact}\n- \"Illustration on every other page\" matches the adjacent-page layout. Text sits on one page and the illustration on the facing page, so each scene takes one spread. {real · web:https://www.writersonthemove.com/2026/04/illustrations-or-layout-which-comes.html · planned · fact}\n- The adjacent-page layout gives about 12 interior illustrations instead of 24, roughly halving illustration volume and cost. {real · web:https://oldmatemedia.com/guides/art-and-text-layout-design-ideas/ · planned · fact}\n- Giving text and art separate pages doubles the page count per scene. This gets expensive for long stories. {real · web:https://oldmatemedia.com/guides/art-and-text-layout-design-ideas/ · planned · fact}\n- A standard children's picture book has 32 pages, which leaves 12–14 story spreads after front and back matter. {real · web:https://www.storyquestbooks.com/blog/how-to-illustrate-a-childrens-book · planned · fact}\n- Picture books are built around a 32-page printing convention, because paper is folded in signatures of 8. Books of 24, 40 or 48 pages also occur. {real · web:https://xinyiprint.com/picture-book-printing-guide/ · planned · fact}\n- The basic unit of the draft is a short section: one block of text sized for one text page, with one illustrated scene opposite it. {story · ai · planned · fact}\n- At about 2,000 words over 12–14 spreads, each text page carries roughly 140–170 words. Spreading the same words over more spreads, for example a 40- or 48-page book, would mean about 80–120 words per page. {real · ai · planned · fact}\n- Front and back matter usually appear outside the story spreads: title page, copyright and dedication. They do not count toward the story's word budget. {real · web:https://www.neolemon.com/blog/picture-book-page-layouts-standard-formats-for-self-publishers/ · planned · fact}\n- Reading aloud to young children runs at roughly 100–130 words per minute, slower with pauses for pictures and talk. A 20-minute read therefore implies about 1,500–2,500 words. {real · ai · planned · forecast}\n\n## Writing for this format\n- An adult usually reads this kind of book aloud while a child under 8 listens and looks at the facing illustration. The text is written for the ear first. {real · ai · planned · fact}\n- Under-8 books are often read aloud repeatedly, so the text must sound good spoken. Rhythm, repetition, refrains and a satisfying sound matter as much as meaning. {real · ai · planned · fact}\n- The voice is simple and concrete. It uses short sentences, everyday words with an occasional delicious new word, little interior explanation, and lots of action, dialogue and sensory detail. {real · ai · planned · fact}\n- Read-aloud voice uses short, mostly simple sentences with clear rhythm. It favours concrete nouns and active verbs, and uses dialogue with speakers who are easy to tell apart. {real · ai · planned · opinion}\n- Repetition and refrains help young listeners follow along and join in: a repeated phrase, a pattern of three, or a recurring sound word. Occasional words just above the child's level are fine when context or the picture explains them. {real · ai · planned · opinion}\n- Each section works best as one scene or moment that a single picture can show. The section should name what the child will see on the facing page, such as a place, a character or an action. {real · ai · planned · opinion}\n- Each section should end on a small pull forward, such as a question, a sound or a half-finished action, so the page turn carries the listener on. {real · ai · planned · opinion}\n- Writers leave room for illustrations to tell part of the story rather than describing everything in the text. {real · web:https://childrenspublishingacademy.com/how-long-should-a-childrens-book-be-a-clear-and-practical-guide-to-length-format-genres-and-age-ranges/ · planned · fact}\n- A strong children's book centers on one simple, strong idea and one relatable main character who faces clear obstacles. {real · web:https://childrenspublishingacademy.com/how-long-should-a-childrens-book-be-a-clear-and-practical-guide-to-length-format-genres-and-age-ranges/ · planned · fact}\n- The arc is simple and linear, with one main character a young child can identify with. It moves from a familiar opening, through a problem or challenge met in a few attempts, to a warm, settled ending. {real · ai · planned · opinion}\n- The typical arc ends with a warm, reassuring close that often echoes the opening. {real · ai · planned · fact}\n- For readers under 8, coming of age usually means one small, concrete step in growing up: a first time, a fear faced, a new responsibility, or letting go of something. It is shown through what the child does rather than stated as a lesson, and it does not mean adolescent themes. {real · ai · planned · opinion}\n- The child protagonist solves the problem themselves. Adults support but do not rescue. {real · web:https://kidlit.com/writing-child-characters/ · planned · fact}\n",
+        "intentIds": [
+          "f7109a39",
+          "86d0893a",
+          "a4c21537"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5",
+          "fact-checker (web citation)"
+        ]
+      },
+      {
+        "path": "sauce/map.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Map: Circle Pond\n\n- The pond is called Circle Pond. {story · author · planned · fact}\n- Circle Pond is mostly round. A big island in the middle takes up most of the water, so the water is a donut-shaped ring around the island. {story · author · planned · fact}\n- The ring of water is narrow: too narrow for the very oldest, biggest fish to turn around in. {story · author · planned · fact}\n- A big old tree stands on the island. {story · author · planned · fact}\n- The predators, the raccoons and the kingfishers, live on the island at the big old tree. {story · author · planned · fact}\n- A log lies in the pond. The sleepy old turtle sits on it, and bugs can be snatched right off it. {story · author · planned · fact}\n- The log lies out in the ring. At its very end the shadows are deep. {story · ai · committed · fact}\n- Flip sleeps under a rock that is just the right size. {story · author · planned · fact}\n- The pond has weeds and a muddy bottom, and rocks the grown-ups roll aside for worms. {story · ai · committed · fact}\n- The turtle digs a turn-around side loop for the pond: a side channel where fish can turn around. It is finished after Fin day. {story · author · planned · fact}\n- The turtle digs the loop over by the bank. It is wide enough that even a slow, wide old fish can swing around in it without touching the bank. {story · ai · committed · fact}\n- Grass lies beyond the bank. There is a next pond over, and more ponds after that. {story · ai · committed · fact}\n- After a big rain raises the water level, Circle Pond is joined up with a lot of other ponds. {story · author · planned · fact}\n- By the morning after the rain, the water is over the rocks, halfway up the log, and over the bank, running into the grass. {story · ai · committed · fact}\n- Afterwards Circle Pond is still mostly round, with the island and the big old tree, plus the turtle's loop and a gap in the bank through which creatures come and go. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "2bbea316",
+          "bbd9fe1e",
+          "139c608c",
+          "84455948",
+          "bd49f07e"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/physics.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Physics: how the fish of Circle Pond work\n\n- The fish of Circle Pond look like koi. {story · author · planned · fact}\n- The fish are orange and white. {story · ai · committed · fact}\n- The fish grow larger their whole lives, so the oldest fish are the biggest. {story · author · planned · fact}\n- The very oldest fish cannot turn around in the narrow ring, so they can only move forward. {story · author · planned · fact}\n- Some young fish are already getting too large to turn around by their Fin day. {story · author · planned · fact}\n- Many young fish are still small enough to turn around at Fin day. Many adults stay small enough to turn around for a long time after they have been Finned. {story · author · planned · fact}\n- Most fish's fins are about the same size. {story · author · planned · fact}\n- The predators go after the young fish. The adults are too big and too smart to catch. {story · author · planned · fact}\n- With half a right fin, Flip's spin goes wobbly and tips him sideways, but he can still flip high and swim on \"a fin and a half.\" {story · ai · committed · fact}\n- When the flood covers the grass, fish can swim out over it. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "2bbea316",
+          "b97749a6",
+          "7e94817a"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/plot.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Plot\n\n- Flip, a bold young fish, hopes to be named a coming fish on Fin day so he can pair with his friend Flirt, a going fish. {story · author · planned · fact}\n- The day before Fin day, a raccoon tricks Flip with a fake worm and bites off half of his right fin. {story · author · planned · fact}\n- Flirt finds Flip hiding under his rock after the attack; together they see that his smaller right fin will make him a going fish. {story · ai · committed · fact}\n- On Fin day the elders read Flip's smaller right fin and make him a going fish, so he cannot pair with Flirt. Jack, the bully, becomes Flirt's pair. {story · author · planned · fact}\n- The sleepy old turtle, who saw the attack, digs a turn-around side loop. The elders try to stop him, but Jack stands up for the digging. Once the loop is finished, anyone can swim any direction. {story · author · planned · fact}\n- The turtle tells Flip that he saw the raccoon. Flip is there when the elders try to stop the digging and Jack stands up to them. {story · ai · committed · fact}\n- A small going fish is the first through the loop; then everyone takes turns, two old fish try it, and Flip goes around both ways. {story · ai · committed · fact}\n- A big rain joins Circle Pond to other ponds and new creatures arrive. Circle Pond is forever changed and everyone is free. {story · author · planned · fact}\n- Ending: Flirt joins the catfish and stays Flip's friend; Jack leaves to become just another dude with a good story; Flip becomes the youngest elder ever elected to run the pond; the turtle just sits back and grins. {story · author · planned · fact}\n- Final scene: a little fish stirs up mud in front of Elder Flip, as Flip once did; he lets her be, and she jumps the log and splashes the turtle. {story · ai · committed · fact}\n- The genre is coming of age. {story · author · planned · fact}\n",
+        "intentIds": [
+          "bbd9fe1e",
+          "e2091169",
+          "8b069df7",
+          "139c608c",
+          "84455948",
+          "bd49f07e",
+          "c6a24027",
+          "2e94a93c",
+          "2a804c0b"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/relationships.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Relationships\n\n- Flip and Flirt are friends who really want to be paired with each other. {story · author · planned · fact}\n- Flip's being named a coming fish would let Flip and Flirt swim happily ever after together. {belief:flip · author · planned · fact}\n- Jack has his eye on Flirt. {story · author · planned · fact}\n- Jack calls Flip \"squirt\" and pushes between Flip and Flirt. {story · ai · committed · fact}\n- Because Flip and Flirt are both made going fish on Fin day, they cannot be paired. Jack becomes Flirt's pair instead. {story · author · planned · fact}\n- After Fin day, swimming the same way, Flip can see Jack's face but only Flirt's tail. {story · ai · committed · fact}\n- After the big rain, Flirt stays friends with Flip but chooses to join a school of catfish. {story · author · planned · fact}\n- Flip teases the turtle by squirting water at him, and he copies the turtle's way of snatching bugs off the log. {story · author · planned · fact}\n- The turtle cares about Flip: he asks after his fin and tells him he saw the raccoon. {story · ai · committed · fact}\n- Flip helps other little fish: he shows them how to snatch bugs, and as an elder he does not scold a little fish who acts as he once did. {story · ai · committed · fact}\n- Jack sides with the turtle against the elders over the digging of the loop. {story · author · planned · fact}\n- Others picked on Jack, and that is why he was a bully. {story · author · planned · fact}\n- In the big new world, Jack swims off with a tadpole who wants to hear his story. {story · ai · committed · fact}\n- The old fish disapprove of Flip, and Flip does not care what they think. {story · author · planned · fact}\n",
+        "intentIds": [
+          "bbd9fe1e",
+          "8b069df7",
+          "c6a24027",
+          "84455948",
+          "cd9c2179",
+          "2e94a93c"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/style.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Style\n\n- Tense: the opening sections, which show the pond and Flip, are mostly in present tense; the story events (sections 5–12) are in past tense; the ending (sections 13–14) returns to present tense. {story · ai · committed · fact}\n- Refrain: \"That's the way it's always been\" (section 2, section 11, and the elder's \"That is not the way it has always been!\" in section 10). {story · ai · committed · fact}\n- Refrain: the Fin day practice flip, \"Flip, flip, settle.\" {story · ai · committed · fact}\n- Sound words carry the read-aloud: SPLASH!, CHOMP!, Squirt!, Whoosh!, Scrape. Scrape. Scoop., Plip, plop... PLOOSH! {story · ai · committed · fact}\n- Motif: being face to face versus seeing only a tail, from the pairing rule through Flip seeing only Flirt's tail on Fin day. {story · ai · committed · fact}\n- The ending echoes the opening: the book opens with a little fish flying over the turtle's log with a splash and closes with a little fish jumping the log and splashing the turtle. {story · ai · committed · fact}\n- The draft uses the author's verbatim lines for Flirt joining the catfish, Jack leaving, Flip's election and the turtle's grin. {story · ai · committed · fact}\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/timeline.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Timeline\n\nNo calendar dates. Times are relative to Fin day (FD).\n\n- Before the story · Circle Pond · Jack, a raccoon — Jack fights off a raccoon and loses his left fin. {story · author · planned · fact}\n- Before FD (story opening) · the log · the turtle, a little fish — The turtle opens one eye and shuts it again; a little fish flies right over his log, SPLASH. {story · ai · committed · fact}\n- Before FD · the log · Flip, the turtle — Flip squirts the turtle between the eyes, jumps the log, spins up a traffic jam, and shouts \"BOO!\" from a mud cloud at an old fish. {story · ai · committed · fact}\n- Days before FD · Circle Pond · Flip, Flirt — Flip and Flirt practice for the big moment of Fin day. {story · author · planned · fact}\n- Days before FD · the ring · Flip, Flirt, Jack — During practice Jack swims between them, calls Flip \"squirt,\" says \"Nice flips, Flirt,\" and stays to watch her. {story · ai · committed · fact}\n- Before FD · the turtle's digging site · the turtle — The turtle starts digging the turn-around side loop. {story · ai · planned · fact}\n- FD-1, morning · Flip's rock, then the log · Flip — Flip wakes up hungry and goes to the log. The turtle is not there; Flip shrugs it off. {story · author · planned · fact}\n- FD-1, morning · the log · Flip — Flip finds no bugs on either side of the log, then sees a worm wiggling in the deep shadows at its very end. {story · ai · committed · fact}\n- FD-1, morning · end of the log · Flip, a raccoon; the turtle watching — Flip goes for a juicy worm that is really a raccoon's claw. He sees the trick almost too late and dives hard. CHOMP: the raccoon bites off half of Flip's right fin, and Flip gets away. {story · author · planned · fact}\n- FD-1, morning · the log · the turtle — The turtle sees the raccoon attack Flip. {story · author · planned · fact}\n- FD-1, morning, after the attack · Flip's rock · Flip, Flirt — Flip flees through the weeds to his rock. Flirt finds him, notices his torn fin, and they both realize he will be a going fish. {story · ai · committed · fact}\n- FD · Circle Pond · elders, Flip, Flirt, Jack, the young fish — The Fin day celebration. The elders judge fins: Flirt is going, Jack is coming, and Flip, with half a right fin, is going. Jack is paired with Flirt. {story · author · planned · fact}\n- FD · the narrow ring · the oldest elder, Flip, Flirt, Jack, the young fish — The young fish line up and flip, Flip highest of all. The oldest elder judges each fish; Flip says his fin has been smaller \"only since yesterday,\" and the elder moves on and calls \"Jack with Flirt!\" {story · ai · committed · fact}\n- After FD · by the bank, the turtle's digging site · the turtle, Flip — Flip hears the digging. The turtle asks about his fin, tells him he saw the raccoon, and explains the loop. {story · ai · committed · fact}\n- After FD · the turtle's digging site · the turtle, elders, Jack — The elders try to stop the digging. Jack says it is wrong to block expansion. {story · author · planned · fact}\n- After FD · the turtle's digging site · the biggest elder, the elders, Jack, the turtle, Flip — The elders bunch up in front of the channel; the biggest elder orders the digging stopped; Jack says \"Let him dig\" and calls it progress; Flip is there; the turtle keeps digging. {story · ai · committed · fact}\n- After FD · the turn-around loop · the turtle, all the fish — The turtle finishes the loop. Anyone can now go any direction; the old guard is upset, but some old fish change direction too. {story · author · planned · fact}\n- After FD · the turn-around loop · a small going fish, the young fish, the oldest fish, two old fish, Flip — A small going fish goes through first and comes out coming; everyone takes turns; the oldest fish cry \"No turning!\"; a slow, wide old fish turns, then a second; Flip goes around both ways. {story · ai · committed · fact}\n- Later · Circle Pond and the ponds around it · everyone, newcomers — A big rain raises the water and joins up a lot of ponds. Fish, snakes, tadpoles, otters and other new kinds of fish arrive. {story · author · planned · fact}\n- Later, all day and all night, then the next morning · Circle Pond and the grass beyond the bank · Flip, Flirt, newcomers — It rains all day and all night. By morning the water is over the bank; Flirt calls Flip to look; tadpoles, a snake, two otters and new fish arrive; Flip talks with a stripy fish and swims out over the grass. {story · ai · committed · fact}\n- After the rain · Circle Pond · Flirt, Flip, the catfish — Flirt joins a school of catfish and stays friends with Flip. {story · author · planned · fact}\n- After the rain · deep in Circle Pond · Flirt, Flip, the catfish — Flirt calls Flip down to see the catfish; their whiskers brush his belly and he laughs. {story · ai · committed · fact}\n- After the rain · Circle Pond and beyond · Jack — Jack decides to leave Circle Pond for the big new world. {story · author · planned · fact}\n- After the rain · Circle Pond and beyond · Jack, a tadpole — A tadpole asks Jack how he lost his fin; they swim off together, Jack telling the story. {story · ai · committed · fact}\n- After the rain · Circle Pond · the young fish, everyone — Fin day is still celebrated with flips, splashes and cheers, then the young fish swim whichever way they like. {story · ai · committed · fact}\n- After the rain · Circle Pond · Flip, the fish of the pond — Flip is elected to run the pond, the youngest elder ever. {story · author · planned · fact}\n- After the rain · Circle Pond, by the log · Flip, a little fish, the turtle — A little fish spins and stirs up mud in front of Flip and asks if she is in trouble; they swim opposite ways, and she jumps the log and splashes the turtle on the nose. {story · ai · committed · fact}\n- After the rain · the turtle's log · the turtle — The turtle just sits back and grins. {story · author · planned · fact}\n",
+        "intentIds": [
+          "bbd9fe1e",
+          "e2091169",
+          "8b069df7",
+          "139c608c",
+          "84455948",
+          "cd9c2179",
+          "bd49f07e",
+          "9d462ff6",
+          "c6a24027",
+          "2e94a93c",
+          "2a804c0b"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "draft/section-01.md",
+        "kind": "draft",
+        "before": null,
+        "after": "From up high, Circle Pond looks like a donut.\n\nBut the hole in the middle is not a hole at all. It is an island, a BIG island, so big it takes up most of the water. All that is left is a ring of water going round and round it.\n\nA big old tree stands on the island. The raccoons live there. So do the kingfishers. They watch the water, because they like a little fish for breakfast.\n\nOut in the ring lies a log, and on the log sits a sleepy old turtle. He opens one eye. He shuts it again.\n\nThe ring is narrow. The very oldest, biggest fish can swim around the island just fine. But turn around? There is no room. They can only go forward.\n\nAnd just as the turtle is getting back to sleep...\n\nA little fish comes flying right over his log. SPLASH!\n",
+        "intentIds": [
+          "2bbea316",
+          "a4c21537"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-02.md",
+        "kind": "draft",
+        "before": null,
+        "after": "The fish of Circle Pond look like koi, all orange and white.\n\nThe little fish swim any which way they want. Round and back. Up and over. They jump clear out of the water and come down with a SPLASH! They get rowdy.\n\nThe sleepy old turtle on his log opens one eye.\n\n“Look!” yells a little fish. “The log has eyes!”\n\nThe grown-up fish swim one way only, round and round the ring. Some are coming fish. Some are going fish. Every coming fish has a going fish for a partner, so when they meet they can look each other in the face and not at the tail.\n\n*Coming and going, going and coming. That's the way it's always been.*\n\nThe grown-ups keep watch while the little ones sleep. They roll rocks over so the little ones can get worms. They teach them where to hide when a kingfisher flies over.\n\nUnless the little fish act bad. Then they are in TROUBLE.\n\n“Down here. Now,” says a grown-up.\n\nOne little fish does a whole loop on the way down. Little fish can still turn around.\n\nFor now.\n",
+        "intentIds": [
+          "b97749a6",
+          "a4c21537"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-03.md",
+        "kind": "draft",
+        "before": null,
+        "after": "When a young fish is old enough, it gets a Fin day.\n\nOn Fin day, the oldest fish gather in the narrow ring. They are so big they cannot turn around, so they just float there in a row, looking solemn.\n\nOne by one, the young fish swim up. The elders look at the left fin. They look at the right fin. They look at the left fin again.\n\nMost fins look just about the same. But the elders say they can tell which one is bigger.\n\n\"Coming,\" they say. Or, \"Going.\"\n\nAnd that is that, for the rest of your life.\n\nThen comes the party! The young fish flips around a few times and settles in with a partner who swims the other way.\n\nAfter that, no more turning around. Not even if you are still small enough. Lots of fish are. The old fish set the rules.\n\nThis year, Fin day was coming up soon. Some of the young fish were already practicing their flips.\n",
+        "intentIds": [
+          "7e94817a"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-04.md",
+        "kind": "draft",
+        "before": null,
+        "after": "This is Flip. He's super bold.\n\n*Squirt!* Right between the eyes of the sleepy old turtle. The turtle blinks. Drip, drip.\n\n*Whoosh!* Up and over the log goes Flip.\n\nThen he spins round and round and round, making waves, until the grown-up fish pile up nose to tail. Coming fish, going fish, nobody getting anywhere. Traffic jam!\n\nSometimes Flip stirs up a big brown cloud of mud and hides inside. An old fish comes swimming by.\n\n\"BOO!\" says the mud.\n\nThe old fish frown. Flip doesn't care one bubble.\n\nHe knows enough to stay safe without them. He sleeps under a rock that is just the right size. He snatches bugs right off the log, *snap!*, the way the turtle does. If a little fish asks how, Flip shows how. \"Wait till it gets to the edge. Now!\"\n\nHe has already learned everything he can from the old fish.\n\nAnd Flip's two fins? Left fin, right fin. Exactly the same.\n\nOn Fin day, the old fish will have to look very, very hard.\n",
+        "intentIds": [
+          "bbd9fe1e"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-05.md",
+        "kind": "draft",
+        "before": null,
+        "after": "Flip's friend Flirt had one fin smaller than the other. Her right one.\n\n\"Going fish for sure,\" said Flirt. \"So you have to be coming. Then we can be partners.\"\n\nFlip spread his own fins. Exactly the same. He tucked them in again.\n\n\"Time to practice our Fin day flips,\" said Flirt. \"Ready?\"\n\nFlip nodded. Then he shook his head. Then he said, \"Ready!\"\n\nFlip, flip, settle. Flip, flip, settle. They came up nose to nose every time, and every time Flirt giggled bubbles.\n\n\"Move over, squirt.\"\n\nBig Jack swam right between them. His wake sent Flip bobbing. Jack had lost his left fin fighting off a raccoon. He swam the coming way already. Everybody knew he'd be a coming fish on Fin day.\n\n\"Nice flips, Flirt,\" said Jack.\n\nFlirt looked at Flip. \"Again?\"\n\nFlip flipped so fast his tail slapped the water.\n\nJack didn't swim on. He stayed right there and watched Flirt.\n",
+        "intentIds": [
+          "bbd9fe1e"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-06.md",
+        "kind": "draft",
+        "before": null,
+        "after": "The day before Fin day, Flip woke up hungry.\n\nHe wriggled out from under his rock, the one that was just the right size, and swam straight to the log. On the way he filled his mouth with water. One good squirt for the turtle, then breakfast.\n\nHe popped up with his cheeks full.\n\nNo turtle. Not even a toe. Just the log, bare and wet.\n\nFlip let the water dribble out of his mouth.\n\n\"Huh,\" he said. \"That's weird.\"\n\nThen he shrugged his two matching fins. Oh well. *More bugs for me!*\n\nHe nosed along one side of the log. No bugs. He ducked under and tried the other side. Not so much as a gnat.\n\nThen, at the very end of the log, where the shadows were deep, something wiggled.\n\nA worm! A big, juicy one, wiggling right over the water.\n\n\"Better than a bug,\" said Flip.\n\nHe flicked his tail, opened his mouth wide, and shot up at that worm —",
+        "intentIds": [
+          "e2091169"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-07.md",
+        "kind": "draft",
+        "before": null,
+        "after": "Wiggle, wiggle went the worm.\n\nFlip swam up close. Closer. He opened his mouth wide.\n\nThen he saw it.\n\nThe worm had a hard, hooked tip. And the worm was stuck on the end of a wet, furry paw.\n\nThat was not a worm. That was a claw!\n\nTwo shiny eyes in a black mask peeked over the end of the log.\n\nA raccoon!\n\nFlip snapped his mouth shut and dived. He kicked so hard his tail slapped the water.\n\nSPLASH! Down came the raccoon.\n\nCHOMP!\n\n\"Ouch!\"\n\nFlip didn't look back. He shot through the weeds and down to the mud.\n",
+        "intentIds": [
+          "e2091169",
+          "139c608c"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-08.md",
+        "kind": "draft",
+        "before": null,
+        "after": "Flip did not stop until he was under his rock, belly flat in the mud.\n\nThump-thump-thump went his heart. His tail would not stop shaking.\n\nHe waited. No paw. No teeth. Only quiet.\n\n\"Flip?\"\n\nHe peeked out. It was Flirt.\n\n\"It didn't catch me!\" A laugh fizzed right out of his gills. He zipped out from under the rock. \"Flirt, it didn't catch me!\"\n\nHe started to spin, the way he always did. The spin went wobbly. He tipped sideways.\n\n\"Wait,\" said Flirt. \"Your fin.\"\n\nFlip looked back. His right fin had a ragged edge. Half of it was gone.\n\nFlirt looked at her own right fin. The small one. The going one.\n\n\"Going,\" said Flip. \"Same as you.\"\n\nFor a while neither of them swam.\n\n\"Maybe the elders won't notice,\" said Flirt.\n\n\"They'll notice. Fins are all they look at.\"\n\nSlowly, Flip turned until he could see her face. Today he still could.\n\nTomorrow was Fin day.",
+        "intentIds": [
+          "e2091169",
+          "8b069df7",
+          "7e94817a"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-09.md",
+        "kind": "draft",
+        "before": null,
+        "after": "Fin day!\n\nThe young fish lined up in a wiggly row. In front of them waited the elders, too big to turn around.\n\nFirst came the flipping. Every young fish got a few last flips. Splash! Splash! Splash! Flip flipped highest of all, torn fin and all.\n\nThen came the looking.\n\nFlirt swam up. The oldest elder peered at her fins.\n\n\"Right fin's smaller. Going!\"\n\nFlirt wiggled her tail at Flip.\n\nJack swam up. The elder peered at the place where his left fin used to be.\n\n\"Coming!\"\n\nJack puffed up big.\n\nThen Flip. The elder peered at his right fin for a long, long time.\n\n\"Right fin's smaller. Going!\"\n\n\"Only since yesterday,\" said Flip.\n\nBut the elder was already looking at the next fish.\n\nGoing. Same as Flirt. And two going fish can't be a pair.\n\n\"Jack with Flirt!\" called the elder.\n\nJack swam up to Flirt, nose to nose. Flip could see Jack's face. All he could see of Flirt was her tail.\n",
+        "intentIds": [
+          "7e94817a",
+          "8b069df7"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-10.md",
+        "kind": "draft",
+        "before": null,
+        "after": "*Scrape. Scrape. Scoop.*\n\nFlip was swimming the going way, the only way he was allowed, when he heard it. Over by the bank, mud was flying.\n\nIt was the turtle. The sleepy old turtle was not sleeping at all. He was digging.\n\n\"How's your fin?\" said the turtle.\n\nFlip stopped. \"You saw?\"\n\n\"I saw that raccoon.\" The turtle scooped out another lump. \"I'm digging a side loop. Swim out, swim around, come back the other way.\"\n\nThen the elders came, big and grumpy, and bunched up in front of the new channel.\n\n\"Stop that digging!\" boomed the biggest. \"That is not the way it has always been!\"\n\n\"Let him dig.\"\n\nFlip knew that voice. A big fish with no left fin pushed to the front. Jack. Jack, of all fish!\n\n\"It's wrong to block him,\" said Jack. \"He's breaking new ground.\"\n\nHe was, too. Great muddy lumps of it.\n\n\"That's progress,\" said Jack, \"whether you agree with it or not.\"\n\nThe biggest elder opened his mouth.\n\nThe turtle went right on digging.\n\n*Scrape. Scrape...*",
+        "intentIds": [
+          "139c608c",
+          "84455948",
+          "cd9c2179"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-11.md",
+        "kind": "draft",
+        "before": null,
+        "after": "The turtle scooped out one last lump of mud. Water rushed through the gap.\n\nThe loop was open!\n\nAt first nobody went in. Coming fish kept coming. Going fish kept going. That's the way it's always been.\n\nThen a small going fish poked her nose inside. She swam around the bend. She came out... coming!\n\n\"Can she DO that?\" gasped the little ones.\n\nShe could. So everybody wanted a turn. Going fish went in and came out coming. Coming fish went in and came out going. Swish, swirl, splash!\n\n\"No turning!\" cried the oldest fish. \"You've had your Fin day!\"\n\nBut one of them, slow and wide, nosed into the loop. In the narrow ring he could only swim straight ahead. Here he swung his great tail around and never touched the bank.\n\n\"Well,\" he said. \"Look at that.\"\n\nA second old fish tried it.\n\nFlip went around on a fin and a half. And around again.\n\n\"Are you coming or going?\" somebody called.\n\n\"Both!\" called Flip.",
+        "intentIds": [
+          "139c608c",
+          "84455948"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-12.md",
+        "kind": "draft",
+        "before": null,
+        "after": "Then the craziest thing happened.\n\nIt rained. It rained all day, and it rained all night. Plip, plop, plip, plop... PLOOSH!\n\nBy morning the water was over the rocks. It was halfway up the log. It was right over the bank and running into the grass.\n\n\"Flip!\" called Flirt. \"Look!\"\n\nThe next pond over had spilled too. And the one after that. And the one after that! Now they were all joined up.\n\nThen the newcomers came.\n\nA crowd of tadpoles wiggled through the grass. A snake swam by with its chin held high. Two otters floated past on their backs, with raindrops bouncing off their bellies.\n\nAnd fish! Fish that Flip had never seen before. Little silver ones flashed past his nose. A stripy one stopped and looked him right in the eye.\n\n\"Which pond did you come from?\" Flip asked.\n\n\"That one,\" said the fish. \"No, wait. The one past that one!\"\n\nFlip swam out over the grass. Yesterday, this was where Circle Pond stopped.\n",
+        "intentIds": [
+          "bd49f07e",
+          "9d462ff6"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-13.md",
+        "kind": "draft",
+        "before": null,
+        "after": "Fin day still comes to Circle Pond. The young fish flip and splash, and everybody cheers. Then they swim whichever way they like.\n\nSome go coming. Some go going. Some go right out of the pond to learn what the otters know. And anyone can change who they play with.\n\nFlirt is friends with Flip but chooses to join a school of catfish. They are fun, swim deep and tickle when you swim past them.\n\n\"Come down and see!\" Flirt calls.\n\nFlip dives. Whiskers brush his belly. He laughs so hard he blows bubbles.\n\nAnd Jack?\n\nJack decided to leave! He was only a bully because people picked on him. Out in the big new world, he gets to just be another dude with a good story.\n\n\"How'd you lose that fin?\" a tadpole asks him.\n\n\"Raccoon,\" says Jack. \"Want to hear about it?\"\n\nAnd off they swim, Jack talking the whole way.\n\nAnd Flip? Oh, the pond has an idea about Flip.\n",
+        "intentIds": [
+          "bd49f07e",
+          "c6a24027",
+          "2e94a93c"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      },
+      {
+        "path": "draft/section-14.md",
+        "kind": "draft",
+        "before": null,
+        "after": "Look at Circle Pond now.\n\nIt is still mostly round, a bit like a donut. The big island still sits in the middle, with the big old tree on top. But there is the turtle's loop, where any fish can turn around. And there is a gap in the bank, where a snake is slipping out and a whole school of new fish is pouring in.\n\n\"Flip! Flip!\" the fish call.\n\nFlip is the youngest elder ever elected to run the pond!\n\nJust then a little fish spins in circles right in front of him. Up comes a cloud of mud. Out pokes a nose.\n\n\"Am I in trouble?\" asks the little fish.\n\n\"Can you see where you're going?\" asks Flip.\n\n\"No.\"\n\n\"Me neither.\"\n\nThey wait for the mud to settle. Then Flip swims one way and the little fish swims the other. She jumps clear over the log and splashes the old turtle right on the nose.\n\nThe turtle just sits back and grins.",
+        "intentIds": [
+          "2a804c0b",
+          "bd49f07e"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "composer · anthropic/claude-fable-5-2"
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "agent": "provenance",
+        "severity": "warning",
+        "text": "14 real-world claims rest only on the AI: sauce/genre.md (lines 20, 21, 22, 25, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37). Cite sources or confirm them yourself.",
+        "resolved": false,
+        "escalated": true
+      },
+      {
+        "agent": "continuity",
+        "severity": "issue",
+        "text": "Sections 07 and 08 tell the same escape twice. Section 07 ends with Flip already safe: \"straight for his just-right rock. In he went, tail and all. He lay very still... 'Ha!' said Flip. 'Can't catch me!'... Then he went to swim out from under the rock. And he went sideways.\" Section 08 then starts again: \"Flip did not stop until he was under his rock, belly flat in the mud... He waited. No paw. No teeth. Only quiet.\" After that he celebrates again (\"It didn't catch me!\") and finds he can't swim straight again (\"The spin went wobbly. He tipped sideways\"). A listener hears Flip hide, cheer and tip sideways twice, and section 07's page-turn reveal is spent before 08 repeats it. The event happens once in the timeline (FD-1 morning: bite, escape, discovery of the half fin). Suggested direction: section 07 ends at the bite and the dive to the rock. Section 08 then carries the quiet, the relief, Flirt's arrival and the sideways wobble. Alternatively, 07 keeps the 'went sideways' cliffhanger, and 08 opens after Flip is out from under the rock, dropping its repeated hiding-and-waiting lines.",
+        "resolved": true,
+        "escalated": false
+      },
+      {
+        "agent": "continuity",
+        "severity": "warning",
+        "text": "The order of Fin day differs between section 03 and section 09. Section 03 has the judging first and the flipping after: \"'Coming,' they say. Or, 'Going.' And that is that... Then comes the party! The young fish flips around a few times and settles in with a partner who swims the other way.\" Section 09 reverses it: \"First came the flipping. Every young fish got a few last flips... Then came the looking.\" A listener who learned the ritual in 03 will hear it run backwards on the day itself. Sauce (culture.md) has the flips coming just before the fish settles with a partner, and says Fin day is the last chance to turn around. Section 09's order (last flips, then the ruling, then pairing) fits that \"last chance\" idea. Suggested direction: change section 03 so the flips come first, then the elders' ruling, then the pairing. Or change 09 to match 03. Either way, keep the two consistent.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "continuity",
+        "severity": "info",
+        "text": "The action rewinds across the page turn from section 06 to section 07. Section 06 ends with Flip already lunging: \"He flicked his tail, opened his mouth wide, and shot up at that worm —\". Section 07 then starts the approach again: \"Wiggle, wiggle went the worm. Flip swam up close. Closer. He opened his mouth wide.\" Read aloud, Flip opens his mouth wide twice and the lunge seems to restart. Suggested direction: open 07 mid-lunge (for example, \"Then he saw it.\"), or end 06 before he shoots up.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "audience",
+        "severity": "warning",
+        "text": "In section-13.md, the passage 'He was only a bully because people picked on him. Out in the big new world, he gets to just be another dude with a good story.' has two stumbles for an under-8 read-aloud audience. First, calling fish 'people' is jarring in an animal story, and stating that Jack was picked on comes out of nowhere since no earlier scene shows anyone picking on him. Second, 'another dude' shifts abruptly out of the timeless storybook voice used in sections 1 through 12. Consider changing 'people' to 'other fish' (or 'the big fish'), showing a small hint of Jack's hurt earlier if that motivation stays, and phrasing his fresh start in the same simple, concrete storybook voice as the rest of the book.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "audience",
+        "severity": "info",
+        "text": "In section-13.md, the text jumps across three distinct visual moments in a single spread: the new Fin day celebration, Flip diving with Flirt and the ticklish catfish, and Jack swimming away with a tadpole. Because this format pairs each section with one facing illustration, a young child looking at the picture can only see one of those scenes. Consider focusing the section around one main visual moment (such as Flip laughing in the catfish whiskers, or Jack heading out into the wider water) so text and illustration align cleanly.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "voice",
+        "severity": "info",
+        "text": "Section 10: “He was, too. Great muddy lumps of it.” This lands the author’s “breaking new ground - literally” joke in the same blunt, playful voice. Keep the muddy punch line.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "voice",
+        "severity": "info",
+        "text": "Section 14: “No.” “Me neither.” Flip’s deadpan answer lets the reader see what kind of elder he’ll be without spelling it out. That restraint fits the author’s closing beat: “The turtle just sits back and grins.”",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "warning",
+        "text": "Unverified: \"Reading aloud to young children runs at roughly 100–130 words per minute, so a 20-minute read-aloud corresponds to about 1,500–2,500 words.\". The CPB-Lex study of 2,146 picture-book read-aloud videos found an average of 95.4 wpm (SD 28.9), and NICHD's Put Reading First recommends 80–100 wpm for follow-along recordings, so no source states 100–130 wpm; adult oral reading averages 183 wpm. The claim's own arithmetic is also inconsistent: 20 minutes at 100–130 wpm is 2,000–2,600 words, whereas at ~95 wpm it is about 1,900.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "warning",
+        "text": "Unverified: \"A roughly 2,000-word children's book over 12–14 spreads puts about 140–170 words on each text page; a 40- or 48-page book with the same words gives about 80–120 words per page.\". No source gives these figures. Sources say picture books average 15–30 words per page, with a suggested ceiling of 50, and treat 2,000 words as early-reader length (500–2,500 words over 32–64 pages). The claim's arithmetic also only works if 2,000 words are divided per spread rather than per page, or if many pages carry no text.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"In a 32-page children's book, front and back matter (title page, copyright, dedication) sit outside the story spreads and do not count toward the story's word budget.\". Source: https://www.neolemon.com/blog/picture-book-page-layouts-standard-formats-for-self-publishers/",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "warning",
+        "text": "Unverified: \"Books for children under 8 are usually read aloud by an adult while the child listens and looks at the pictures, so the text is written for the ear first.\". The AAP recommends reading picture books aloud from infancy, and NIEER and Reading Rockets say good read-aloud books use rhythm, rhyme and repetition. The excerpts do not clearly state that books for under-8s are usually read aloud by an adult or written for the ear first; the relevant snippets are cut off.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "warning",
+        "text": "Unverified: \"Young children's books are often read aloud repeatedly, so rhythm, repetition and refrains matter as much as meaning.\". Sources (NAEYC, NIH studies) support that young children benefit from repeated readings of the same book. None states that rhythm, repetition and refrains matter as much as meaning.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"In children's books the child protagonist should solve the problem themselves; adults support but do not rescue.\". Source: https://kidlit.com/writing-child-characters/",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Raccoons catch fish and other aquatic prey with their forepaws at the water's edge (draft: a raccoon fishes for Flip with its paw and attacks fish in the pond).\". Source: https://www.nwf.org/Magazines/National-Wildlife/2014/AprilMay/Animals/Raccoons",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "issue",
+        "text": "Contradicted: \"Freshwater (river) otters float on their backs (draft: two otters float past on their backs in flooded ponds).\". The NPS, Seattle Aquarium and National Aquarium say river otters swim belly-down and do not typically float on their backs. Floating on the back is a trait specific to sea otters, which would not be found in freshwater ponds. Source: https://www.nps.gov/subjects/aknatureandscience/wildlifemarineotters.htm",
+        "resolved": false,
+        "escalated": true
+      }
+    ],
+    "questions": [
+      {
+        "text": "Children's books usually let the young hero cause the change himself. Right now the turtle digs, Jack speaks up and the rain floods the pond, and then Flip is elected elder. What does Flip do to earn it? For example, he could help the turtle dig, be the first through the loop, stand up to the elders beside Jack, or guide the little fish safely through the flood. Or do you want the election to rest simply on who he is?",
+        "intentIds": [
+          "2a804c0b",
+          "139c608c",
+          "84455948",
+          "bd49f07e"
+        ]
+      }
+    ],
+    "decisions": [
+      "Book length and layout: 14 sections, one per spread, about 2,000 words, with 14 facing illustrations (standing authorization on length).",
+      "Sections 07 and 08 now tell the raccoon escape only once, as the continuity checker asked.",
+      "The name stays Flip (you said 'call him Flip for now'). Flirt keeps her name. The draft says 'partner', never 'mate'.",
+      "The fin rule in sauce: a smaller right fin means going (your rule, from Flirt). A smaller left fin means coming is kept only as an AI inference. The draft never states it; on Fin day it only shows the elder looking at where Jack's fin used to be.",
+      "The turtle: he was away from his log because he was already digging, and saw the attack from there. He doesn't tell the elders. He only asks Flip 'How's your fin?' and says he saw the raccoon. The attack isn't given as his reason for digging.",
+      "After Fin day, Flip stays without a partner until the loop opens.",
+      "Section 10: the turtle can talk, the digging is over by the bank, Flip is there to see Jack's stand, and the elders block the channel by bunching up in front of it.",
+      "Your words for Jack, changed for young listeners. 'wrong to block expansion' became 'It's wrong to block him.' The 'literally' of 'breaking new ground' became the narrator's 'He was, too. Great muddy lumps of it.' Your 'progress' line is kept almost word for word.",
+      "Your other typed lines (catfish, Jack leaving, youngest elder) keep their wording; only capitals and punctuation are tidied. 'cat fish' is joined into 'catfish'. 'The turtle just sits back and grins.' is used exactly and ends the book.",
+      "The snakes and otters arriving after the rain are friendly. Flip shows no fear of them.",
+      "Small invented beats kept, each easy to cut:\n- 'for breakfast' on page 1\n- the turtle's one-eye peek\n- orange-and-white fish\n- 'The log has eyes!'\n- Flip teaching a little fish the bug trick\n- 'Only since yesterday' on Fin day\n- Flirt's 'Come down and see!'\n- catfish whiskers that tickle\n- the tadpole asking Jack about his fin\n- the little fish in the mud cloud with new elder Flip on the last page",
+      "The pond still looks like a donut at the end. The rain overflows its edges, but it doesn't erase Circle Pond.",
+      "The general format guidance in genre.md that rests only on the AI stays tagged as an AI guess. The generic picture-book, early-reader and chapter-book length facts that your storybook choice made irrelevant were dropped.",
+      "Sauce gains a timeline event: Flirt finds Flip at his rock after the attack, and both expect him to be made a going fish."
+    ],
+    "proposedFixes": [
+      "Put the whole book in present tense to match your closing line. Sections 05–12 are currently in past tense; this also turns 'Jack decided to leave!' into 'Jack decides to leave!'.",
+      "Section 03: put the Fin day ritual in the order page 9 uses: last flips, then the elders' ruling, then settling with a partner.",
+      "Section 07: open mid-lunge on 'Then he saw it.' so Flip doesn't open his mouth wide twice across the page turn.",
+      "Section 13: change 'because people picked on him' to 'because the other fish picked on him'. These are your exact words, so this is your call at review. Keep 'another dude', which is your voice.",
+      "Add one small earlier hint that Jack gets picked on, for example a young fish teasing him about his missing fin in section 05. That way his reason for bullying doesn't come out of nowhere in section 13.",
+      "Split section 13 in two. One page has Fin day still celebrated and Flirt with the catfish; the next has Jack leaving with his story. Each scene then gets its own picture, making 15 spreads in a 40-page book.",
+      "Section 12: have the otters roll, dive and play instead of floating on their backs. Floating on the back is a sea-otter trait.",
+      "genre.md: replace the read-aloud speed with the sourced figure of about 95 words per minute (2,000 words is about 20 minutes). Mark the 140–170 words-per-page figure as the AI's own arithmetic for this storybook layout, not an industry norm."
+    ],
+    "ensembles": [
+      {
+        "path": "draft/section-01.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-01-A-drafter-claude.md",
+            "findings": 3,
+            "used": "The plain statement \"The ring is narrow.\", \"round and round\" for the ring, and the turtle getting one small, unexplained action. I dropped the matched predator descriptions and the \"Who swims here? Fish!\" ending the voice checker flagged."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-01-B-drafter-gemini.md",
+            "findings": 1,
+            "used": "Only the idea of looking down from above to match the facing picture. I dropped the guided-tour prompts (\"Trace the water with your finger\", \"Look closer\") the voice checker flagged."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-01-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "Most of the structure: the donut seen from up high, the hole that is really an island, the turtle opening and shutting one eye, \"But turn around?\", and the ending with a little fish flying over the log. I moved it into present tense."
+          }
+        ],
+        "skipped": [],
+        "notes": "About 150 words, one text page facing the picture of the whole pond from above. Everything in the plan is here: the donut shape, the big island, the big old tree, the raccoons and kingfishers, the turtle on his log, and the ring too narrow for the biggest old fish to turn around.\n\n- **Tense:** I wrote it in present tense, because your own line for the ending (\"The turtle just sits back and grins.\") is in present tense and you told the story that way. The other sections need to match.\n- **Ending:** I ended on a little fish jumping the log rather than a question to the listener. The checker found the question endings sounded like a grown-up quizzing children. The fish is not named, so section 2 is free to introduce the young fish, and Flip, however it likes.\n- **Spelling:** I used your spelling, \"donut\".\n- **Details I added that are not in sauce:**\n  - \"for breakfast\": sauce says only that the predators hunt the young fish. This also quietly sets up the morning the raccoon attacks. It is easy to cut.\n  - The turtle opening one eye and shutting it again: sauce says only that he is sleepy.\n  - \"BIG\" is in capitals because you wrote it that way."
+      },
+      {
+        "path": "draft/section-02.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-02-A-drafter-claude.md",
+            "findings": 1,
+            "used": "The present tense; the spine of the section (little fish any which way, grown-ups one way only, some coming and some going); the refrain 'Coming and going, going and coming. That's the way it's always been.'; 'Round and back. Up and over.'; the capitalised TROUBLE. Dropped 'good advice', which the voice checker flagged as generic, and the closing line about one little fish in trouble every day."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-02-B-drafter-gemini.md",
+            "findings": 4,
+            "used": "The blunt turn from the rowdy little fish to the grown-ups, which the voice checker liked, and the idea of ending on a look ahead to the day the little fish get a direction. Dropped 'pick a way' (the continuity checker showed it contradicts the elders deciding), the inverted opening and the staged 'uh-oh!'."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-02-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The turtle opening one eye and 'The log has eyes!'; 'in the face and not at the tail'; teaching the little fish where to hide; the grown-up's 'Down here. Now.'; the little fish doing a whole loop on the way down, and the point that little fish can still turn. All moved from past to present tense."
+          }
+        ],
+        "skipped": [],
+        "notes": "- **Tense:** I wrote in the present tense. Your one keep-exact line for the ending, \"The turtle just sits back and grins.\", is in the present, and you told the whole story to us that way. If section 01 ends up in the past tense, this section needs to be switched to match.\n- **Naming:** The adults are \"grown-ups\" or \"grown-up fish\" here, not \"big fish\". That keeps them distinct from the very biggest, oldest fish (the elders) who can't turn around.\n- **Refrain:** It is built on your own phrase, \"that's the way it's always been\". Later sections can echo it at Fin day and bend it once the turtle's loop opens.\n- **Details I added:**\n  - The fish are \"orange and white\". Sauce only says they look like koi.\n  - A little fish yells \"The log has eyes!\" as the way the young fish make fun of the turtle.\n  - The grown-ups teach the little ones where to hide when a kingfisher flies over. This replaces the general \"advice\" with something concrete, and reminds the listener of the predators on the island.\n- **Ending:** The section ends on \"Little fish can still turn around. For now.\" It points toward Fin day without saying the fish choose their direction, since the elders decide. It works whether the next section is Fin day or Flip.\n- **Length:** About 180 words, a little over the 140–170 guide per page. If it has to come down, \"Round and back. Up and over.\" is the easiest cut.\n- **Picture:** The facing illustration can show little fish leaping and splashing, the turtle with one eye open on his log, and the calm grown-ups passing in pairs."
+      },
+      {
+        "path": "draft/section-03.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-03-A-drafter-claude.md",
+            "findings": 4,
+            "used": "The overall shape: the custom explained in present tense, with a past-tense tease at the end. Also the lines '\"Coming,\" they say. Or, \"Going.\"' and 'And that is that, for the rest of your life', which the voice checker judged close to the author, and the left-fin, right-fin inspection, reworked so it ends on a joke instead of repeating one beat."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-03-B-drafter-gemini.md",
+            "findings": 3,
+            "used": "The word 'solemn' for the elders, and the idea of following the no-turning rule with a blunt, slightly odd aside. I used the author's own point (lots of fish are still small enough; the old fish set the rules) instead of the bubble image."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-03-C-drafter-gpt.md",
+            "findings": 1,
+            "used": "The idea of closing on something a fish does, not a bare countdown. I did not use its dialogue scene with Flip and Flirt, because this section may come before they are introduced."
+          }
+        ],
+        "skipped": [],
+        "notes": "This is one text page of about 165 words, written to face the picture of the huge, solemn elders in the narrow ring.\n\n- **Elders' size:** I tied it to the established rule (too big to turn around) and dropped 'fill the water from bank to bank / bank to island'. The continuity checker showed that image would block the ring and could mislead the illustrator.\n- **The fin joke:** the elders look left, right, then left again, and the next line says most fins look about the same but the elders say they can tell. That stays their claim, as sauce records it. I did not say which bigger fin means which direction, because you have only decided Flirt's case.\n- **The no-turning rule:** 'Lots of fish are. The old fish set the rules.' follows your own explanation closely.\n- **Partners:** I wrote 'settles in with a partner who swims the other way' and left out 'beside' and 'always face to face', which the checker flagged as easy to draw wrongly.\n- **The close:** it ends on young fish already practicing their flips, not a rhyme or a question to the listener. That follows the voice checker's advice and quietly points to Flip and Flirt without naming them.\n- **Assumptions:** no draft sections exist yet, so I used no heading and no named characters. If the neighbouring sections use headings, or tell the custom in a different tense, this one should be matched to them."
+      },
+      {
+        "path": "draft/section-04.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-04-A-drafter-claude.md",
+            "findings": 2,
+            "used": "The overall shape and present tense: \"This is Flip.\", the Squirt!/Whoosh! pair, the nose-to-tail \"Traffic jam!\", \"Flip doesn't care one bubble\" (which the voice checker praised), \"Left fin, right fin\", and the closing line about looking very, very hard. I dropped its four-trait opening list, which the checker flagged."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-04-B-drafter-gemini.md",
+            "findings": 2,
+            "used": "Nothing directly. Its dripping turtle confirmed the picture cue. I avoided its trait list and its triple-cued fin ending, both flagged by the checker."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-04-C-drafter-gpt.md",
+            "findings": 1,
+            "used": "\"BOO!\" said the mud (moved to present tense), the squirt \"between the eyes\" with the turtle blinking and \"Drip, drip\", the bug-snatching tip to a little fish (\"Wait till it gets to the edge. Now!\") as a way to show Flip is friendly and smart, and the joke that he blocks traffic in both directions, loosened as the checker asked."
+          }
+        ],
+        "skipped": [],
+        "notes": "About 165 words, one text page facing the planned picture of Flip mid-leap over the log with the turtle dripping. That is a little over the 140–150 guide but within the 140–170 range in sauce.\n\n- **Opening:** The checkers found the trait lists in A and B stock, so I open with one blurt in your own words (\"He's super bold\") and let the antics show the rest.\n- **Friendly and smart:** These are shown by Flip teaching a little fish the bug trick. That small beat is an invention borrowed from candidate C and is not in your notes; cut it if you'd rather not have it.\n- **Your wording:** \"He knows enough to stay safe without them\", \"a rock that is just the right size\" and \"learned everything he can from the old fish\" stay close to how you put them.\n- **Ending:** The fin detail is stated once, and the last line points toward Fin day without telling the listener what to wonder.\n- **Tense:** I used present tense because your own plot notes are in present tense (\"Flip wakes up hungry\"). If the other sections come out in past tense, this one should be matched to them.\n- **Assumptions:** The section assumes earlier sections have already introduced Fin day and coming and going fish. There is no heading, because no heading convention exists yet.\n- **Left out:** Flirt and Flip's wish to be a coming fish are not here, since the plan does not put them in this section."
+      },
+      {
+        "path": "draft/section-05.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-05-A-drafter-claude.md",
+            "findings": 2,
+            "used": "The plain opening on Flirt's smaller right fin, the 'Flip, flip, settle' refrain (which matches culture.md and can be echoed on Fin day), and 'giggled bubbles'."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-05-B-drafter-gemini.md",
+            "findings": 3,
+            "used": "Only the idea of ending each flip nose to nose, which C also has. I left out the 'oh, how they hoped' sweetness and the lurking-villain framing the voice checker flagged, and the whiskers."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-05-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The overall shape: a scene played in dialogue and action. Specifically Flip's nod, shake, 'Ready!'; Flip spreading his identical fins and tucking them in; 'Move over, squirt' and the wake that sends Flip bobbing; Flirt's 'Again?'; and the tail slap."
+          }
+        ],
+        "skipped": [],
+        "notes": "I built the section on C's scene, because it shows the excitement, the nerves and Jack's bullying through what the fish do, and the checkers found nothing wrong with it. I added A's 'Flip, flip, settle' refrain for the read-aloud rhythm.\n\nThe ending is deliberately blunt. The voice checker said A's one-glance-per-line close was a staged cliffhanger, so Jack simply stays and watches Flirt. That still pulls toward the next page and gives the illustrator the planned picture: Flip and Flirt practicing while Jack watches.\n\nJack's lost fin is stated as a plain fact, with no hint yet of why he bullies. His bullying is carried by 'Move over, squirt' and the wake.\n\nThe section runs about 155 words, slightly over the 140–150 guide. If the page is tight, the line to cut is 'He swam the coming way already.'\n\nI used 'friend', as sauce has it, rather than A's 'best friend'. There are no author image lines for this section, so none appear."
+      },
+      {
+        "path": "draft/section-06.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-06-A-drafter-claude.md",
+            "findings": 2,
+            "used": "The opening sentence, which follows your own wording. Flip's \"Huh. That's weird.\" and the turn to \"More bugs for me!\", which the voice checker said sounds like you. The \"two matching fins\" reminder before the bite. The lunge cut off mid-sentence for the page turn. I dropped the three-beat patterns the checker flagged (\"Rumble-tummy hungry…\", \"Wiggle. Wiggle. Wiggle.\", \"One, two, THREE!\")."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-06-B-drafter-gemini.md",
+            "findings": 2,
+            "used": "The idea of noticing there is no turtle to squirt, and the shadows at the end of the log as the only raccoon hint. I left out the \"hollow as a drum\" simile and the zoomed/zipped doubling the checker flagged, and the guess that the turtle rolled off in his sleep."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-06-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The main structure and the plainest voice. Flip arrives with a mouthful of water ready to squirt, finds \"No turtle. Not even a toe.\", and lets the water dribble out. He searches both sides of the log (\"Not so much as a gnat\") before the worm appears, and says \"Better than a bug.\""
+          }
+        ],
+        "skipped": [],
+        "notes": "This section runs about 160 words, sized for one text page, with no heading. It follows your plot beat for beat: Flip wakes hungry, goes to the log, finds no turtle, thinks it's weird, shrugs it off, sees the big juicy worm at the end of the log and goes for it.\n\n- **Base:** I built on C's version, which had no checker complaints and the most offhand humor. Flip shows up with a mouthful of water for the turtle and has to let it dribble out.\n- **From A:** I added the \"That's weird\" / \"More bugs for me!\" turn, which the voice checker singled out as sounding like you.\n- **Dropped:** I left out the stacked three-beat patterns and stock similes the checkers flagged in A and B.\n- **Set-ups:** \"Two matching fins\" reminds the listener that Flip's fins are identical just before he loses half of one. \"Where the shadows were deep\" is the only raccoon hint in the text, so the illustrator can hide a raccoon there and the reveal waits for the page turn.\n- **The turtle:** The text does not say why he is missing. That he is away digging is still only an AI guess in sauce.\n- **Ending:** The section stops mid-lunge so the next page can open on the CHOMP."
+      },
+      {
+        "path": "draft/section-07.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-07-A-drafter-claude.md",
+            "findings": 3,
+            "used": "The opening that carries the wiggle over from the page before, the \"Then he saw it\" beat, the \"That was not a worm. That was a claw!\" turn, the masked eyes over the end of the log, the just-right rock as the hiding place, and the joyful all-over wiggle. I dropped the SPLASH/SNAP/CHOMP triple and the \"He was safe. He was not caught!\" explanation that the checker flagged."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-07-B-drafter-gemini.md",
+            "findings": 3,
+            "used": "The hooked claw on a paw as the odd detail that gives the trick away, and the idea of ending on a question about his right side. I dropped the \"Worms did not…\" triple, the polished-bone simile and the pile of sound effects."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-07-C-drafter-gpt.md",
+            "findings": 1,
+            "used": "The spine of the action: \"snapped his mouth shut and dived\", the tail slapping the water, a single SPLASH and a single CHOMP with room around it, \"Flip didn't look back\", \"In he went, tail and all\", lying very still, and \"No splash. No paw.\" I replaced the vague \"didn't feel right\" ending with something concrete."
+          }
+        ],
+        "skipped": [],
+        "notes": "The section runs about 150 words, sized for one text page.\n\nIt follows your order of events: the wiggle, Flip seeing the trick almost too late, the hard dive, CHOMP, \"Ouch!\", the getaway, the joy of not being caught, and then the first hint that something is wrong.\n\n- **Sound words:** The checkers found the candidates' sound effects too regular and too many. I kept one SPLASH and gave CHOMP and \"Ouch!\" their own lines, so they land as the loud moment when read aloud.\n- **Flip's relief:** Rather than say he is relieved, he says \"Ha! Can't catch me!\" and wiggles. That is bold Flip, and listeners already suspect what he doesn't.\n- **Scary but safe:** The raccoon is only a claw, a paw and masked eyes. The bite is only a sound, with no wound described.\n- **The turtle:** He is not in the text, as planned. He can be watching from a distance in the picture.\n- **Facing picture:** The claw at the end of the log, the masked eyes, the splash, and Flip diving.\n\nTwo choices are mine and worth checking against the next section:\n\n- **The hiding place:** Flip hides under his just-right rock. The rock is your detail, but using it here is my choice.\n- **The last line:** The page ends on \"And he went sideways.\" It is a concrete clue to pull the page turn, and the missing half fin is left for the next section to reveal. If that section opens differently, this line is the one to adjust."
+      },
+      {
+        "path": "draft/section-08.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-08-A-drafter-claude.md",
+            "findings": 2,
+            "used": "The thump-thump-thump heartbeat and shaking tail; the exchange \"Maybe the elders won't notice\" / \"They'll notice. Fins are all they look at\" (the checker singled this out as the author's voice); Flirt's small fin as \"The small one. The going one.\"; the closing line \"Tomorrow was Fin day.\" Dropped the leaf simile the voice checker flagged and the sunset staging."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-08-B-drafter-gemini.md",
+            "findings": 3,
+            "used": "\"A laugh fizzed right out of his gills\" (praised by the voice checker), hiding under his sleeping rock, and the idea that the two name the result out loud (\"Going... Same as...\"), though here Flip says it. Dropped the doubled \"ragged, jagged stub\" the checker flagged."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-08-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The overall shape: Flirt's voice bringing him out from under the rock, \"It didn't catch me!\", the spin that tips sideways, \"Wait. Your fin.\", \"ragged edge\", \"For a while neither of them swam\", and Flip slowly turning to see her face. Replaced its softer \"Till tomorrow\" ending with a dread ending, as the plan asks."
+          }
+        ],
+        "skipped": [],
+        "notes": "About 155 words, one text page for one spread. The beats run in plan order: panic under the rock, joy at being alive, the wobbly spin that gives the fin away, then both fish understanding what it means. The facing picture is in the text: Flip looking back at his ragged fin with Flirt beside him.\n\nChoices to check:\n- **The rule is said out loud, the feeling is not.** Flirt looks at her own small right fin and Flip says \"Going. Same as you.\" A young listener can put it together without anyone explaining how they feel.\n- **The ending.** Flip turns to see Flirt's face, \"Today he still could\", then \"Tomorrow was Fin day.\" That points at what Fin day will take away (turning around, facing her) and leaves the dread to the page turn.\n- **Wobble, no simile.** The spin just \"went wobbly\" and he tips sideways, as the voice checker advised.\n- **Opening.** The section starts with Flip already fleeing to his rock, so it should follow whatever dive and CHOMP end section 7. I could not see section 7, so that join is unchecked.\n\nFor sauce, as the continuity checker noted: this section adds a meeting the timeline does not have yet. Flirt finds Flip at his rock after the attack on the day before Fin day, sees the half fin, and both expect him to be made a going fish. Sauce should gain that timeline event and the matching belief.\n\nThere are no author pictures in the draft, so the section has no image lines."
+      },
+      {
+        "path": "draft/section-09.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-09-A-drafter-claude.md",
+            "findings": 3,
+            "used": "The opening \"Fin day!\" and the wiggly row. The flipping as its own beat with a splash refrain. The elder peering at \"the place where Jack's left fin used to be\" and peering \"a long, long time\" at Flip's fin. Jack puffing up. I dropped the doubled \"Everybody knew that\" / \"That's the way it's always been\" (voice checker) and the closing scritch (continuity checker)."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-09-B-drafter-gemini.md",
+            "findings": 4,
+            "used": "Only the idea of the young fish coming forward one at a time. I dropped the elders lying \"across\" the ring, the \"heart sank like a stone\" simile and the closing question, all flagged by the checkers."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-09-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The elder's call \"Right fin's smaller. Going!\", repeated word for word for Flirt and Flip. Flirt wiggling her tail at Flip. Flip's \"Only since yesterday.\" \"Jack with Flirt!\" The closing image: Flip can see Jack's face, but all he can see of Flirt is her tail."
+          }
+        ],
+        "skipped": [],
+        "notes": "This section runs about 160 words, slightly over the 140–150 page target because the three rulings each need a line.\n\nThe structure is celebration first, then three rulings in the same pattern, so a listener hears the same words fall on Flirt and then on Flip. Flip is not shown paired with anyone.\n\n- **Ending:** I closed on C's tail image, not A's \"scritch... scritch... scritch\". The scritch would make the draft state that the turtle is already digging on Fin day, which is still an AI guess in sauce. If you confirm he is digging by then, the scritch can go back in as a page-turn pull.\n- **Invented line:** \"Only since yesterday,\" said Flip, is not in your notes. I kept it because it sounds like Flip: bold and unbothered by what the elders think. The elder ignores it. Cut it if you'd rather Flip stay silent.\n- **Jack's ruling:** The text only shows the elder looking at where Jack's left fin used to be and calling \"Coming!\" It does not state a rule that a smaller left fin means coming, since that rule is an AI inference.\n- **Elders:** They stay in place, \"too big to turn around\", and the young fish swim up to them, so nothing in the text or the picture has an elder turning or lying crosswise.\n- **Flipping:** \"A few last flips\" keeps your \"a few times\" without fixing a number.\n- **Picture:** No picture line was added, since you have not placed one. The text names the row of young fish, the elders and Flip's torn fin for the facing illustration."
+      },
+      {
+        "path": "draft/section-10.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-10-A-drafter-claude.md",
+            "findings": 3,
+            "used": "The \"Scrape. Scrape. Scoop.\" refrain that opens the section and trails off at the page turn; \"not sleeping at all\"; the elders' \"That is not the way it has always been!\"; \"Jack, of all fish!\"; the fish with no left fin pushing to the front; the turtle simply digging on at the end."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-10-B-drafter-gemini.md",
+            "findings": 4,
+            "used": "The elders as \"big and grumpy\" blocking the new channel, and \"boomed\". Its near-verbatim Jack speech was dropped because the audience and voice checkers found it too adult."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-10-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The overall shape: Flip present and hearing the digging; the turtle's \"How's your fin?\" / \"You saw?\" / \"I saw that raccoon\" exchange; the turtle saying in plain words what he is digging; \"Let him dig.\" and \"Flip knew that voice\"; the biggest elder opening his mouth as the turtle carries on."
+          }
+        ],
+        "skipped": [],
+        "notes": "About 165 words, one text page facing the planned picture: the turtle digging, the elders bunched at the channel, Jack pushing to the front.\n\nI built on candidate C, the only one with no checker findings, and added A's sound refrain and its \"Jack, of all fish!\".\n\n**Flip is in the scene.** Sauce lists only the turtle, the elders and Jack at the digging site. I put Flip there because he is the character the child follows, and because the turtle's \"How's your fin?\" reveals that he saw the attack in four words. The turtle does not say why he is digging or link it to the attack, so that meaning stays open pending your answer.\n\n**Your words for Jack, and where I changed them:**\n- \"wrong to block expansion\" became \"It's wrong to block him.\" The audience checker found \"expansion\" too hard for under-8 listeners.\n- \"breaking new ground - literally -\" keeps \"He's breaking new ground\" in Jack's mouth. The \"literally\" moved to the narrator as \"He was, too. Great muddy lumps of it.\" This follows the voice checker's advice to let the visible digging carry the joke.\n- \"progress, whether its progress others agree with or not\" became \"That's progress, whether you agree with it or not.\" I kept \"progress\" as the one stretch word.\n\n**Checker fixes:**\n- The loop is described as a path (\"Swim out, swim around, come back the other way\"), not a turning spot, so the biggest elders can use it later.\n- Nothing says \"that morning\". The scene sits after Fin day, with Flip already swimming the going way.\n\n**AI choices to confirm for sauce:**\n- The turtle speaks.\n- The digging site is \"over by the bank\".\n- Flip witnesses Jack's stand.\n- The elders block by bunching up in front of the channel.\n\nThe loop is still unfinished at the end; the trailing \"Scrape. Scrape...\" hands over to the next section."
+      },
+      {
+        "path": "draft/section-11.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-11-A-drafter-claude.md",
+            "findings": 2,
+            "used": "The first fish who goes in going and \"came out... coming!\", the young fish gasping \"Can she DO that?\", the paired lines of going fish coming out coming and coming fish coming out going, the \"Swish, swirl, splash!\" sound line, and the old fish described as \"slow and wide\". I dropped the dark-cloud ending the voice checker flagged as stock."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-11-B-drafter-gemini.md",
+            "findings": 2,
+            "used": "The idea of a pause before the first fish dares, written as plain action (\"At first nobody went in\") instead of the \"heartbeat\" and \"broke the spell\" cues the checker flagged. Also the glimpse of Flip's bitten fin as he swims the loop, cut down to \"a fin and a half\"."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-11-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The opening (last lump of mud, water rushing through the gap, \"The loop was open!\"), the elder's \"No turning! You've had your Fin day!\", the big old fish who swings his tail without touching the bank and says \"Well. Look at that.\", the second old fish, and the closing exchange \"Are you coming or going?\" / \"Both!\"."
+          }
+        ],
+        "skipped": [],
+        "notes": "The section is about 155 words, one scene for one text page, facing the picture of fish swirling through the new loop. It runs in the plan's order: the turtle finishes the loop, one small fish tries it, everybody piles in, the oldest fish object, two of them turn around anyway, and Flip swims it for fun.\n\n- **Flip:** he does nothing heroic, as the plan asks. He goes around \"on a fin and a half\" and answers \"Both!\". That line is the coming/going refrain broken open, and I ended the page on it.\n- **Ending:** I dropped Candidate A's dark cloud. The voice checker called it stock, and \"Both!\" is the stronger page turn. Section 12 can open on the rain by itself.\n- **Refrain:** \"That's the way it's always been\" comes from your own wording of the pairing rule. No earlier sections were in front of me, so if they settle on a different refrain, this line should be matched to it.\n- **Who calls out:** I left the last question to \"somebody\" rather than Flirt, so the page does not suggest anything about the two of them re-pairing while the question about Flip's role is still open.\n- **Turtle:** he only finishes the digging here. I saved your line about him sitting back and grinning for the ending.\n- **Format:** no heading and no image line, since none exist in the draft yet."
+      },
+      {
+        "path": "draft/section-12.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-12-A-drafter-claude.md",
+            "findings": 3,
+            "used": "The opening line (the author's own phrase, moved to past tense), the 'It rained. It rained...' build with plip, plop, PLOOSH, the water rising in three steps, the 'And the one after that!' repetition, and the 'Then the newcomers came.' beat. I dropped the stacked similes the voice checker flagged, and 'Circle Pond was not a circle anymore', because it leans toward the ring being gone."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-12-B-drafter-gemini.md",
+            "findings": 3,
+            "used": "Nothing verbatim. I followed the continuity warning against it: no 'walls were gone' or 'no edges', and no narrator summary of 'forever changed'."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-12-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The middle and end: Flirt calling Flip to look, the snake with its chin held high, the otters on their backs with raindrops bouncing off their bellies, the tadpoles in the grass, the silver fish and the stripy one, the 'Which pond did you come from?' exchange, and the closing line about where Circle Pond stopped yesterday."
+          }
+        ],
+        "skipped": [],
+        "notes": "I took the rain from A, because it reads aloud best, and the arrivals from C, the only candidate with no checker findings. Each animal gets one plain detail instead of a simile.\n\n- **Forever changed:** the phrase is not stated. The last line carries it: Flip swims over grass that was the edge of the pond yesterday. This avoids the solemn summary flagged in B and keeps Circle Pond a place that Jack can leave and Flip can run.\n- **The log:** the water only comes halfway up it, so the turtle still has his seat for the ending. The turtle himself is left out so your line 'The turtle just sits back and grins.' lands fresh later.\n- **Catfish:** I left out whiskers and catfish so Flirt's catfish can arrive new in the next section.\n- **Snakes and otters:** they are friendly, with no wariness from Flip. A checker noted an adult reader might expect a flicker of caution after the raccoon. If you want that, I suggest putting it in the illustration.\n- **Length:** about 165 words, a little over the 140–150 guide. The line to trim would be the three-step water rise.\n- **Tense and heading:** past tense and no heading, matching the candidates. No earlier draft text exists to confirm either."
+      },
+      {
+        "path": "draft/section-13.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-13-A-drafter-claude.md",
+            "findings": 3,
+            "used": "The overall order (good parts stay, then Flirt, then \"And Jack?\", then a hint about Flip). The tadpole exchange \"How'd you lose that fin?\" / \"Raccoon. Want to hear about it?\", which the voice checker praised. The author's two passages set as their own plain paragraphs. I dropped the matched \"Some fish…\" sentences and the whisper ending, which the voice checker flagged."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-13-B-drafter-gemini.md",
+            "findings": 2,
+            "used": "The catfish whiskers as the thing that tickles, and the idea of closing on Flip after Flirt and Jack have gone their ways. I dropped the summing-up line and the stock question at the end."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-13-C-drafter-gpt.md",
+            "findings": 6,
+            "used": "Opening straight on Fin day still being celebrated. Flirt's \"Come down and see!\" and Flip diving and laughing bubbles, which shows they are still friends without saying so. I dropped \"There isn't one\" and Jack's \"Wonder what they can teach me\" line, both flagged as tidy morals."
+          }
+        ],
+        "skipped": [],
+        "notes": "**How it is built.** The section opens with one short beat on Fin day still being celebrated. The freedoms come next as things fish do: some go coming, some go going, some leave to learn what the otters know. The rest belongs to the two moments the facing picture shows: Flirt among the catfish with Flip visiting, and Jack swimming off with a tadpole in tow. The last line points to section 14 without giving away the election. It replaces the whisper ending and the \"What is waiting for Flip?\" ending, which the checkers found too polished or stock.\n\n**The author's words.** Both passages are used word for word, with capitals and full stops tidied. I made one spelling change: \"cat fish\" is joined to \"catfish\" to match sauce and the rest of the book. The dash in the Flirt line became a sentence break.\n\n**Two questions for the author.** I left both as the author wrote them, because the plan allows tidying punctuation only.\n- **\"Jack decided to leave!\"** is past tense, while the section around it is present tense. A checker found the jump jolting when read aloud. Would you like \"Jack decides to leave!\"?\n- **\"because people picked on him\"**: a checker noted that \"people\" may make a young listener think of humans. Would you prefer \"other fish\" or \"the others\"?\n\n**Invented beats.** These are mine, not the author's, and are there to show rather than explain:\n- Flirt calls \"Come down and see!\", and Flip dives and laughs bubbles. This shows the friendship continuing.\n- The catfish tickle with their whiskers.\n- A tadpole asks about the fin, and Jack tells the raccoon story as he goes. This puts the lost fin into his \"good story\".\n- \"What the otters know\" stands in for leaving the pond to learn things.\n\n**Length and heading.** The section runs about 165 words, slightly over the 140–150 guide. If the page is tight, the Flip-dives paragraph is the easiest cut. I used no section heading and no picture line, since the author has placed no picture yet. Add a heading if the other sections carry one."
+      },
+      {
+        "path": "draft/section-14.md",
+        "composer": "anthropic/claude-fable-5-2",
+        "candidates": [
+          {
+            "agent": "drafter-claude",
+            "model": "anthropic/claude-opus-5-5",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-14-A-drafter-claude.md",
+            "findings": 1,
+            "used": "The opening line \"Look at Circle Pond now.\" and the plain \"still mostly round / island still in the middle / big old tree\" echo of the opening view; the turtle's loop \"where any fish can turn\". I dropped the tail-slap vote and the wiggle/slide/swish roll call the voice checker flagged."
+          },
+          {
+            "agent": "drafter-gemini",
+            "model": "gemini/gemini-4-hydrogen",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-14-B-drafter-gemini.md",
+            "findings": 3,
+            "used": "The donut image for the echo (also in C), and it shares the opening line with A. I dropped \"ticklish\" catfish, the Fin day vote and the \"until you look close\" line, all flagged by checkers."
+          },
+          {
+            "agent": "drafter-gpt",
+            "model": "openai/gpt-6.2-sol",
+            "file": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176/candidates/section-14-C-drafter-gpt.md",
+            "findings": 0,
+            "used": "The core of the section: the fish calling \"Flip! Flip!\", the little fish in the mud cloud, the \"Am I in trouble?\" / \"Me neither.\" exchange, the two swimming opposite ways, the splash on the turtle's nose, and the snake slipping out through a gap while new fish pour in. The author's spelling \"donut\" replaces \"doughnut\"."
+          }
+        ],
+        "skipped": [],
+        "notes": "About 160 words, sized for one text page.\n\nI built the section on candidate C's scene, which had no checker findings. A little fish stirring up mud in front of the new elder is Flip's own old trick, and \"Am I in trouble?\" picks up your line that youngsters who act bad are in trouble. Flip's answer shows what kind of elder he is without stating a lesson. When they part, one swims one way and one the other, which quietly recalls coming and going.\n\nFrom A and B I took the direct opening, \"Look at Circle Pond now.\", and the plain echo of the pond's shape, island and tree, so the last page looks back at the first. Section 1 is not committed yet, so this echo should be matched to its actual wording once it exists.\n\nYour election line appears with only the capital F changed, and the book ends on your sentence word for word.\n\nI left out any voting method (A and B both invented tail-slap votes). You said only that Flip is elected, so the fish simply call his name. Flirt and Jack are not mentioned, on the assumption that their endings land in the sections before this one.\n\nThe facing picture can show the turtle grinning on his log with a wet nose, Flip, the little fish mid-jump, the loop, and the gap in the bank with the snake and the new fish. There is no image line in the draft, so I added none."
+      }
+    ],
+    "sauceFromDraft": [
+      "sauce/characters/elders.md",
+      "sauce/characters/flip.md",
+      "sauce/characters/flirt.md",
+      "sauce/characters/jack.md",
+      "sauce/characters/turtle.md",
+      "sauce/characters/others.md",
+      "sauce/creatures.md",
+      "sauce/culture.md",
+      "sauce/map.md",
+      "sauce/physics.md",
+      "sauce/plot.md",
+      "sauce/relationships.md",
+      "sauce/style.md",
+      "sauce/timeline.md"
+    ],
+    "runPath": "assistant/runs/2026-12-02T21-06-23-848Z-2b8cd176",
+    "earlierRuns": [],
+    "authorShare": [
+      {
+        "path": "draft/section-01.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-02.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-03.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-04.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-05.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-06.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-07.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-08.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-09.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-10.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-11.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-12.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-13.md",
+        "percent": 34
+      },
+      {
+        "path": "draft/section-14.md",
+        "percent": 11
+      }
+    ],
+    "intentIds": [
+      "2bbea316",
+      "b97749a6",
+      "7e94817a",
+      "bbd9fe1e",
+      "e2091169",
+      "f7109a39",
+      "8b069df7",
+      "139c608c",
+      "bd49f07e",
+      "86d0893a",
+      "a4c21537",
+      "9d462ff6",
+      "c6a24027",
+      "84455948",
+      "2a804c0b",
+      "2e94a93c",
+      "cd9c2179"
+    ],
+    "traceId": "2124183adbf10783464aed50e5c1773e",
+    "webSources": [
+      {
+        "url": "https://www.researchgate.net/publication/335174808_How_many_words_do_we_read_per_minute_A_review_and_meta-analysis_of_reading_rate",
+        "title": "researchgate.net",
+        "query": "average read aloud speed words per minute children's books",
+        "use": "consulted"
+      },
+      {
+        "url": "https://biblio.ugent.be/publication/8647789",
+        "title": "ugent.be",
+        "query": "average read aloud speed words per minute children's books",
+        "use": "consulted"
+      },
+      {
+        "url": "https://infinitemind.io/average-reading-speed/",
+        "title": "infinitemind.io",
+        "query": "average read aloud speed words per minute children's books",
+        "use": "consulted"
+      },
+      {
+        "url": "https://readaloudeasy.com/blog/average-reading-speed-by-age-and-grade/",
+        "title": "readaloudeasy.com",
+        "query": "average read aloud speed words per minute children's books",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11289352/",
+        "title": "nih.gov",
+        "query": "how many words per minute reading aloud to children picture book",
+        "use": "consulted"
+      },
+      {
+        "url": "https://gaexcellence.com/index.php/ijepc/article/view/9031",
+        "title": "gaexcellence.com",
+        "query": "how many words per minute reading aloud to children picture book",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.readingrockets.org/topics/fluency/articles/fluency-instructional-guidelines-and-student-activities",
+        "title": "readingrockets.org",
+        "query": "how many words per minute reading aloud to children picture book",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.nichd.nih.gov/sites/default/files/publications/pubs/Documents/PRFbooklet.pdf",
+        "title": "nih.gov",
+        "query": "how many words per minute reading aloud to children picture book",
+        "use": "consulted"
+      },
+      {
+        "url": "http://scbwi.blogspot.com/2025/01/the-power-of-less.html",
+        "title": "blogspot.com",
+        "query": "illustrated storybook word count per page ages 4-8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.kdprimepublishers.com/blogs/picture-book-page-count",
+        "title": "kdprimepublishers.com",
+        "query": "illustrated storybook word count per page ages 4-8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://brookevitale.com/blog/childrens-book-layout/",
+        "title": "brookevitale.com",
+        "query": "illustrated storybook word count per page ages 4-8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.prattlibrary.org/research/guides/picture-book-guide",
+        "title": "prattlibrary.org",
+        "query": "illustrated storybook word count per page ages 4-8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://miriamlaundry.com/say-lots-with-less/",
+        "title": "miriamlaundry.com",
+        "query": "children's storybook 2000 words how many words per page",
+        "use": "consulted"
+      },
+      {
+        "url": "https://emmawaltonhamilton.com/blog/how-many-pages-are-in-a-childrens-book/",
+        "title": "emmawaltonhamilton.com",
+        "query": "children's storybook 2000 words how many words per page",
+        "use": "consulted"
+      },
+      {
+        "url": "https://writeforkids.online/childrens-book-word-counts-by-age-group/",
+        "title": "writeforkids.online",
+        "query": "children's storybook 2000 words how many words per page",
+        "use": "consulted"
+      },
+      {
+        "url": "https://selfpublishing.com/how-many-words-in-a-childrens-book/",
+        "title": "selfpublishing.com",
+        "query": "children's storybook 2000 words how many words per page",
+        "use": "consulted"
+      },
+      {
+        "url": "https://childrenspublishingacademy.com/mastering-the-32-page-format-you-need-to-get-your-childrens-picture-book-published/",
+        "title": "childrenspublishingacademy.com",
+        "query": "32 page picture book layout front matter title page copyright dedication spreads",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.neolemon.com/blog/picture-book-page-layouts-standard-formats-for-self-publishers/",
+        "title": "neolemon.com",
+        "query": "32 page picture book layout front matter title page copyright dedication spreads",
+        "use": "cited"
+      },
+      {
+        "url": "https://mildmaya.wordpress.com/2018/08/14/picture-book-basics-understanding-format/",
+        "title": "wordpress.com",
+        "query": "32 page picture book layout front matter title page copyright dedication spreads",
+        "use": "consulted"
+      },
+      {
+        "url": "https://boydsmills.org/blog/how-to-craft-a-picture-book-dummy/",
+        "title": "boydsmills.org",
+        "query": "32 page picture book layout front matter title page copyright dedication spreads",
+        "use": "consulted"
+      },
+      {
+        "url": "https://debbieohi.com/2025/09/picture-books-101-part-3-understanding-picture-book-format-and-construction/",
+        "title": "debbieohi.com",
+        "query": "picture book page breakdown self-ended front matter story spreads",
+        "use": "consulted"
+      },
+      {
+        "url": "https://twotap.art/blog/how-picture-books-are-structured/",
+        "title": "twotap.art",
+        "query": "picture book page breakdown self-ended front matter story spreads",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.underdown.org/blog_107.htm",
+        "title": "underdown.org",
+        "query": "picture book page breakdown self-ended front matter story spreads",
+        "use": "consulted"
+      },
+      {
+        "url": "https://melindamartin.me/publishing-advice-resources/picture-book-storyboard-templates/",
+        "title": "melindamartin.me",
+        "query": "picture book page breakdown self-ended front matter story spreads",
+        "use": "consulted"
+      },
+      {
+        "url": "https://publications.aap.org/first1000days/module/35996/section/04294392-350d-4e7a-9d7a-5c9b7467b33a?target=module-content",
+        "title": "aap.org",
+        "query": "picture books written to be read aloud by adult to child",
+        "use": "consulted"
+      },
+      {
+        "url": "https://publications.aap.org/pediatrics/article/103/5/993/65398/Literacy-Promotion-for-Hispanic-Families-in-a",
+        "title": "aap.org",
+        "query": "picture books written to be read aloud by adult to child",
+        "use": "consulted"
+      },
+      {
+        "url": "https://iei.nd.edu/initiatives/notre-dame-center-for-literacy-education/news/the-power-of-read-alouds-how-to-perform",
+        "title": "nd.edu",
+        "query": "picture books written to be read aloud by adult to child",
+        "use": "consulted"
+      },
+      {
+        "url": "https://nieer.org/research-library/picture-books-throughout-early-childhood",
+        "title": "nieer.org",
+        "query": "picture books written to be read aloud by adult to child",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.marykole.com/how-to-write-childrens-books",
+        "title": "marykole.com",
+        "query": "writing children's books for the ear read aloud audience under 8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.literatureandlatte.com/blog/how-to-write-a-childrens-book-steps-structure-tips-literature-latte",
+        "title": "literatureandlatte.com",
+        "query": "writing children's books for the ear read aloud audience under 8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.writersdigest.com/wd-books/writing-picture-books",
+        "title": "writersdigest.com",
+        "query": "writing children's books for the ear read aloud audience under 8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://thebookchief.com/how-to-write-an-early-readers-childrens-book/",
+        "title": "thebookchief.com",
+        "query": "writing children's books for the ear read aloud audience under 8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3111254/",
+        "title": "nih.gov",
+        "query": "repeated read-alouds young children rhythm repetition refrains research",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.zaydio.com/blog/why-toddlers-want-the-same-song-on-repeat/",
+        "title": "zaydio.com",
+        "query": "repeated read-alouds young children rhythm repetition refrains research",
+        "use": "consulted"
+      },
+      {
+        "url": "https://patternbasedwriting.com/elementary_writing_success/evidence-based-vocabulary-instruction/",
+        "title": "patternbasedwriting.com",
+        "query": "repeated read-alouds young children rhythm repetition refrains research",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/285873940_Repeated_book_reading_and_preschoolers'_early_literacy_development",
+        "title": "researchgate.net",
+        "query": "repeated read-alouds young children rhythm repetition refrains research",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619249/",
+        "title": "nih.gov",
+        "query": "why children ask for the same book repeatedly read aloud language development",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9154011/",
+        "title": "nih.gov",
+        "query": "why children ask for the same book repeatedly read aloud language development",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.naeyc.org/resources/pubs/yc/fall2021/reading-aloud-infants-toddlers",
+        "title": "naeyc.org",
+        "query": "why children ask for the same book repeatedly read aloud language development",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.naeyc.org/our-work/families/fall-love-reading",
+        "title": "naeyc.org",
+        "query": "why children ask for the same book repeatedly read aloud language development",
+        "use": "consulted"
+      },
+      {
+        "url": "https://nathanbransford.com/blog/2021/04/how-to-write-adult-characters-in-childrens-books",
+        "title": "nathanbransford.com",
+        "query": "children's book writing rule protagonist solves own problem adults don't rescue",
+        "use": "consulted"
+      },
+      {
+        "url": "https://hmdpublishing.com/blog/how-to-write-a-picture-book",
+        "title": "hmdpublishing.com",
+        "query": "children's book writing rule protagonist solves own problem adults don't rescue",
+        "use": "consulted"
+      },
+      {
+        "url": "https://rivereditor.com/guides/how-to-write-childrens-picture-books-2026",
+        "title": "rivereditor.com",
+        "query": "children's book writing rule protagonist solves own problem adults don't rescue",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.writersdigest.com/write-better-fiction/6-golden-rules-of-writing-middle-grade",
+        "title": "writersdigest.com",
+        "query": "children's book writing rule protagonist solves own problem adults don't rescue",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.goodstorycompany.com/blog/picture-book-mini-mastermind",
+        "title": "goodstorycompany.com",
+        "query": "picture book advice child character must solve the problem",
+        "use": "consulted"
+      },
+      {
+        "url": "https://kidlit.com/writing-child-characters/",
+        "title": "kidlit.com",
+        "query": "picture book advice child character must solve the problem",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.scbwi.org/events/virtual-summer-conference-2025/peer-critiques",
+        "title": "scbwi.org",
+        "query": "picture book advice child character must solve the problem",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.pugetsound.edu/raccoon",
+        "title": "pugetsound.edu",
+        "query": "do raccoons catch fish with their paws",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.nwf.org/Magazines/National-Wildlife/2014/AprilMay/Animals/Raccoons",
+        "title": "nwf.org",
+        "query": "do raccoons catch fish with their paws",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.pbs.org/wnet/nature/raccoon-nation-raccoon-fact-sheet/7553/",
+        "title": "pbs.org",
+        "query": "do raccoons catch fish with their paws",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/animal/raccoon",
+        "title": "britannica.com",
+        "query": "do raccoons catch fish with their paws",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.dnr.sc.gov/wildlife/publications/pdf/raccoon.pdf",
+        "title": "sc.gov",
+        "query": "raccoon diet fish hunting behavior ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/raccoons/",
+        "title": "ucanr.edu",
+        "query": "raccoon diet fish hunting behavior ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://portal.ct.gov/-/media/DEEP/wildlife/pdf_files/outreach/fact_sheets/raccoonpdf.pdf",
+        "title": "ct.gov",
+        "query": "raccoon diet fish hunting behavior ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.nps.gov/mnrr/learn/nature/raccoon.htm",
+        "title": "nps.gov",
+        "query": "raccoon diet fish hunting behavior ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.seattleaquarium.org/animal/river-otters/",
+        "title": "seattleaquarium.org",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://riverotterecology.org/wp-content/uploads/2017/05/lontra_fact_sheet2.pdf",
+        "title": "riverotterecology.org",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.nps.gov/subjects/aknatureandscience/wildlifemarineotters.htm",
+        "title": "nps.gov",
+        "query": "do river otters float on their backs",
+        "use": "cited"
+      },
+      {
+        "url": "https://aqua.org/stories/2026-04-15-mistaken-identities-sea-otters-vs-river-otters",
+        "title": "aqua.org",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://narrowriver.org/riverotter/",
+        "title": "narrowriver.org",
+        "query": "North American river otter swimming on back behavior",
+        "use": "consulted"
+      }
+    ],
+    "benchmarkRefs": [
+      "author/chat/2026-12-02T20-55-55-294Z-lets-do-illustrations-on-every-other-pag.md",
+      "author/chat/2026-12-02T21-01-43-428Z-yes-snakes-flirt-is-friends-with-flip-bu.md",
+      "author/chat/2026-12-02T21-04-43-423Z-flip-is-the-youngest-elder-ever-elected.md"
+    ],
+    "images": []
+  },
+  "stale": false,
+  "committedVersion": 1
+}

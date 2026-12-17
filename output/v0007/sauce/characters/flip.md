@@ -1,0 +1,38 @@
+# Flip
+
+- Flip is a young fish and the main character, the special one. {story · author · planned · fact}
+- Flip is a he. {story · author · planned · fact}
+- Flip is super bold, fun, super smart and friendly. {story · author · planned · fact}
+- He is always squirting water at the turtle and jumping over the log. {story · author · planned · fact}
+- He likes to spin around in circles, making waves and blocking traffic. {story · author · planned · fact}
+- He makes a lot of noise and stirs up mud, then lurks in the mud and waits to surprise an old fish coming by. {story · author · planned · fact}
+- The old fish do not like how he behaves, and Flip does not care what they think. {story · author · planned · fact}
+- He knows enough to stay safe without the old fish. {story · author · planned · fact}
+- He sleeps under a rock that is just the right size. {story · author · planned · fact}
+- He learned to snatch bugs right off the log, the way the turtle does. {story · author · planned · fact}
+- He has already learned everything he can from the old fish. {story · author · planned · fact}
+- Before Fin Day, he is waiting to be named a coming fish so he can be a grown-up, paired with Flirt for good. {story · author · planned · fact}
+- He and Flirt always have such a good time together, and they want to stay that way forever. {story · author · committed · fact}
+- Flip loves his fins, but he secretly wishes they were something else so he could be with Flirt. It makes him sad. {story · author · committed · fact}
+- Until the raccoon's bite, Flip's two fins are identical. {story · author · planned · fact}
+- The day before Fin Day, a raccoon bites off half of Flip's right fin. {story · author · planned · fact}
+- After the raccoon, he hides under his rock until he is safe and still. {story · author · committed · fact}
+- Under the rock his heart goes thump-thump-thump and his tail will not stop shaking. {story · ai · committed · fact}
+- On Fin Day the elders make Flip a going fish, the same direction as Flirt. {story · author · planned · fact}
+- He did not know the turtle could talk. When the turtle speaks to him, he says, "Wait, you can talk?" {story · author · committed · fact}
+- In the end, Flip is elected to run the pond. He is the youngest elder ever. {story · author · committed · fact}
+- As an elder, Flip loves flipping more than ever. {story · author · committed · fact}
+- As an elder, Flip has a talent show on Fin Day. There is no more looking at fins, and everybody wins. {story · author · committed · fact}
+- Sometimes the turtle winks at Flip, for old times. {story · author · committed · fact}
+- He squirts the turtle right between the eyes. {story · ai · committed · fact}
+- His spinning makes the grown-up fish pile up nose to tail, coming and going fish alike: a traffic jam. {story · ai · committed · fact}
+- When he hides in his cloud of mud and an old fish comes by, he shouts "BOO!" He "doesn't care one bubble" when the old fish frown. {story · ai · committed · fact}
+- When another little fish asks how to snatch bugs off the log, Flip shows them: "Wait till it gets to the edge. Now!" {story · ai · committed · fact}
+- On the morning before Fin Day he fills his mouth with water to squirt the turtle before breakfast. {story · ai · committed · fact}
+- After the bite, his spin goes wobbly and he tips sideways. He knows at once that his smaller right fin makes him a going fish and that the elders will notice. {story · ai · committed · fact}
+- On Fin Day he flips highest of all, torn fin and all, and tells the elder his fin has been smaller "only since yesterday." {story · ai · committed · fact}
+- After Fin Day he swims the going way, the only way he is allowed, until the loop opens. {story · ai · committed · fact}
+- When the turtle says "How's your fin?", Flip guesses, "You saw that raccoon?" {story · author · committed · fact}
+- In the loop he goes around both ways on a fin and a half. Asked whether he is coming or going, he calls, "Both!" {story · ai · committed · fact}
+- After the rain he talks with a stripy newcomer fish from Bean pond and swims out over the flooded grass. {story · ai · committed · fact}
+- He visits Flirt among the catfish. Their whiskers brush his belly and he laughs bubbles. {story · ai · committed · fact}

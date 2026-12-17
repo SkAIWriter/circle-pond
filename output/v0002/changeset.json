@@ -1,0 +1,742 @@
+{
+  "id": "79ff9dcf-3229-49f8-b395-d3f5d89a5759",
+  "status": "committed",
+  "createdAt": "2026-12-02T21:37:04.043Z",
+  "updatedAt": "2026-12-02T21:48:01.511Z",
+  "baseVersion": 1,
+  "intents": [
+    {
+      "id": "4b663219",
+      "source": "chat",
+      "summary": "Come up with pictures that illustrate the book: plan where they go and how to prompt them",
+      "detail": "The author asked: \"Please come up with pictures that illustrate the book: plan where they should go and how to prompt them.\" The format is an illustrated read-aloud storybook with an illustration on every other page, so plan one illustration per spread, each facing its text section (14 sections in draft v1), placed beside the moment it illustrates. Write a prompt for each picture. Art style (set as artStyle): soft watercolor, warm greens and golds, gentle ink lines, like a classic picture book. The koi should look like real koi. Keep characters visually consistent across pictures, for example Flip's half right fin after the raccoon bite.",
+      "verbatim": [],
+      "authorRef": "author/chat/2026-12-02T21-36-53-285Z-please-come-up-with-pictures-that-illust.md",
+      "createdAt": "2026-12-02T21:37:04.044Z",
+      "dropped": false,
+      "model": "anthropic/claude-opus-5-5",
+      "webSources": [],
+      "imagesOnly": false
+    }
+  ],
+  "comments": [],
+  "proposal": {
+    "createdAt": "2026-12-02T21:42:01.114Z",
+    "summary": "This run planned the book's pictures. There are no changes to the story text.\n\n**Pictures (intent 4b663219).** There are 14 illustrations, one per spread. Each sits right after the moment it shows in its section, and no two pictures are next to each other. Every prompt describes the scene and the characters in it. Your art style (soft watercolor, warm greens and golds, gentle ink lines, like a classic picture book) is added to every prompt automatically.\n\nThe koi are drawn as real koi, each with a fixed look so readers can tell them apart:\n- Flip is mostly white, with an orange saddle and an orange cap on his head.\n- Flirt is mostly orange, with a white face and a white crescent behind her head.\n- Jack is bigger, deep orange, with a white belly and tail tip, and a smooth stump where his left fin was.\n\nFlip's fins are whole through picture 7, which shows the dive just before the bite. From picture 8 on, his right fin is ragged and half gone. The new sauce file art.md records your wishes and the planning rules. The pictures will be made when you accept, for about $1.96.\n\n**Fact check.** Most of the animal facts check out: kingfishers, raccoons fishing with their paws, orange-and-white koi, catfish whiskers, water snakes, and flooded ponds joining. Two findings need attention:\n- Pond turtles snapping insects off the water's surface is plausible but unconfirmed.\n- Otters floating on their backs is wrong for a pond. Only sea otters do that; river otters swim belly-down. That one needs your call.",
+    "fileChanges": [
+      {
+        "path": "sauce/art.md",
+        "kind": "sauce",
+        "before": null,
+        "after": "# Art: the illustrations of Circle Pond\n\n## Placement\n- The book has one illustration per spread. Each illustration faces its text section and is placed beside the moment it illustrates. Draft v1 has 14 sections, so there are 14 interior illustrations. {story · author · planned · fact}\n- Every illustration gets a written prompt for generating it. {story · author · planned · fact}\n\n## Art style\n- artStyle: soft watercolor, warm greens and golds, gentle ink lines, like a classic picture book. {story · author · planned · fact}\n- The koi look like real koi. {story · author · planned · fact}\n- The fish are drawn as orange-and-white koi, because the draft says they are \"all orange and white.\" {story · ai · planned · fact}\n\n## Keeping characters consistent\n- Each character looks the same in every picture. {story · author · planned · fact}\n- After the raccoon bite, Flip has half a right fin, and it shows in every picture of him. {story · author · planned · fact}\n- A fish's \"left fin\" and \"right fin\" are drawn as its pectoral fins: the pair of side fins just behind the gills. {story · ai · planned · fact}\n- In the pictures for sections 4–6, Flip's two pectoral fins are identical. From section 8 to the end, his right pectoral fin is ragged-edged and half gone. Section 7 shows the moment of the attack. {story · ai · planned · fact}\n- Flirt's right pectoral fin is visibly smaller than her left in every picture of her. {story · ai · planned · fact}\n- Jack has no left pectoral fin in every picture of him. He is bigger than Flip and Flirt. {story · ai · planned · fact}\n- The elders are the biggest fish in every picture, too big to turn around in the narrow ring. {story · ai · planned · fact}\n- For listeners under 8, the raccoon scene is tense but not gory. There is no blood, and the injury shows only as the ragged fin edge. {story · ai · planned · opinion}\n",
+        "intentIds": [
+          "4b663219"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "draft/section-01.md",
+        "kind": "draft",
+        "before": "From up high, Circle Pond looks like a donut.\n\nBut the hole in the middle is not a hole at all. It is an island, a BIG island, so big it takes up most of the water. All that is left is a ring of water going round and round it.\n\nA big old tree stands on the island. The raccoons live there. So do the kingfishers. They watch the water, because they like a little fish for breakfast.\n\nOut in the ring lies a log, and on the log sits a sleepy old turtle. He opens one eye. He shuts it again.\n\nThe ring is narrow. The very oldest, biggest fish can swim around the island just fine. But turn around? There is no room. They can only go forward.\n\nAnd just as the turtle is getting back to sleep...\n\nA little fish comes flying right over his log. SPLASH!\n",
+        "after": "From up high, Circle Pond looks like a donut.\n\nBut the hole in the middle is not a hole at all. It is an island, a BIG island, so big it takes up most of the water. All that is left is a ring of water going round and round it.\n\nA big old tree stands on the island. The raccoons live there. So do the kingfishers. They watch the water, because they like a little fish for breakfast.\n\nOut in the ring lies a log, and on the log sits a sleepy old turtle. He opens one eye. He shuts it again.\n\nThe ring is narrow. The very oldest, biggest fish can swim around the island just fine. But turn around? There is no room. They can only go forward.\n\nAnd just as the turtle is getting back to sleep...\n\nA little fish comes flying right over his log. SPLASH!\n\n![From up high, Circle Pond looks like a donut, and a little fish flies right over the sleepy turtle's log.](images/pond-from-above-29ea)\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-02.md",
+        "kind": "draft",
+        "before": "The fish of Circle Pond look like koi, all orange and white.\n\nThe little fish swim any which way they want. Round and back. Up and over. They jump clear out of the water and come down with a SPLASH! They get rowdy.\n\nThe sleepy old turtle on his log opens one eye.\n\n“Look!” yells a little fish. “The log has eyes!”\n\nThe grown-up fish swim one way only, round and round the ring. Some are coming fish. Some are going fish. Every coming fish has a going fish for a partner, so when they meet they can look each other in the face and not at the tail.\n\n*Coming and going, going and coming. That's the way it's always been.*\n\nThe grown-ups keep watch while the little ones sleep. They roll rocks over so the little ones can get worms. They teach them where to hide when a kingfisher flies over.\n\nUnless the little fish act bad. Then they are in TROUBLE.\n\n“Down here. Now,” says a grown-up.\n\nOne little fish does a whole loop on the way down. Little fish can still turn around.\n\nFor now.\n",
+        "after": "The fish of Circle Pond look like koi, all orange and white.\n\nThe little fish swim any which way they want. Round and back. Up and over. They jump clear out of the water and come down with a SPLASH! They get rowdy.\n\nThe sleepy old turtle on his log opens one eye.\n\n“Look!” yells a little fish. “The log has eyes!”\n\nThe grown-up fish swim one way only, round and round the ring. Some are coming fish. Some are going fish. Every coming fish has a going fish for a partner, so when they meet they can look each other in the face and not at the tail.\n\n![The little fish jump and splash, and the grown-ups swim one way only, meeting face to face.](images/rowdy-little-koi-90c5)\n\n*Coming and going, going and coming. That's the way it's always been.*\n\nThe grown-ups keep watch while the little ones sleep. They roll rocks over so the little ones can get worms. They teach them where to hide when a kingfisher flies over.\n\nUnless the little fish act bad. Then they are in TROUBLE.\n\n“Down here. Now,” says a grown-up.\n\nOne little fish does a whole loop on the way down. Little fish can still turn around.\n\nFor now.\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-03.md",
+        "kind": "draft",
+        "before": "When a young fish is old enough, it gets a Fin day.\n\nOn Fin day, the oldest fish gather in the narrow ring. They are so big they cannot turn around, so they just float there in a row, looking solemn.\n\nOne by one, the young fish swim up. The elders look at the left fin. They look at the right fin. They look at the left fin again.\n\nMost fins look just about the same. But the elders say they can tell which one is bigger.\n\n\"Coming,\" they say. Or, \"Going.\"\n\nAnd that is that, for the rest of your life.\n\nThen comes the party! The young fish flips around a few times and settles in with a partner who swims the other way.\n\nAfter that, no more turning around. Not even if you are still small enough. Lots of fish are. The old fish set the rules.\n\nThis year, Fin day was coming up soon. Some of the young fish were already practicing their flips.\n",
+        "after": "When a young fish is old enough, it gets a Fin day.\n\nOn Fin day, the oldest fish gather in the narrow ring. They are so big they cannot turn around, so they just float there in a row, looking solemn.\n\nOne by one, the young fish swim up. The elders look at the left fin. They look at the right fin. They look at the left fin again.\n\n![On Fin day the elders float in a row and look at a young fish's fins.](images/elders-judge-fins-9bcf)\n\nMost fins look just about the same. But the elders say they can tell which one is bigger.\n\n\"Coming,\" they say. Or, \"Going.\"\n\nAnd that is that, for the rest of your life.\n\nThen comes the party! The young fish flips around a few times and settles in with a partner who swims the other way.\n\nAfter that, no more turning around. Not even if you are still small enough. Lots of fish are. The old fish set the rules.\n\nThis year, Fin day was coming up soon. Some of the young fish were already practicing their flips.\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-04.md",
+        "kind": "draft",
+        "before": "This is Flip. He's super bold.\n\n*Squirt!* Right between the eyes of the sleepy old turtle. The turtle blinks. Drip, drip.\n\n*Whoosh!* Up and over the log goes Flip.\n\nThen he spins round and round and round, making waves, until the grown-up fish pile up nose to tail. Coming fish, going fish, nobody getting anywhere. Traffic jam!\n\nSometimes Flip stirs up a big brown cloud of mud and hides inside. An old fish comes swimming by.\n\n\"BOO!\" says the mud.\n\nThe old fish frown. Flip doesn't care one bubble.\n\nHe knows enough to stay safe without them. He sleeps under a rock that is just the right size. He snatches bugs right off the log, *snap!*, the way the turtle does. If a little fish asks how, Flip shows how. \"Wait till it gets to the edge. Now!\"\n\nHe has already learned everything he can from the old fish.\n\nAnd Flip's two fins? Left fin, right fin. Exactly the same.\n\nOn Fin day, the old fish will have to look very, very hard.\n",
+        "after": "This is Flip. He's super bold.\n\n*Squirt!* Right between the eyes of the sleepy old turtle. The turtle blinks. Drip, drip.\n\n![Squirt! Flip gets the sleepy old turtle right between the eyes.](images/flip-squirts-turtle-1b81)\n\n*Whoosh!* Up and over the log goes Flip.\n\nThen he spins round and round and round, making waves, until the grown-up fish pile up nose to tail. Coming fish, going fish, nobody getting anywhere. Traffic jam!\n\nSometimes Flip stirs up a big brown cloud of mud and hides inside. An old fish comes swimming by.\n\n\"BOO!\" says the mud.\n\nThe old fish frown. Flip doesn't care one bubble.\n\nHe knows enough to stay safe without them. He sleeps under a rock that is just the right size. He snatches bugs right off the log, *snap!*, the way the turtle does. If a little fish asks how, Flip shows how. \"Wait till it gets to the edge. Now!\"\n\nHe has already learned everything he can from the old fish.\n\nAnd Flip's two fins? Left fin, right fin. Exactly the same.\n\nOn Fin day, the old fish will have to look very, very hard.\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-05.md",
+        "kind": "draft",
+        "before": "Flip's friend Flirt had one fin smaller than the other. Her right one.\n\n\"Going fish for sure,\" said Flirt. \"So you have to be coming. Then we can be partners.\"\n\nFlip spread his own fins. Exactly the same. He tucked them in again.\n\n\"Time to practice our Fin day flips,\" said Flirt. \"Ready?\"\n\nFlip nodded. Then he shook his head. Then he said, \"Ready!\"\n\nFlip, flip, settle. Flip, flip, settle. They came up nose to nose every time, and every time Flirt giggled bubbles.\n\n\"Move over, squirt.\"\n\nBig Jack swam right between them. His wake sent Flip bobbing. Jack had lost his left fin fighting off a raccoon. He swam the coming way already. Everybody knew he'd be a coming fish on Fin day.\n\n\"Nice flips, Flirt,\" said Jack.\n\nFlirt looked at Flip. \"Again?\"\n\nFlip flipped so fast his tail slapped the water.\n\nJack didn't swim on. He stayed right there and watched Flirt.\n",
+        "after": "Flip's friend Flirt had one fin smaller than the other. Her right one.\n\n\"Going fish for sure,\" said Flirt. \"So you have to be coming. Then we can be partners.\"\n\nFlip spread his own fins. Exactly the same. He tucked them in again.\n\n\"Time to practice our Fin day flips,\" said Flirt. \"Ready?\"\n\nFlip nodded. Then he shook his head. Then he said, \"Ready!\"\n\nFlip, flip, settle. Flip, flip, settle. They came up nose to nose every time, and every time Flirt giggled bubbles.\n\n\"Move over, squirt.\"\n\nBig Jack swam right between them. His wake sent Flip bobbing. Jack had lost his left fin fighting off a raccoon. He swam the coming way already. Everybody knew he'd be a coming fish on Fin day.\n\n![Flip and Flirt practice their Fin day flips, until Big Jack pushes right between them.](images/flip-flirt-practice-72c7)\n\n\"Nice flips, Flirt,\" said Jack.\n\nFlirt looked at Flip. \"Again?\"\n\nFlip flipped so fast his tail slapped the water.\n\nJack didn't swim on. He stayed right there and watched Flirt.\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-06.md",
+        "kind": "draft",
+        "before": "The day before Fin day, Flip woke up hungry.\n\nHe wriggled out from under his rock, the one that was just the right size, and swam straight to the log. On the way he filled his mouth with water. One good squirt for the turtle, then breakfast.\n\nHe popped up with his cheeks full.\n\nNo turtle. Not even a toe. Just the log, bare and wet.\n\nFlip let the water dribble out of his mouth.\n\n\"Huh,\" he said. \"That's weird.\"\n\nThen he shrugged his two matching fins. Oh well. *More bugs for me!*\n\nHe nosed along one side of the log. No bugs. He ducked under and tried the other side. Not so much as a gnat.\n\nThen, at the very end of the log, where the shadows were deep, something wiggled.\n\nA worm! A big, juicy one, wiggling right over the water.\n\n\"Better than a bug,\" said Flip.\n\nHe flicked his tail, opened his mouth wide, and shot up at that worm —",
+        "after": "The day before Fin day, Flip woke up hungry.\n\nHe wriggled out from under his rock, the one that was just the right size, and swam straight to the log. On the way he filled his mouth with water. One good squirt for the turtle, then breakfast.\n\nHe popped up with his cheeks full.\n\nNo turtle. Not even a toe. Just the log, bare and wet.\n\nFlip let the water dribble out of his mouth.\n\n\"Huh,\" he said. \"That's weird.\"\n\nThen he shrugged his two matching fins. Oh well. *More bugs for me!*\n\nHe nosed along one side of the log. No bugs. He ducked under and tried the other side. Not so much as a gnat.\n\nThen, at the very end of the log, where the shadows were deep, something wiggled.\n\nA worm! A big, juicy one, wiggling right over the water.\n\n![No turtle on the log, just a big juicy worm wiggling in the shadows at the very end.](images/worm-at-log-end-453e)\n\n\"Better than a bug,\" said Flip.\n\nHe flicked his tail, opened his mouth wide, and shot up at that worm —",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-07.md",
+        "kind": "draft",
+        "before": "Wiggle, wiggle went the worm.\n\nFlip swam up close. Closer. He opened his mouth wide.\n\nThen he saw it.\n\nThe worm had a hard, hooked tip. And the worm was stuck on the end of a wet, furry paw.\n\nThat was not a worm. That was a claw!\n\nTwo shiny eyes in a black mask peeked over the end of the log.\n\nA raccoon!\n\nFlip snapped his mouth shut and dived. He kicked so hard his tail slapped the water.\n\nSPLASH! Down came the raccoon.\n\nCHOMP!\n\n\"Ouch!\"\n\nFlip didn't look back. He shot through the weeds and down to the mud.\n",
+        "after": "Wiggle, wiggle went the worm.\n\nFlip swam up close. Closer. He opened his mouth wide.\n\nThen he saw it.\n\nThe worm had a hard, hooked tip. And the worm was stuck on the end of a wet, furry paw.\n\nThat was not a worm. That was a claw!\n\nTwo shiny eyes in a black mask peeked over the end of the log.\n\nA raccoon!\n\nFlip snapped his mouth shut and dived. He kicked so hard his tail slapped the water.\n\n![That was not a worm. That was a raccoon's claw!](images/raccoon-claw-e1e9)\n\nSPLASH! Down came the raccoon.\n\nCHOMP!\n\n\"Ouch!\"\n\nFlip didn't look back. He shot through the weeds and down to the mud.\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-08.md",
+        "kind": "draft",
+        "before": "Flip did not stop until he was under his rock, belly flat in the mud.\n\nThump-thump-thump went his heart. His tail would not stop shaking.\n\nHe waited. No paw. No teeth. Only quiet.\n\n\"Flip?\"\n\nHe peeked out. It was Flirt.\n\n\"It didn't catch me!\" A laugh fizzed right out of his gills. He zipped out from under the rock. \"Flirt, it didn't catch me!\"\n\nHe started to spin, the way he always did. The spin went wobbly. He tipped sideways.\n\n\"Wait,\" said Flirt. \"Your fin.\"\n\nFlip looked back. His right fin had a ragged edge. Half of it was gone.\n\nFlirt looked at her own right fin. The small one. The going one.\n\n\"Going,\" said Flip. \"Same as you.\"\n\nFor a while neither of them swam.\n\n\"Maybe the elders won't notice,\" said Flirt.\n\n\"They'll notice. Fins are all they look at.\"\n\nSlowly, Flip turned until he could see her face. Today he still could.\n\nTomorrow was Fin day.",
+        "after": "Flip did not stop until he was under his rock, belly flat in the mud.\n\nThump-thump-thump went his heart. His tail would not stop shaking.\n\nHe waited. No paw. No teeth. Only quiet.\n\n\"Flip?\"\n\nHe peeked out. It was Flirt.\n\n\"It didn't catch me!\" A laugh fizzed right out of his gills. He zipped out from under the rock. \"Flirt, it didn't catch me!\"\n\nHe started to spin, the way he always did. The spin went wobbly. He tipped sideways.\n\n\"Wait,\" said Flirt. \"Your fin.\"\n\nFlip looked back. His right fin had a ragged edge. Half of it was gone.\n\nFlirt looked at her own right fin. The small one. The going one.\n\n![Flip's right fin has a ragged edge, and Flirt looks at her own small right fin.](images/torn-fin-at-rock-9aa6)\n\n\"Going,\" said Flip. \"Same as you.\"\n\nFor a while neither of them swam.\n\n\"Maybe the elders won't notice,\" said Flirt.\n\n\"They'll notice. Fins are all they look at.\"\n\nSlowly, Flip turned until he could see her face. Today he still could.\n\nTomorrow was Fin day.",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-09.md",
+        "kind": "draft",
+        "before": "Fin day!\n\nThe young fish lined up in a wiggly row. In front of them waited the elders, too big to turn around.\n\nFirst came the flipping. Every young fish got a few last flips. Splash! Splash! Splash! Flip flipped highest of all, torn fin and all.\n\nThen came the looking.\n\nFlirt swam up. The oldest elder peered at her fins.\n\n\"Right fin's smaller. Going!\"\n\nFlirt wiggled her tail at Flip.\n\nJack swam up. The elder peered at the place where his left fin used to be.\n\n\"Coming!\"\n\nJack puffed up big.\n\nThen Flip. The elder peered at his right fin for a long, long time.\n\n\"Right fin's smaller. Going!\"\n\n\"Only since yesterday,\" said Flip.\n\nBut the elder was already looking at the next fish.\n\nGoing. Same as Flirt. And two going fish can't be a pair.\n\n\"Jack with Flirt!\" called the elder.\n\nJack swam up to Flirt, nose to nose. Flip could see Jack's face. All he could see of Flirt was her tail.\n",
+        "after": "Fin day!\n\nThe young fish lined up in a wiggly row. In front of them waited the elders, too big to turn around.\n\nFirst came the flipping. Every young fish got a few last flips. Splash! Splash! Splash! Flip flipped highest of all, torn fin and all.\n\nThen came the looking.\n\nFlirt swam up. The oldest elder peered at her fins.\n\n\"Right fin's smaller. Going!\"\n\nFlirt wiggled her tail at Flip.\n\nJack swam up. The elder peered at the place where his left fin used to be.\n\n\"Coming!\"\n\nJack puffed up big.\n\nThen Flip. The elder peered at his right fin for a long, long time.\n\n\"Right fin's smaller. Going!\"\n\n\"Only since yesterday,\" said Flip.\n\nBut the elder was already looking at the next fish.\n\nGoing. Same as Flirt. And two going fish can't be a pair.\n\n\"Jack with Flirt!\" called the elder.\n\nJack swam up to Flirt, nose to nose. Flip could see Jack's face. All he could see of Flirt was her tail.\n\n![Jack and Flirt meet nose to nose. All Flip can see of Flirt is her tail.](images/fin-day-pairing-b67e)\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-10.md",
+        "kind": "draft",
+        "before": "*Scrape. Scrape. Scoop.*\n\nFlip was swimming the going way, the only way he was allowed, when he heard it. Over by the bank, mud was flying.\n\nIt was the turtle. The sleepy old turtle was not sleeping at all. He was digging.\n\n\"How's your fin?\" said the turtle.\n\nFlip stopped. \"You saw?\"\n\n\"I saw that raccoon.\" The turtle scooped out another lump. \"I'm digging a side loop. Swim out, swim around, come back the other way.\"\n\nThen the elders came, big and grumpy, and bunched up in front of the new channel.\n\n\"Stop that digging!\" boomed the biggest. \"That is not the way it has always been!\"\n\n\"Let him dig.\"\n\nFlip knew that voice. A big fish with no left fin pushed to the front. Jack. Jack, of all fish!\n\n\"It's wrong to block him,\" said Jack. \"He's breaking new ground.\"\n\nHe was, too. Great muddy lumps of it.\n\n\"That's progress,\" said Jack, \"whether you agree with it or not.\"\n\nThe biggest elder opened his mouth.\n\nThe turtle went right on digging.\n\n*Scrape. Scrape...*",
+        "after": "*Scrape. Scrape. Scoop.*\n\nFlip was swimming the going way, the only way he was allowed, when he heard it. Over by the bank, mud was flying.\n\nIt was the turtle. The sleepy old turtle was not sleeping at all. He was digging.\n\n\"How's your fin?\" said the turtle.\n\nFlip stopped. \"You saw?\"\n\n\"I saw that raccoon.\" The turtle scooped out another lump. \"I'm digging a side loop. Swim out, swim around, come back the other way.\"\n\nThen the elders came, big and grumpy, and bunched up in front of the new channel.\n\n\"Stop that digging!\" boomed the biggest. \"That is not the way it has always been!\"\n\n\"Let him dig.\"\n\nFlip knew that voice. A big fish with no left fin pushed to the front. Jack. Jack, of all fish!\n\n![The turtle digs a side loop, the elders bunch up to stop him, and Jack pushes to the front.](images/turtle-digs-loop-20eb)\n\n\"It's wrong to block him,\" said Jack. \"He's breaking new ground.\"\n\nHe was, too. Great muddy lumps of it.\n\n\"That's progress,\" said Jack, \"whether you agree with it or not.\"\n\nThe biggest elder opened his mouth.\n\nThe turtle went right on digging.\n\n*Scrape. Scrape...*",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-11.md",
+        "kind": "draft",
+        "before": "The turtle scooped out one last lump of mud. Water rushed through the gap.\n\nThe loop was open!\n\nAt first nobody went in. Coming fish kept coming. Going fish kept going. That's the way it's always been.\n\nThen a small going fish poked her nose inside. She swam around the bend. She came out... coming!\n\n\"Can she DO that?\" gasped the little ones.\n\nShe could. So everybody wanted a turn. Going fish went in and came out coming. Coming fish went in and came out going. Swish, swirl, splash!\n\n\"No turning!\" cried the oldest fish. \"You've had your Fin day!\"\n\nBut one of them, slow and wide, nosed into the loop. In the narrow ring he could only swim straight ahead. Here he swung his great tail around and never touched the bank.\n\n\"Well,\" he said. \"Look at that.\"\n\nA second old fish tried it.\n\nFlip went around on a fin and a half. And around again.\n\n\"Are you coming or going?\" somebody called.\n\n\"Both!\" called Flip.",
+        "after": "The turtle scooped out one last lump of mud. Water rushed through the gap.\n\nThe loop was open!\n\nAt first nobody went in. Coming fish kept coming. Going fish kept going. That's the way it's always been.\n\nThen a small going fish poked her nose inside. She swam around the bend. She came out... coming!\n\n\"Can she DO that?\" gasped the little ones.\n\nShe could. So everybody wanted a turn. Going fish went in and came out coming. Coming fish went in and came out going. Swish, swirl, splash!\n\n\"No turning!\" cried the oldest fish. \"You've had your Fin day!\"\n\nBut one of them, slow and wide, nosed into the loop. In the narrow ring he could only swim straight ahead. Here he swung his great tail around and never touched the bank.\n\n\"Well,\" he said. \"Look at that.\"\n\nA second old fish tried it.\n\nFlip went around on a fin and a half. And around again.\n\n![The loop is open! Fish go in coming and come out going, and Flip goes around on a fin and a half.](images/loop-opens-32cb)\n\n\"Are you coming or going?\" somebody called.\n\n\"Both!\" called Flip.",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-12.md",
+        "kind": "draft",
+        "before": "Then the craziest thing happened.\n\nIt rained. It rained all day, and it rained all night. Plip, plop, plip, plop... PLOOSH!\n\nBy morning the water was over the rocks. It was halfway up the log. It was right over the bank and running into the grass.\n\n\"Flip!\" called Flirt. \"Look!\"\n\nThe next pond over had spilled too. And the one after that. And the one after that! Now they were all joined up.\n\nThen the newcomers came.\n\nA crowd of tadpoles wiggled through the grass. A snake swam by with its chin held high. Two otters floated past on their backs, with raindrops bouncing off their bellies.\n\nAnd fish! Fish that Flip had never seen before. Little silver ones flashed past his nose. A stripy one stopped and looked him right in the eye.\n\n\"Which pond did you come from?\" Flip asked.\n\n\"That one,\" said the fish. \"No, wait. The one past that one!\"\n\nFlip swam out over the grass. Yesterday, this was where Circle Pond stopped.\n",
+        "after": "Then the craziest thing happened.\n\nIt rained. It rained all day, and it rained all night. Plip, plop, plip, plop... PLOOSH!\n\nBy morning the water was over the rocks. It was halfway up the log. It was right over the bank and running into the grass.\n\n\"Flip!\" called Flirt. \"Look!\"\n\nThe next pond over had spilled too. And the one after that. And the one after that! Now they were all joined up.\n\nThen the newcomers came.\n\nA crowd of tadpoles wiggled through the grass. A snake swam by with its chin held high. Two otters floated past on their backs, with raindrops bouncing off their bellies.\n\nAnd fish! Fish that Flip had never seen before. Little silver ones flashed past his nose. A stripy one stopped and looked him right in the eye.\n\n![After the big rain the ponds join up, and a stripy newcomer looks Flip right in the eye.](images/flood-newcomers-d7b1)\n\n\"Which pond did you come from?\" Flip asked.\n\n\"That one,\" said the fish. \"No, wait. The one past that one!\"\n\nFlip swam out over the grass. Yesterday, this was where Circle Pond stopped.\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-13.md",
+        "kind": "draft",
+        "before": "Fin day still comes to Circle Pond. The young fish flip and splash, and everybody cheers. Then they swim whichever way they like.\n\nSome go coming. Some go going. Some go right out of the pond to learn what the otters know. And anyone can change who they play with.\n\nFlirt is friends with Flip but chooses to join a school of catfish. They are fun, swim deep and tickle when you swim past them.\n\n\"Come down and see!\" Flirt calls.\n\nFlip dives. Whiskers brush his belly. He laughs so hard he blows bubbles.\n\nAnd Jack?\n\nJack decided to leave! He was only a bully because people picked on him. Out in the big new world, he gets to just be another dude with a good story.\n\n\"How'd you lose that fin?\" a tadpole asks him.\n\n\"Raccoon,\" says Jack. \"Want to hear about it?\"\n\nAnd off they swim, Jack talking the whole way.\n\nAnd Flip? Oh, the pond has an idea about Flip.\n",
+        "after": "Fin day still comes to Circle Pond. The young fish flip and splash, and everybody cheers. Then they swim whichever way they like.\n\nSome go coming. Some go going. Some go right out of the pond to learn what the otters know. And anyone can change who they play with.\n\nFlirt is friends with Flip but chooses to join a school of catfish. They are fun, swim deep and tickle when you swim past them.\n\n\"Come down and see!\" Flirt calls.\n\nFlip dives. Whiskers brush his belly. He laughs so hard he blows bubbles.\n\n![Flirt calls Flip down to the catfish, and their whiskers tickle his belly.](images/flirt-catfish-4e83)\n\nAnd Jack?\n\nJack decided to leave! He was only a bully because people picked on him. Out in the big new world, he gets to just be another dude with a good story.\n\n\"How'd you lose that fin?\" a tadpole asks him.\n\n\"Raccoon,\" says Jack. \"Want to hear about it?\"\n\nAnd off they swim, Jack talking the whole way.\n\nAnd Flip? Oh, the pond has an idea about Flip.\n",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      },
+      {
+        "path": "draft/section-14.md",
+        "kind": "draft",
+        "before": "Look at Circle Pond now.\n\nIt is still mostly round, a bit like a donut. The big island still sits in the middle, with the big old tree on top. But there is the turtle's loop, where any fish can turn around. And there is a gap in the bank, where a snake is slipping out and a whole school of new fish is pouring in.\n\n\"Flip! Flip!\" the fish call.\n\nFlip is the youngest elder ever elected to run the pond!\n\nJust then a little fish spins in circles right in front of him. Up comes a cloud of mud. Out pokes a nose.\n\n\"Am I in trouble?\" asks the little fish.\n\n\"Can you see where you're going?\" asks Flip.\n\n\"No.\"\n\n\"Me neither.\"\n\nThey wait for the mud to settle. Then Flip swims one way and the little fish swims the other. She jumps clear over the log and splashes the old turtle right on the nose.\n\nThe turtle just sits back and grins.",
+        "after": "Look at Circle Pond now.\n\nIt is still mostly round, a bit like a donut. The big island still sits in the middle, with the big old tree on top. But there is the turtle's loop, where any fish can turn around. And there is a gap in the bank, where a snake is slipping out and a whole school of new fish is pouring in.\n\n\"Flip! Flip!\" the fish call.\n\nFlip is the youngest elder ever elected to run the pond!\n\nJust then a little fish spins in circles right in front of him. Up comes a cloud of mud. Out pokes a nose.\n\n\"Am I in trouble?\" asks the little fish.\n\n\"Can you see where you're going?\" asks Flip.\n\n\"No.\"\n\n\"Me neither.\"\n\nThey wait for the mud to settle. Then Flip swims one way and the little fish swims the other. She jumps clear over the log and splashes the old turtle right on the nose.\n\nThe turtle just sits back and grins.\n\n![A little fish splashes the old turtle right on the nose, and the turtle just sits back and grins.](images/pond-now-4fc8)",
+        "intentIds": [],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "producer · pictures"
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Kingfishers hunt and eat small fish from ponds.\". Source: https://www.allaboutbirds.org/guide/Belted_Kingfisher/lifehistory",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Raccoons catch fish by reaching into the water with their paws.\". Source: https://www.britannica.com/animal/raccoon",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "warning",
+        "text": "Unverified: \"Pond turtles bask on logs and snap insects off the surface.\". Basking on sunlit logs is well supported, and freshwater turtles do eat insects. No source says they snap insects off the water's surface, so that part is unconfirmed.",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Koi are commonly orange and white.\". Source: https://www.champkoi.com/pages/koi-variety/kohaku",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Catfish have whisker-like barbels around the mouth.\". Source: https://en.wikipedia.org/wiki/Barbel_(zoology)",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "issue",
+        "text": "Contradicted: \"Otters float on their backs in the water.\". Floating on the back is true of sea otters but not river otters, which swim belly-down. A pond setting would have river otters, so the claim fails there; it would hold only for sea otters at sea. Source: https://www.nps.gov/subjects/aknatureandscience/wildlifemarineotters.htm",
+        "resolved": false,
+        "escalated": true
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Water snakes swim with their heads held above the water.\". Source: https://dwr.virginia.gov/blog/snakes-on-the-water/",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Heavy rain can flood neighboring ponds together and let fish move between them.\". Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3605840/",
+        "resolved": false,
+        "escalated": false
+      }
+    ],
+    "questions": [
+      {
+        "text": "The story has an otter floating on its back in the pond, but only sea otters do that; pond (river) otters swim belly-down. Should I reword that line so the otter swims belly-down, or keep it as storybook license? My recommendation is to reword it, because it's a small change and keeps the nature details true.",
+        "intentIds": [
+          "4b663219"
+        ]
+      }
+    ],
+    "decisions": [
+      "One picture per spread, 14 in all, each placed right after the moment it shows. There is no cover or front-matter art, since you didn't ask for it; say so if you'd like a cover.",
+      "\"Right fin\" and \"left fin\" are drawn as the side (pectoral) fins, so Flip's, Flirt's and Jack's fin injuries read clearly in pictures.",
+      "Flip's fins are whole in pictures 4–7 (picture 7 shows the dive before the bite). His right fin is ragged and half gone from picture 8 onward, including picture 14.",
+      "The raccoon scene shows no blood or gore, to suit readers under 8.",
+      "Fixed koi markings so the characters can be told apart: Flip is white with an orange saddle and cap; Flirt is orange with a white face and white crescent; Jack is bigger, deep orange with a white belly and tail tip and a smooth left-fin stump; the little fish in picture 14 is freckled. These are repeated in every prompt.",
+      "The flying fish in picture 1 stays unnamed and generic, because Flip isn't introduced until section 4.",
+      "Picture 13 shows only Flirt, Flip and the catfish. Jack and the tadpole are left out to keep the page focused.",
+      "The art style isn't repeated inside each prompt, because it's added to every prompt automatically.",
+      "The turtle snapping insects stays as written. Turtles do eat insects, and the detail is harmless storybook license."
+    ],
+    "proposedFixes": [
+      "Picture 14: show Flip as the young elder, visibly bigger than in the earlier pictures but still with his ragged right fin, so the page shows that time has passed."
+    ],
+    "ensembles": [],
+    "sauceFromDraft": [],
+    "runPath": "assistant/runs/2026-12-02T21-37-09-779Z-79ff9dcf",
+    "earlierRuns": [],
+    "authorShare": [
+      {
+        "path": "draft/section-01.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-02.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-03.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-04.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-05.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-06.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-07.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-08.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-09.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-10.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-11.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-12.md",
+        "percent": 0
+      },
+      {
+        "path": "draft/section-13.md",
+        "percent": 31
+      },
+      {
+        "path": "draft/section-14.md",
+        "percent": 13
+      }
+    ],
+    "intentIds": [
+      "4b663219"
+    ],
+    "traceId": "a203c49645b1f5cfd4e0f272ba658c35",
+    "webSources": [
+      {
+        "url": "https://www.allaboutbirds.org/guide/Belted_Kingfisher/lifehistory",
+        "title": "allaboutbirds.org",
+        "query": "kingfisher diet small fish ponds",
+        "use": "cited"
+      },
+      {
+        "url": "https://scottishwildlifetrust.org.uk/2024/01/what-is-a-kingfishers-diet-a-kingfisher-pellet-analysis/",
+        "title": "scottishwildlifetrust.org.uk",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/384484970_The_diet_of_common_kingfisher_Alcedo_atthis_a_comparison_of_classical_nest_sediment_analyses_and_camera_trap_records",
+        "title": "researchgate.net",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.allaboutbirds.org/guide/Belted_Kingfisher/id",
+        "title": "allaboutbirds.org",
+        "query": "belted kingfisher hunting behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Megaceryle_alcyon/",
+        "title": "animaldiversity.org",
+        "query": "belted kingfisher hunting behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.audubon.org/field-guide/bird/belted-kingfisher",
+        "title": "audubon.org",
+        "query": "belted kingfisher hunting behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://idfg.idaho.gov/sites/default/files/wildlife-express-raccoon-0124.pdf",
+        "title": "idaho.gov",
+        "query": "raccoon catching fish with paws",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/magazines/xplor/2015-03/fantastic-feet",
+        "title": "mo.gov",
+        "query": "raccoon catching fish with paws",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/animal/raccoon",
+        "title": "britannica.com",
+        "query": "raccoon catching fish with paws",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.cmzoo.org/news/archive/animal/north-american-raccoon/",
+        "title": "cmzoo.org",
+        "query": "raccoon catching fish with paws",
+        "use": "consulted"
+      },
+      {
+        "url": "https://dnr.maryland.gov/wildlife/pages/plants_wildlife/raccoon.aspx",
+        "title": "maryland.gov",
+        "query": "raccoon foraging in water fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://content.ces.ncsu.edu/raccoon",
+        "title": "ncsu.edu",
+        "query": "raccoon foraging in water fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.pugetsound.edu/raccoon",
+        "title": "pugetsound.edu",
+        "query": "raccoon foraging in water fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/raccoons/",
+        "title": "ucanr.edu",
+        "query": "raccoon foraging in water fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://thamesriver.on.ca/watershed-health/turtle-basking-logs/",
+        "title": "thamesriver.on.ca",
+        "query": "pond turtle basking on logs behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pages.uoregon.edu/ecostudy/elp/turtle/biology.html",
+        "title": "uoregon.edu",
+        "query": "pond turtle basking on logs behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://bcreptilesandamphibians.ca/wp-content/uploads/2024/03/nyhof_trulio_2015.pdf",
+        "title": "bcreptilesandamphibians.ca",
+        "query": "pond turtle basking on logs behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.shorelinepartnership.org/uploads/4/6/8/6/46869113/turtle_logs____kronk.pdf",
+        "title": "shorelinepartnership.org",
+        "query": "pond turtle basking on logs behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://vcahospitals.com/know-your-pet/turtles-aquatic-feeding",
+        "title": "vcahospitals.com",
+        "query": "freshwater turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://gargeer.com/blogs/nutrition-library/how-to-choose-the-best-aquatic-turtle-food",
+        "title": "gargeer.com",
+        "query": "freshwater turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://archelonpet.com/blogs/learn/what-do-turtles-eat-in-the-wild",
+        "title": "archelonpet.com",
+        "query": "freshwater turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://blogs.ifas.ufl.edu/osceolaco/2023/03/10/the-florida-cooters/",
+        "title": "ufl.edu",
+        "query": "freshwater turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://hanoverkoifarms.com/about-koi/kohaku/",
+        "title": "hanoverkoifarms.com",
+        "query": "koi color varieties orange white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.aquascapeinc.com/water-gardening/pond-fish/how-to-identify-gosanke-the-big-three-of-japanese-koi-varieties",
+        "title": "aquascapeinc.com",
+        "query": "koi color varieties orange white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.champkoi.com/pages/koi-variety/kohaku",
+        "title": "champkoi.com",
+        "query": "koi color varieties orange white kohaku",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.kloubeckoi.com/orange-koi-for-sale/",
+        "title": "kloubeckoi.com",
+        "query": "koi color varieties orange white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/animal/ostariophysan/Fin-spines-and-adipose-fin",
+        "title": "britannica.com",
+        "query": "catfish barbels whiskers function",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/magazines/conservationist/2005-04/myths-deep",
+        "title": "mo.gov",
+        "query": "catfish barbels whiskers function",
+        "use": "consulted"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Barbel_(zoology)",
+        "title": "wikipedia.org",
+        "query": "catfish barbels whiskers function",
+        "use": "cited"
+      },
+      {
+        "url": "https://srac.msstate.edu/pdfs/Fact%20Sheets/180%20Channel%20Catfish-%20Life%20History%20and%20Biology.pdf",
+        "title": "msstate.edu",
+        "query": "catfish barbels whiskers function",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/topic/Whats-the-difference-between-river-otters-and-sea-otters",
+        "title": "britannica.com",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.nps.gov/subjects/aknatureandscience/wildlifemarineotters.htm",
+        "title": "nps.gov",
+        "query": "do river otters float on their backs",
+        "use": "cited"
+      },
+      {
+        "url": "https://riverotterecology.org/wp-content/uploads/2017/05/lontra_fact_sheet2.pdf",
+        "title": "riverotterecology.org",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://aqua.org/stories/2026-04-15-mistaken-identities-sea-otters-vs-river-otters",
+        "title": "aqua.org",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://oceanconservancy.org/blog/2019/01/30/tell-difference-sea-otters-river-otters/",
+        "title": "oceanconservancy.org",
+        "query": "sea otter vs river otter floating on back",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.seattleaquarium.org/animal/river-otters/",
+        "title": "seattleaquarium.org",
+        "query": "sea otter vs river otter floating on back",
+        "use": "consulted"
+      },
+      {
+        "url": "https://extension.psu.edu/pond-and-lake-wildlife-northern-water-snakes",
+        "title": "psu.edu",
+        "query": "water snake swimming head above water",
+        "use": "consulted"
+      },
+      {
+        "url": "https://repository.library.noaa.gov/view/noaa/42938/noaa_42938_DS1.pdf",
+        "title": "noaa.gov",
+        "query": "water snake swimming head above water",
+        "use": "consulted"
+      },
+      {
+        "url": "https://dwr.virginia.gov/blog/snakes-on-the-water/",
+        "title": "virginia.gov",
+        "query": "water snake swimming head above water",
+        "use": "cited"
+      },
+      {
+        "url": "https://fw.ky.gov/Wildlife/Documents/kysnakebook.pdf",
+        "title": "ky.gov",
+        "query": "water snake swimming head above water",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.fishsens.com/where-do-fish-go-when-it-floods/",
+        "title": "fishsens.com",
+        "query": "flooding connects ponds fish dispersal",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646871/",
+        "title": "nih.gov",
+        "query": "flooding connects ponds fish dispersal",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.americanrivers.org/wp-content/uploads/2016/06/ReconnectingFloodplains_WP_Final.pdf",
+        "title": "americanrivers.org",
+        "query": "flooding connects ponds fish dispersal",
+        "use": "consulted"
+      },
+      {
+        "url": "https://connectsci.au/mf/article/61/6/682/59036/Fish-dispersal-in-a-seasonal-wetland-influence-of",
+        "title": "connectsci.au",
+        "query": "flooding connects ponds fish dispersal",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/248887493_Fish_dispersal_in_a_seasonal_wetland_influence_of_anthropogenic_structures",
+        "title": "researchgate.net",
+        "query": "fish move between ponds during floods",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3605840/",
+        "title": "nih.gov",
+        "query": "fish move between ponds during floods",
+        "use": "cited"
+      },
+      {
+        "url": "https://digital.outdoornebraska.gov/i/605475/11",
+        "title": "outdoornebraska.gov",
+        "query": "fish move between ponds during floods",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12678789/",
+        "title": "nih.gov",
+        "query": "fish move between ponds during floods",
+        "use": "consulted"
+      }
+    ],
+    "benchmarkRefs": [
+      "author/chat/2026-12-02T20-55-55-294Z-lets-do-illustrations-on-every-other-pag.md",
+      "author/chat/2026-12-02T21-01-43-428Z-yes-snakes-flirt-is-friends-with-flip-bu.md",
+      "author/chat/2026-12-02T21-04-43-423Z-flip-is-the-youngest-elder-ever-elected.md"
+    ],
+    "images": [
+      {
+        "id": "pond-from-above-29ea",
+        "caption": "From up high, Circle Pond looks like a donut, and a little fish flies right over the sleepy turtle's log.",
+        "attempt": 1,
+        "source": "assistant/images/pond-from-above-29ea/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "rowdy-little-koi-90c5",
+        "caption": "The little fish jump and splash, and the grown-ups swim one way only, meeting face to face.",
+        "attempt": 1,
+        "source": "assistant/images/rowdy-little-koi-90c5/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "elders-judge-fins-9bcf",
+        "caption": "On Fin day the elders float in a row and look at a young fish's fins.",
+        "attempt": 1,
+        "source": "assistant/images/elders-judge-fins-9bcf/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "flip-squirts-turtle-1b81",
+        "caption": "Squirt! Flip gets the sleepy old turtle right between the eyes.",
+        "attempt": 1,
+        "source": "assistant/images/flip-squirts-turtle-1b81/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "flip-flirt-practice-72c7",
+        "caption": "Flip and Flirt practice their Fin day flips, until Big Jack pushes right between them.",
+        "attempt": 1,
+        "source": "assistant/images/flip-flirt-practice-72c7/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "worm-at-log-end-453e",
+        "caption": "No turtle on the log, just a big juicy worm wiggling in the shadows at the very end.",
+        "attempt": 1,
+        "source": "assistant/images/worm-at-log-end-453e/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "raccoon-claw-e1e9",
+        "caption": "That was not a worm. That was a raccoon's claw!",
+        "attempt": 1,
+        "source": "assistant/images/raccoon-claw-e1e9/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "torn-fin-at-rock-9aa6",
+        "caption": "Flip's right fin has a ragged edge, and Flirt looks at her own small right fin.",
+        "attempt": 1,
+        "source": "assistant/images/torn-fin-at-rock-9aa6/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "fin-day-pairing-b67e",
+        "caption": "Jack and Flirt meet nose to nose. All Flip can see of Flirt is her tail.",
+        "attempt": 1,
+        "source": "assistant/images/fin-day-pairing-b67e/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "turtle-digs-loop-20eb",
+        "caption": "The turtle digs a side loop, the elders bunch up to stop him, and Jack pushes to the front.",
+        "attempt": 1,
+        "source": "assistant/images/turtle-digs-loop-20eb/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "loop-opens-32cb",
+        "caption": "The loop is open! Fish go in coming and come out going, and Flip goes around on a fin and a half.",
+        "attempt": 1,
+        "source": "assistant/images/loop-opens-32cb/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "flood-newcomers-d7b1",
+        "caption": "After the big rain the ponds join up, and a stripy newcomer looks Flip right in the eye.",
+        "attempt": 1,
+        "source": "assistant/images/flood-newcomers-d7b1/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "flirt-catfish-4e83",
+        "caption": "Flirt calls Flip down to the catfish, and their whiskers tickle his belly.",
+        "attempt": 1,
+        "source": "assistant/images/flirt-catfish-4e83/a1.jpg",
+        "changed": true
+      },
+      {
+        "id": "pond-now-4fc8",
+        "caption": "A little fish splashes the old turtle right on the nose, and the turtle just sits back and grins.",
+        "attempt": 1,
+        "source": "assistant/images/pond-now-4fc8/a1.jpg",
+        "changed": true
+      }
+    ],
+    "plannedImages": [],
+    "plannedImagesUsd": 1.9600000000000002,
+    "plannedImagesModel": "gemini/gemini-3-pro-image"
+  },
+  "stale": false,
+  "committedVersion": 2
+}

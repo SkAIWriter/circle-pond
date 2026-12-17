@@ -1,0 +1,865 @@
+{
+  "format": 1,
+  "version": 8,
+  "committedAt": "2026-12-07T12:30:33.995Z",
+  "changeSetId": "89649c9b-88d8-4874-a010-b239a662a99e",
+  "baseVersion": 7,
+  "previous": {
+    "version": 7,
+    "sha256": "c2c1502487d0855d6de21b0ff30f0b4a525db56216ad55fde96ad7d3d6df2f20"
+  },
+  "reconstructed": false,
+  "human": {
+    "inputs": [
+      {
+        "kind": "chat",
+        "ref": "author/chat/2026-12-07T12-20-31-528Z-move-each-picture-to-the-start-of-its-ch.md",
+        "sha256": "693747c4b2f1473fb00fb018bb5b6a81a53572149b9ddbc4ec85029cb453b8a0",
+        "at": "2026-12-07T12:20:43.491Z",
+        "summary": "Move each picture to the start of its chapter in the draft; Fix the typos the author found",
+        "intentIds": [
+          "b5c19e69",
+          "1e304bfe"
+        ],
+        "verbatimWords": 0,
+        "readBy": "anthropic/claude-opus-5-5"
+      }
+    ],
+    "dropped": [],
+    "keptExact": [],
+    "delegations": "# Standing authorizations\n\nWhat the Producer may decide on its own during a merge run, without asking.\nEverything it decides is still only a proposal: you review and approve every\nchange-set before it is committed.\n\nWrite one rule per line. The Producer adds rules here only when you tell it to.\n\n- Make the book the right length to tell the story: the Producer decides the word count and number of sections/spreads.\n",
+    "decisionsAccepted": [
+      "Your request to open each chapter with its picture overrides the usual rule of keeping a picture beside the text it illustrates. All 14 pictures moved to the top of their own chapters, and none moved across chapters.",
+      "Section 7's picture stays first even though its caption shows the claw before the text reveals it: you chose this layout, and the spread shows both together.",
+      "The extra its→it's fix in section 13 ('where it's always cool') is kept, because you asked for a whole-draft check.",
+      "'Fin day' in section 11 ('since his own Fin day') stays as it is: sauce records it as your own edit.",
+      "The voice notes on section 2's refrain ('That's the way it's always been') and section 4's 'He's super bold' lead to no change: both are your words and outside this change-set.",
+      "The 12 AI-sourced research notes in genre.md stay marked as AI guesses (source: ai). They guide the writing but overrule nothing you said, so they need no action now."
+    ],
+    "acceptedAt": "2026-12-07T12:30:33.995Z"
+  },
+  "ai": {
+    "calls": [
+      {
+        "agent": "producer",
+        "purpose": "chat",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "continuity",
+        "purpose": "chapter-summary",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 14
+      },
+      {
+        "agent": "continuity",
+        "purpose": "sauce-update",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "producer",
+        "purpose": "plan-check",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "continuity",
+        "purpose": "sauce-edit",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 6
+      },
+      {
+        "agent": "drafter",
+        "purpose": "draft",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "audience",
+        "purpose": "check",
+        "model": "gemini/gemini-4-hydrogen",
+        "calls": 1
+      },
+      {
+        "agent": "continuity",
+        "purpose": "check",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "voice",
+        "purpose": "check",
+        "model": "openai/gpt-6.2-sol",
+        "calls": 1
+      },
+      {
+        "agent": "continuity",
+        "purpose": "sauce-catchup",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "producer",
+        "purpose": "picture-plan",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "fact-checker",
+        "purpose": "plan",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "fact-checker",
+        "purpose": "verify",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "producer",
+        "purpose": "merge-summary",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      }
+    ],
+    "ensembles": []
+  },
+  "sources": {
+    "web": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11289352/",
+        "title": "nih.gov",
+        "query": "average words per minute reading aloud to children picture book",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/373073105_The_Children's_Picture_Books_Lexicon_CPB-Lex_A_large-scale_lexical_database_from_children's_picture_books",
+        "title": "researchgate.net",
+        "query": "average words per minute reading aloud to children picture book",
+        "use": "consulted"
+      },
+      {
+        "url": "https://journals.ala.org/cal/article/download/34/9",
+        "title": "ala.org",
+        "query": "read aloud speed words per minute young children storytime",
+        "use": "consulted"
+      },
+      {
+        "url": "https://jbrary.com/new-to-storytime-how-to-read-books-to-a-group/",
+        "title": "jbrary.com",
+        "query": "read aloud speed words per minute young children storytime",
+        "use": "consulted"
+      },
+      {
+        "url": "https://tscpl.org/articles/8-tips-to-make-reading-at-home-as-fun-as-library-storytime",
+        "title": "tscpl.org",
+        "query": "read aloud speed words per minute young children storytime",
+        "use": "consulted"
+      },
+      {
+        "url": "https://iastate.pressbooks.pub/teachingearlyliteracy/chapter/chapter-5-supporting-literacy-learning-in-the-early-childhood-classroom/",
+        "title": "pressbooks.pub",
+        "query": "read aloud speed words per minute young children storytime",
+        "use": "consulted"
+      },
+      {
+        "url": "https://selfpublishing.com/how-many-words-in-a-childrens-book/",
+        "title": "selfpublishing.com",
+        "query": "children's storybook words per page 32 page book 2000 words",
+        "use": "consulted"
+      },
+      {
+        "url": "https://thejohnfox.com/2023/08/whats-the-perfect-length-for-a-childrens-picture-book/",
+        "title": "thejohnfox.com",
+        "query": "children's storybook words per page 32 page book 2000 words",
+        "use": "consulted"
+      },
+      {
+        "url": "https://blog.chapter.pub/children-s-book-page-count-standards/",
+        "title": "chapter.pub",
+        "query": "children's storybook words per page 32 page book 2000 words",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.novellapublishers.com/blog/book-publishing/picture-book-word-count-format-standards-explained",
+        "title": "novellapublishers.com",
+        "query": "children's storybook words per page 32 page book 2000 words",
+        "use": "consulted"
+      },
+      {
+        "url": "https://hillshiremedia.co/blog/childrens-book-age-guide/",
+        "title": "hillshiremedia.co",
+        "query": "illustrated storybook word count per spread ages 5-8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://spines.com/writing-childrens-books/",
+        "title": "spines.com",
+        "query": "illustrated storybook word count per spread ages 5-8",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.cambridge.org/core/journals/journal-of-child-language/article/unique-contribution-of-shared-book-reading-on-adultchild-language-interaction/6B97226F312AD5A96C0AF749E456554A",
+        "title": "cambridge.org",
+        "query": "picture books read aloud by adults to children under 8 shared reading",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3319370/",
+        "title": "nih.gov",
+        "query": "picture books read aloud by adults to children under 8 shared reading",
+        "use": "consulted"
+      },
+      {
+        "url": "https://ies.ed.gov/ncee/wwc/EvidenceSnapshot/458",
+        "title": "ed.gov",
+        "query": "picture books read aloud by adults to children under 8 shared reading",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.readingrockets.org/topics/preschool-and-child-care/articles/preschool-language-and-literacy-practices",
+        "title": "readingrockets.org",
+        "query": "picture books read aloud by adults to children under 8 shared reading",
+        "use": "consulted"
+      },
+      {
+        "url": "https://shop.scholastic.com/parent-ecommerce/books/read-aloud-picture-books-ages-4-8-9781339016382.html",
+        "title": "scholastic.com",
+        "query": "storybook audience ages 4-8 read aloud by parent",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/834455/field-day-by-carter-higgins-illustrated-by-shelley-johannes/",
+        "title": "penguinrandomhouse.com",
+        "query": "storybook audience ages 4-8 read aloud by parent",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.getepic.com/learn/new-books-for-kids-on-epic-october-releases-you-wont-want-to-miss/",
+        "title": "getepic.com",
+        "query": "storybook audience ages 4-8 read aloud by parent",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/articles/books-kids-want-to-read-again-and-again/",
+        "title": "penguinrandomhouse.com",
+        "query": "storybook audience ages 4-8 read aloud by parent",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/285873940_Repeated_book_reading_and_preschoolers'_early_literacy_development",
+        "title": "researchgate.net",
+        "query": "repeated read-aloud picture books young children research rhythm",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/275440104_The_Seuss_boost_Rhyme_helps_children_retain_words_from_shared_storybook_reading",
+        "title": "researchgate.net",
+        "query": "repeated read-aloud picture books young children research rhythm",
+        "use": "consulted"
+      },
+      {
+        "url": "https://solikidus.com/explainers/literacy/",
+        "title": "solikidus.com",
+        "query": "repeated read-aloud picture books young children research rhythm",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.readingrockets.org/topics/comprehension/articles/repeated-interactive-read-alouds-preschool-and-kindergarten",
+        "title": "readingrockets.org",
+        "query": "repeated read-aloud picture books young children research rhythm",
+        "use": "consulted"
+      },
+      {
+        "url": "https://sussex.figshare.com/articles/journal_contribution/Context_and_repetition_in_word_learning/23422796",
+        "title": "figshare.com",
+        "query": "why children ask for the same book repeatedly read aloud",
+        "use": "consulted"
+      },
+      {
+        "url": "https://myownchildbook.com/blog/why-children-want-the-same-book/",
+        "title": "myownchildbook.com",
+        "query": "why children ask for the same book repeatedly read aloud",
+        "use": "consulted"
+      },
+      {
+        "url": "https://sussex.figshare.com/articles/journal_contribution/Get_the_story_straight_contextual_repetition_promotes_word_learning_from_storybooks/23384981",
+        "title": "figshare.com",
+        "query": "why children ask for the same book repeatedly read aloud",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.uow.edu.au/media/2018/theres-a-reason-your-child-wants-to-read-the-same-book-over-and-over-again.php",
+        "title": "uow.edu.au",
+        "query": "why children ask for the same book repeatedly read aloud",
+        "use": "consulted"
+      },
+      {
+        "url": "https://headstart.gov/teaching-practices/play-head-start-way/books-beyond-magic-storytelling",
+        "title": "headstart.gov",
+        "query": "repetition refrains picture books young children participation research",
+        "use": "consulted"
+      },
+      {
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/InterventionReports/wwc_sharedbook_041415.pdf",
+        "title": "ed.gov",
+        "query": "repetition refrains picture books young children participation research",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.pathstoliteracy.org/predictable-books/",
+        "title": "pathstoliteracy.org",
+        "query": "repetition refrains picture books young children participation research",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.colorincolorado.org/research/repeated-book-reading-and-preschoolers-early-literacy-development",
+        "title": "colorincolorado.org",
+        "query": "repetition refrains picture books young children participation research",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7229709/",
+        "title": "nih.gov",
+        "query": "vocabulary learning from storybook reading context illustrations young children",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619249/",
+        "title": "nih.gov",
+        "query": "vocabulary learning from storybook reading context illustrations young children",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12014181/",
+        "title": "nih.gov",
+        "query": "vocabulary learning from storybook reading context illustrations young children",
+        "use": "cited"
+      },
+      {
+        "url": "https://ncse.ngo/hearts",
+        "title": "ncse.ngo",
+        "query": "do fish have a heart two-chambered fish heart",
+        "use": "cited"
+      },
+      {
+        "url": "https://bio.libretexts.org/Courses/Hanover_College/Comparative_Anatomy_and_Physiology_of_Animals/10%3A_The_Circulatory_System/10.02%3A_Overview_of_the_Circulatory_System",
+        "title": "libretexts.org",
+        "query": "do fish have a heart two-chambered fish heart",
+        "use": "consulted"
+      },
+      {
+        "url": "http://people.fmarion.edu/pking/vertphys/circulation.html",
+        "title": "fmarion.edu",
+        "query": "do fish have a heart two-chambered fish heart",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.ck12.org/flexi/life-science/jawless-fish/how-does-a-two-chambered-heart-function/",
+        "title": "ck12.org",
+        "query": "do fish have a heart two-chambered fish heart",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.livescience.com/32168-do-fish-cry.html",
+        "title": "livescience.com",
+        "query": "can fish cry tears lacrimal glands fish",
+        "use": "cited"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340148/",
+        "title": "nih.gov",
+        "query": "can fish cry tears lacrimal glands fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10787490/",
+        "title": "nih.gov",
+        "query": "can fish cry tears lacrimal glands fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5656309/",
+        "title": "nih.gov",
+        "query": "can fish cry tears lacrimal glands fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.pugetsound.edu/puget-sound-museum-natural-history/biodiversity-resources/mammals/skulls-teeth",
+        "title": "pugetsound.edu",
+        "query": "do raccoons catch fish from ponds with paws koi",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.cityofglendora.gov/Explore/Coyotes-Other-Wildlife/Raccoons",
+        "title": "cityofglendora.gov",
+        "query": "do raccoons catch fish from ponds with paws koi",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.tn.gov/twra/wildlife/birds/faq.html",
+        "title": "tn.gov",
+        "query": "do raccoons catch fish from ponds with paws koi",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/magazines/conservationist/2003-05/urban-food-chains",
+        "title": "mo.gov",
+        "query": "do raccoons catch fish from ponds with paws koi",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.wildlifetrusts.org/wildlife-explorer/birds/woodpeckers-cuckoo-kingfisher-and-waxwing/kingfisher",
+        "title": "wildlifetrusts.org",
+        "query": "kingfisher diet small fish garden pond koi",
+        "use": "consulted"
+      },
+      {
+        "url": "https://group.rspb.org.uk/belfast/news-blogs/blog/a-bird-for-all-seasons-kingfishers/",
+        "title": "rspb.org.uk",
+        "query": "kingfisher diet small fish garden pond koi",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.rspb.org.uk/birds-and-wildlife/kingfisher",
+        "title": "rspb.org.uk",
+        "query": "kingfisher diet small fish garden pond koi",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/384484970_The_diet_of_common_kingfisher_Alcedo_atthis_a_comparison_of_classical_nest_sediment_analyses_and_camera_trap_records",
+        "title": "researchgate.net",
+        "query": "kingfisher diet small fish garden pond koi",
+        "use": "consulted"
+      },
+      {
+        "url": "https://api.pageplace.de/preview/DT0400.9780313363566_A23646743/preview-9780313363566_A23646743.pdf",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.hbook.com/story/picture-book-illustrated-book",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://pdfs.semanticscholar.org/189f/69fa8ff10dc4f4839c8ec951e8b3b240532c.pdf",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.writersonthemove.com/2026/04/illustrations-or-layout-which-comes.html",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://oldmatemedia.com/guides/art-and-text-layout-design-ideas/",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.storyquestbooks.com/blog/how-to-illustrate-a-childrens-book",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://xinyiprint.com/picture-book-printing-guide/",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.neolemon.com/blog/picture-book-page-layouts-standard-formats-for-self-publishers/",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://childrenspublishingacademy.com/how-long-should-a-childrens-book-be-a-clear-and-practical-guide-to-length-format-genres-and-age-ranges/",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      },
+      {
+        "url": "https://kidlit.com/writing-child-characters/",
+        "title": "",
+        "query": "",
+        "use": "cited"
+      }
+    ],
+    "uploads": []
+  },
+  "files": [
+    {
+      "path": "draft/section-01.md",
+      "sha256": "cccab53ffd5d53a5e83093691e54414102bd70292cd64c08b5bf4068abc054b1",
+      "words": 207,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69",
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 25
+    },
+    {
+      "path": "draft/section-02.md",
+      "sha256": "8fa271abc6727915d16737edbccc21f881376745592def7581f9adf72c9dc008",
+      "words": 263,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69",
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 30
+    },
+    {
+      "path": "draft/section-03.md",
+      "sha256": "7e98e65eefed5f9b6e5871acdb5ddef4c7cf94539fd1a5a62e2f6ba4a3b3efbe",
+      "words": 222,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69",
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 34
+    },
+    {
+      "path": "draft/section-04.md",
+      "sha256": "981d77c7db3df6755df9eeecd5999a4ea0ca9cc392d5ca645b68b61b71a75303",
+      "words": 190,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 0
+    },
+    {
+      "path": "draft/section-05.md",
+      "sha256": "8cf04d71011620e225fc61ee25c01899b5d44edae03c0e656bec38ed7fdd5a65",
+      "words": 233,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 35
+    },
+    {
+      "path": "draft/section-06.md",
+      "sha256": "710232a63e2ecc25a1d7cbd36d7e4f0d58225019b8bd8616a9b08a994e39103c",
+      "words": 187,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 0
+    },
+    {
+      "path": "draft/section-07.md",
+      "sha256": "963389a31b420b3e023883c578474d2fc4d5e0759a7287551ba8f8eab7991437",
+      "words": 115,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 0
+    },
+    {
+      "path": "draft/section-08.md",
+      "sha256": "0fc757167c773d426da6d31968917cdff89cf72bdee546b8144265b22086fa1e",
+      "words": 189,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69",
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 3
+    },
+    {
+      "path": "draft/section-09.md",
+      "sha256": "883578c162b2fb64c031c8e038fd7bb95dad941c3d24759afeac4f0db66c42c1",
+      "words": 196,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 4
+    },
+    {
+      "path": "draft/section-10.md",
+      "sha256": "ed1ce44a66680f2865d3cf6c1cd8ccdaef7f3d01438a7c895f2f6e7ae248b9a3",
+      "words": 286,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69",
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 39
+    },
+    {
+      "path": "draft/section-11.md",
+      "sha256": "4aea423a93fa4ff7a0aadb1e8d98908f8226312ae99f3eb923a97371f50c1fef",
+      "words": 267,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69",
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 24
+    },
+    {
+      "path": "draft/section-12.md",
+      "sha256": "e4a3d5c89fa68800a3aef63536fa7ded4a827030a3520d9d8a007e1fe9ff7e24",
+      "words": 203,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 16
+    },
+    {
+      "path": "draft/section-13.md",
+      "sha256": "8158087b2e1183c002abd349e738d9864cbaac1f549d7bdab2e0141034ba0211",
+      "words": 175,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69",
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 28
+    },
+    {
+      "path": "draft/section-14.md",
+      "sha256": "f9141dc743b3ec9c4f041b41ad21c7c4846d0c734bab5723800e055494b315a9",
+      "words": 123,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 54
+    },
+    {
+      "path": "sauce/art.md",
+      "sha256": "e2ff9637f8b8c07d4aee63971cc2d1fa52fda42a72ca08ab2110ddc6cb21ff48",
+      "words": 520,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/elders.md",
+      "sha256": "a421ae716f2c4b6d311b999723688197b6b8072e45c5a3234e8dcaa8506d5264",
+      "words": 553,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/flip.md",
+      "sha256": "5567d46cd053bfc0c097bbf77b9ebddd195b069b3ee6ff0b8de18d21d42085d8",
+      "words": 753,
+      "changed": true,
+      "intentIds": [],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/flirt.md",
+      "sha256": "18ae72a8872a304267c79033a2eff5d775355ddaa51a5c7883eb82df257de288",
+      "words": 358,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/jack.md",
+      "sha256": "275a16e75cae19693c34f007f8c31a192cc9cd2a09a7d287707ff73fcd1589d0",
+      "words": 353,
+      "changed": true,
+      "intentIds": [
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/others.md",
+      "sha256": "42b2ee0a6d89493eb4d09621e2fd70a1962695362792c2470f11b669a7609c03",
+      "words": 127,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/turtle.md",
+      "sha256": "47e5a42fdb0bacf198dda1c86b24f0b579ad13bf799fe089ae4a6b190ea8f354",
+      "words": 463,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/creatures.md",
+      "sha256": "2956a6fde9c45fc4ac71b59b60b011b1731b38bcd370c7a6f2fd25ac8119963f",
+      "words": 336,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/culture.md",
+      "sha256": "de4b6f7c5b97907dd26b796f98ace0c628e35f5cfaeb85908b3d43104265acb7",
+      "words": 1159,
+      "changed": true,
+      "intentIds": [
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/genre.md",
+      "sha256": "f16a62c566fc3d7b2a7ee5fa2a91f98a6ad5feaffad79b53a5356e611722b655",
+      "words": 1066,
+      "changed": true,
+      "intentIds": [
+        "b5c19e69"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5",
+        "fact-checker (web citation)"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/map.md",
+      "sha256": "278309fbb7da84e014691381ef3a79cca7f6184b9d7fbbbdecec01f7fff86758",
+      "words": 430,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/physics.md",
+      "sha256": "94ca7adf2df2366ff79071eab3434831a4e0c9953b2f211f538f602e44d6eac5",
+      "words": 254,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/plot.md",
+      "sha256": "377392d6ffdfb669ba1c554296c690d92510c713bcedf85d8d27fecaf078c22f",
+      "words": 447,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/relationships.md",
+      "sha256": "f15a228c8807178b9f2a7bfd338af2bfba1f98d23fe76f3c2928a197afda8dbc",
+      "words": 406,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/style.md",
+      "sha256": "b1ee7aee33128d273f6216eec7a51301f7f2ef426c8bd93466efcd1613342140",
+      "words": 539,
+      "changed": true,
+      "intentIds": [
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/timeline.md",
+      "sha256": "c0f4f1936d5807c1c34511017b889c21bc8b33882d8419c03a6e7f8212372e65",
+      "words": 1482,
+      "changed": true,
+      "intentIds": [
+        "1e304bfe"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    }
+  ],
+  "runPath": "assistant/runs/2026-12-07T12-23-10-981Z-89649c9b",
+  "traceId": "b780c3b962faf8b12d8692554bb6d0d0"
+}

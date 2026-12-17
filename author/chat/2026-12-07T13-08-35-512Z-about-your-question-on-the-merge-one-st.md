@@ -1,0 +1,3 @@
+About your question on the merge: One story detail needs your call before I fix the wording. On Fin Day, section 03 has the elders judge first and the young fish flip around and settle with a partner afterwards. Section 09 has the flipping first ('First, the flipping') and the judging after. Which order do you want? (a) Flip first, then judge: I'd reword section 03. (b) Judge first, then flip: I'd reword section 09. (c) Both: a few last flips before the judging and one settling flip after it, with light wording changes in either section. Or tell me a different order.
+
+My answer: focus on the typos and other simple fixes.

@@ -1,0 +1,133 @@
+{
+  "n": 1,
+  "createdAt": "2026-12-07T13:55:35.851Z",
+  "size": {
+    "unit": "in",
+    "trimWidth": 5.06,
+    "trimHeight": 7.81,
+    "pageCount": 53,
+    "paper": "kdp-standard-color",
+    "paperPerPage": 0.002252,
+    "bleed": 0.125,
+    "spine": null,
+    "safeMargin": 0.125,
+    "barcode": true
+  },
+  "geometry": {
+    "unit": "in",
+    "spine": 0.1194,
+    "spineFromPages": 0.1194,
+    "fullWidth": 10.4894,
+    "fullHeight": 8.06,
+    "px": {
+      "width": 3147,
+      "height": 2418
+    },
+    "trim": {
+      "x": 0.125,
+      "y": 0.125,
+      "width": 10.2394,
+      "height": 7.81
+    },
+    "panels": {
+      "back": {
+        "x": 0.25,
+        "y": 0.25,
+        "width": 4.81,
+        "height": 7.56
+      },
+      "spine": {
+        "x": 5.2148,
+        "y": 0.25,
+        "width": 0.0597,
+        "height": 7.56
+      },
+      "front": {
+        "x": 5.4294,
+        "y": 0.25,
+        "width": 4.81,
+        "height": 7.56
+      }
+    },
+    "barcode": {
+      "x": 2.935,
+      "y": 6.485,
+      "width": 2,
+      "height": 1.2
+    },
+    "spineText": false
+  },
+  "words": {
+    "title": "Circle Pond",
+    "subtitle": "The tale of Flip and Flirt",
+    "author": "Michael Finley",
+    "spine": "",
+    "back": "At Circle Pond, Flip and Flirt love to laugh and play.\n\nFin Day is coming soon, when tradition says that the oldest youngsters must grow up and begin to swim as adults.\n\nBut the wise old turtle has an idea..."
+  },
+  "design": "a bird'd eye view of a roughly circular pond with a large island where there's a large tree.  A log joins the shore to the island, two orange and white fish can be seen in the water",
+  "note": "",
+  "from": null,
+  "art": {
+    "id": "2026-12-07T13-53-13-313Z-2f17",
+    "model": "gemini/gemini-3-pro-image",
+    "design": "a bird'd eye view of a roughly circular pond with a large island where there's a large tree.  A log joins the shore to the island, two orange and white fish can be seen in the water",
+    "note": "",
+    "from": null,
+    "references": [
+      "torn-fin-at-rock-9aa6",
+      "pond-from-above-29ea"
+    ],
+    "prompt": "Paint one single, continuous, seamless painting, 10.4894 inches wide by 8.06 inches tall. It will be printed as a book's wraparound cover, but paint it as one unbroken scene, like a single canvas: no panels, frames, borders, bands, strips, seams, blocks of flat colour or changes of style anywhere. Sky, sea, land and light flow freely across the whole width.\n\nFor your composition only (do not mark these anywhere): the right 49% of the picture becomes the front cover, so put the main subject there; a narrow vertical line of the scene about 49% from the left edge becomes the spine; the left 49% becomes the back cover. The outer 0.125 inches on every edge is trimmed off, so carry the painting right to the edges and keep nothing important there.\n\nPaint no words, letters, numbers, logos or barcodes. Type is set over the painting afterwards: the title, a subtitle near the top of the front and the author's name near its bottom, and a paragraph on the back. Let the painting be naturally quieter where they go (open sky, still water, soft shadow), painted with the same brushwork as the rest, and quieter again at the bottom right of the back, where the barcode goes.\n\nMake the front strong on its own: it is seen as a small thumbnail in shops.\n\nThe book's art style: Soft watercolor, warm greens and golds, gentle ink lines\n\nThe attached pictures are illustrations from the book. Keep its characters looking the same and match their style.\n\nThe author's design for this cover:\n\na bird'd eye view of a roughly circular pond with a large island where there's a large tree.  A log joins the shore to the island, two orange and white fish can be seen in the water",
+    "file": "assistant/covers/art/2026-12-07T13-53-13-313Z-2f17.jpg",
+    "mime": "image/jpeg",
+    "width": 4800,
+    "height": 3584,
+    "at": "2026-12-07T13:53:13.319Z",
+    "authorRef": "author/covers/2026-12-07T13-52-32-854Z-cover.md"
+  },
+  "artDpi": 445,
+  "rounds": [
+    {
+      "n": 1,
+      "matches": false,
+      "problems": [
+        "Front and back: the web fonts did not load. The title, subtitle and back-cover headline print in a Trebuchet-like fallback rather than Grandstander, and the author name and back body text print in a Helvetica/Arial fallback rather than Nunito. Embed both families locally with @font-face, or make sure they finish loading before printing, so the intended rounded, friendly faces appear.",
+        "Front: the title band and the subtitle band do not join cleanly. A step or notch shows at their seam, most clearly at the right edge. The '.front .title:last-of-type' rule matches the title even when a subtitle follows, so the title band is rounded on all four corners. Remove that rule, or limit it to the case with no subtitle (for example '.front .title:not(:has(+ .subtitle))'), or put title and subtitle in one shared band, so they read as a single cream panel.",
+        "Back: the text panel is pushed to the left. It has about 0.4 in of space on the outer side and about 1 in toward the spine. Centre it horizontally in the back panel (align-items: center, or margin-inline: auto) so the margins balance.",
+        "Back: the closing line breaks with 'idea...' alone on its last line. Balance that paragraph (text-wrap: balance) so the last line does not carry a single word."
+      ],
+      "forAuthor": [
+        "The design asks for two orange and white fish, but the art shows four or five koi: one leaping near the log and several swimming around the island. If the story needs exactly two fish (Flip and Flirt), the art should be changed. Otherwise the brief can be relaxed."
+      ],
+      "notes": "I checked spelling (title, subtitle, author and all three back paragraphs are correct) and legibility over the art (all text sits on cream panels and reads clearly). The barcode box is clear of words. The spine carries no text, as intended. The front title, subtitle and author read well at thumbnail size. The art otherwise matches the design: a round pond, an island with a large tree, and a log from the shore."
+    },
+    {
+      "n": 2,
+      "matches": false,
+      "problems": [
+        "Front and back: the web fonts still do not load, and the CSS still relies on the Google Fonts @import. The title, subtitle and back headline print in a regular rounded fallback (Arial Rounded-like) instead of Grandstander's playful forms. The author name prints in a square-ended Verdana-like fallback instead of Nunito. Embed Grandstander (600, 800, italic 500) and Nunito (500, 700, italic 500) locally with @font-face and src: url(...) pointing at bundled font files, or make sure document.fonts.ready resolves before printing, so the intended faces appear."
+      ],
+      "forAuthor": [
+        "The design asks for two orange and white fish, but the painting shows five koi (one leaping near the island and four in the channel on the right). If two matters, the art would need repainting; type cannot change it."
+      ],
+      "notes": "I checked spelling (title, subtitle, author and all three back paragraphs are correct) and legibility (all text sits on cream panels and reads clearly). The round 1 fixes are in place: the title and subtitle now read as one joined panel, the back panel is centred with balanced margins (about 0.55 in on each side), and the closing line breaks evenly as 'But the wise old / turtle has an idea...'. The barcode box is clear of words, the spine correctly carries no text, and the front reads well at thumbnail size within the safe area."
+    },
+    {
+      "n": 3,
+      "matches": false,
+      "problems": [
+        "Front and back: the web fonts still do not load, for the third round running, and the CSS still depends on the two Google Fonts @import lines. The title 'Circle Pond', the subtitle and the back headline print in an Arial Rounded-like fallback instead of Grandstander. The subtitle and the closing back line are a slanted fallback rather than Grandstander Italic 500. The author name and the back body text print in a Verdana-like fallback instead of Nunito. Remove the @import lines. Declare @font-face rules with src: url(...) pointing at font files bundled with the book: Grandstander 600, 800 and italic 500, and Nunito 500, 700 and italic 500. If they cannot be bundled, hold printing until document.fonts.ready resolves and check that document.fonts.check('800 46pt Grandstander') returns true."
+      ],
+      "forAuthor": [
+        "The design asks for two orange and white fish in the water. The art shows four koi: one leaping near the centre and three swimming along the right and bottom of the pond. If exactly two matters to the story, the art needs changing."
+      ],
+      "notes": "I checked spelling: the title, subtitle, author and all three back paragraphs are correct. All text reads clearly on its cream panels. The title and subtitle form one joined panel. The back panel is centred with balanced side margins, and the closing line breaks evenly as 'But the wise old / turtle has an idea...'. The barcode box is clear of words. The spine correctly carries no text. The front reads well as a thumbnail and stays within the safe area. Only the font loading is left to fix."
+    }
+  ],
+  "files": {
+    "png": "output/covers/c0001/cover.png",
+    "pdf": "output/covers/c0001/cover.pdf",
+    "css": "output/covers/c0001/cover.css",
+    "art": "output/covers/c0001/art.jpg"
+  }
+}

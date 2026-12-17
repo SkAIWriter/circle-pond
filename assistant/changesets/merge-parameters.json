@@ -1,0 +1,7 @@
+{
+  "maxRounds": 3,
+  "stopAt": "minor",
+  "budgetUsd": 25,
+  "stopWhenStuck": true,
+  "atEnd": "wait"
+}

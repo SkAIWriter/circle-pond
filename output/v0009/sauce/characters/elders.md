@@ -1,0 +1,24 @@
+# The elders (the oldest fish)
+
+- The elders are the oldest, and so the biggest, fish of Circle Pond. They are too big to turn around in the ring. {story · author · planned · fact}
+- The elders set the rules. {story · author · committed · fact}
+- The rules are why Circle Pond is such a happy place. {belief:elders · author · committed · opinion}
+- Once a year the elders throw a party: Fin Day, a BIG celebration. {story · author · committed · fact}
+- On Fin Day the elders gather, look at each young fish's fins, and decide its direction for life. {story · author · planned · fact}
+- On Fin Day the young fish that have grown the most in the last year swim up to the elders. {story · author · committed · fact}
+- To judge a fish, the elders look at the left fin, then the right fin, then the left fin again, and say "Coming" or "Going!" {story · ai · committed · fact}
+- The oldest elder does the judging on Fin Day. He peers at each young fish's fins and calls its direction. {story · ai · committed · fact}
+- When he calls Jack, the oldest elder says, "Coming! Jack the hero is a Coming fish today!" and everyone cheers. {story · author · committed · fact}
+- When Flip says his right fin has been smaller "only since yesterday," the oldest elder is already looking at the next fish. {story · ai · committed · fact}
+- Before the story, Jack saved an elder from a raccoon. {story · author · committed · fact}
+- The old fish do not like Flip's noisy, muddy, bold behavior. {story · author · planned · fact}
+- The elders try to stop the turtle digging the turn-around loop. {story · author · planned · fact}
+- When the elders come to stop the digging, they come big and grumpy and bunch up in front of the turtle. The biggest elder (a he) booms, "Stop that digging!" {story · ai · committed · fact}
+- The biggest elder's complaint about the digging is "You're ruining our Circle!" When Jack stands up for the turtle, the biggest elder opens his mouth but says nothing. {story · author · committed · fact}
+- When the turtle explains the loop, one elder says, "But that's not right!" Another says, "Coming fish will get hurt if they swim the other way." He is not sure why he says it. {story · author · committed · fact}
+- The old guard is upset when the loop opens, but some of them change direction too. {story · author · planned · fact}
+- When the loop opens and the young fish start turning, the oldest fish cry, "No turning! You've had your Fin Day!" {story · ai · committed · fact}
+- The biggest elder is the first old fish to try the new part of the pond. He is slow and wide, and in the narrow ring he could only swim straight ahead. In the new part he turns right around, for the first time since his own Fin Day, and says, "Well. Look at that." He would have cried if fish could cry. {story · author · committed · fact}
+- The biggest elder's own Fin Day was long ago, before the storm broke the branch off the oak. {story · author · committed · fact}
+- The biggest elder who first tries the loop is the same one who boomed at the turtle to stop digging. {story · ai · committed · fact}
+- After the biggest elder, a second elder tries the loop. Soon the loop is just part of the pond. {story · author · committed · fact}

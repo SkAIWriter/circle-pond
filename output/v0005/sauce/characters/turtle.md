@@ -1,0 +1,25 @@
+# The turtle
+
+- The turtle is a sleepy old turtle who sits on a log in Circle Pond. {story · author · planned · fact}
+- The turtle is even older than his log. The log fell from the oak in a terrible storm a long time ago. {story · author · committed · fact}
+- The turtle snatches bugs right off the log. {story · author · planned · fact}
+- The young fish make fun of the turtle, and Flip squirts water at him. {story · author · planned · fact}
+- A grown-up fish tells the rowdy little fish to leave the turtle alone. {story · author · committed · fact}
+- The turtle can talk, but the fish did not know it until he speaks to Flip. {story · author · committed · fact}
+- On the morning of the raccoon attack, the turtle is not on his log. {story · author · planned · fact}
+- He is not on his log that morning because he saw the raccoon. {story · author · committed · fact}
+- The turtle sees the raccoon attack Flip. {story · author · planned · fact}
+- The turtle digs a turn-around side loop for the pond. The elders try to stop the work, and he finishes it after Fin Day. {story · author · planned · fact}
+- He digs the loop because he thinks it is not fair that Flip can't play with Flirt: "I'm going to change things around here." {story · author · committed · fact}
+- It is not fair that Flip can't play with "that one you call Flirt." {belief:turtle · author · committed · opinion}
+- He explains the loop: "I'm adding a side loop. So we can all swim any way we want and turn around as often as we like." {story · author · committed · fact}
+- When the elders order him to stop digging, he ignores them. {story · author · committed · fact}
+- In the end, the turtle just grins on his log. Sometimes he winks at Flip, for old times. {story · author · committed · fact}
+- On his log he opens one eye. If nothing is happening, he shuts it again. {story · author · committed · fact}
+- Sometimes the little fish see him move, ever so slowly. {story · author · committed · fact}
+- When the little fish see him move, one of them yells, "The log has eyes!" {story · ai · committed · fact}
+- When Flip squirts him between the eyes, he blinks: drip, drip. {story · ai · committed · fact}
+- His digging makes an odd noise and puts a lot of mud in the water. What he says about changing things is very confusing to the fish. {story · author · committed · fact}
+- Digging by the bank a few days after Fin Day, he asks Flip, "How's your fin?" and tells him, "I saw that raccoon." {story · ai · committed · fact}
+- He goes right on digging while Jack and the elders argue. {story · ai · committed · fact}
+- He scoops out the last lump of mud and water rushes through, opening the loop. {story · ai · committed · fact}

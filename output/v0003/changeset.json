@@ -1,0 +1,397 @@
+{
+  "id": "103f757a-6f44-445a-a27a-d11f07fd57ae",
+  "status": "committed",
+  "createdAt": "2026-12-02T23:27:47.626Z",
+  "updatedAt": "2026-12-03T02:03:38.890Z",
+  "baseVersion": 2,
+  "intents": [
+    {
+      "id": "73a66151",
+      "source": "canvas",
+      "summary": "Direct edit to the draft: section-01.md",
+      "detail": "The author edited this file directly in the canvas. Take the edited version as what they want, and ripple its consequences through sauce and the draft.",
+      "verbatim": [],
+      "path": "output/v0002/draft/section-01.md",
+      "authorRef": "author/edits/2026-12-02T23-27-47-624Z-section-01.md",
+      "createdAt": "2026-12-02T23:27:47.626Z",
+      "dropped": false,
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "4cdfa93a",
+      "source": "canvas",
+      "summary": "Direct edit to the draft: section-03.md",
+      "detail": "The author edited this file directly in the canvas. Take the edited version as what they want, and ripple its consequences through sauce and the draft.",
+      "verbatim": [],
+      "path": "output/v0002/draft/section-03.md",
+      "authorRef": "author/edits/2026-12-02T23-28-08-795Z-section-03.md",
+      "createdAt": "2026-12-02T23:28:08.798Z",
+      "dropped": false,
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "a4c3c99e",
+      "source": "canvas",
+      "summary": "Direct edit to the draft: section-02.md",
+      "detail": "The author edited this file directly in the canvas. Take the edited version as what they want, and ripple its consequences through sauce and the draft.",
+      "verbatim": [
+        ", but never both",
+        "Circle Pond is beautiful and fun!"
+      ],
+      "path": "output/v0002/draft/section-02.md",
+      "authorRef": "author/edits/2026-12-02T23-44-38-674Z-section-02.md",
+      "createdAt": "2026-12-02T23:44:38.679Z",
+      "dropped": false,
+      "webSources": [],
+      "imagesOnly": false
+    },
+    {
+      "id": "2ed7ad31",
+      "source": "canvas",
+      "summary": "Direct edit to the draft: section-05.md",
+      "detail": "The author edited this file directly in the canvas. Take the edited version as what they want, and ripple its consequences through sauce and the draft.",
+      "verbatim": [
+        "was already a hero.  And"
+      ],
+      "path": "output/v0002/draft/section-05.md",
+      "authorRef": "author/edits/2026-12-03T01-10-49-887Z-section-05.md",
+      "createdAt": "2026-12-03T01:10:49.889Z",
+      "dropped": false,
+      "webSources": [],
+      "imagesOnly": false
+    }
+  ],
+  "comments": [],
+  "proposal": {
+    "createdAt": "2026-12-03T01:31:22.242Z",
+    "summary": "This run took your four canvas edits (sections 1, 2, 3 and 5) exactly as you wrote them and carried their effects into sauce and one other section.\n\n**Section 1:** Your new spelling \"doughnut\" is now also used in section 14, which echoes the opening image. The spelling is recorded in style.md.\n\n**Section 2:** Your new lines are recorded as committed facts:\n- \"never both\"\n- \"so when they meet they can look at each other\"\n- \"Circle Pond is beautiful and fun!\" (recorded as an opinion)\n\nThe old AI-written pairing fact (\"look each other in the face and not at the tail\") is replaced by your line. The tail motif in style.md was updated to match. The tail payoff in section 9 still works through section 8.\n\n**Section 3:** Taken word for word. That includes \"it Hooray! gets a Fin day,\" which I ask about below.\n\n**Section 5:** \"Jack won! He was already a hero\" is now in Jack's file and in the pre-story raccoon fight in the timeline. You cut the lines where Jack stays to watch Flirt, so that detail is gone from sauce. \"Jack has his eye on Flirt\" remains planned, and \"Nice flips, Flirt\" still shows it.\n\n**Checkers:** Continuity found no errors against the timeline, map, physics or characters. The fact-checker confirmed two real-world facts:\n- Fish near the bottom can cloud the water.\n- Snakes swim in and out of ponds.\n\nNeither needs any change.",
+    "fileChanges": [
+      {
+        "path": "sauce/characters/jack.md",
+        "kind": "sauce",
+        "before": "# Jack\n\n- Jack is a young fish and a bully. {story · author · planned · fact}\n- Jack has no left fin. He lost it fighting off a raccoon. {story · author · planned · fact}\n- Jack is big, and he has already been acting like a coming fish. {story · author · planned · fact}\n- Jack will be a coming fish on Fin day. {belief:everybody · author · planned · fact}\n- Jack has his eye on Flirt. {story · author · planned · fact}\n- On Fin day Jack is made a coming fish and is paired with Flirt. {story · author · planned · fact}\n- When the elders try to stop the turtle's digging, Jack, of all fish, thinks it is wrong to block expansion and stands against the elders. {story · author · planned · fact}\n- Jack sees that the turtle is breaking new ground, literally, and recognizes it as progress, whether others agree with it or not. {story · author · planned · fact}\n- Jack was only a bully because others picked on him. {story · author · planned · fact}\n- After the ponds join up, Jack decides to leave Circle Pond. Out in the big new world he gets to be just another dude with a good story, and his lost left fin is part of that story. {story · author · planned · fact}\n- He is called \"Big Jack.\" Before Fin day he already swims the coming way. {story · ai · committed · fact}\n- He calls Flip \"squirt,\" swims right between Flip and Flirt during their practice so his wake sends Flip bobbing, says \"Nice flips, Flirt,\" and stays to watch her. {story · ai · committed · fact}\n- On Fin day the elder peers at the place where his left fin used to be and calls him coming. Jack puffs up big and swims up to Flirt nose to nose. {story · ai · committed · fact}\n- At the digging he pushes to the front and says: \"Let him dig.\" \"It's wrong to block him. He's breaking new ground.\" \"That's progress, whether you agree with it or not.\" {story · ai · committed · fact}\n- When a tadpole asks how he lost his fin, Jack says, \"Raccoon. Want to hear about it?\" and they swim off together, Jack talking the whole way. {story · ai · committed · fact}\n",
+        "after": "# Jack\n\n- Jack is a young fish and a bully. {story · author · planned · fact}\n- Jack has no left fin. He lost it fighting off a raccoon. {story · author · planned · fact}\n- Jack won his fight with the raccoon. Before Fin day he was already a hero. {story · author · committed · fact}\n- Jack is big, and he has already been acting like a coming fish. {story · author · planned · fact}\n- Jack will be a coming fish on Fin day. {belief:everybody · author · planned · fact}\n- Jack has his eye on Flirt. {story · author · planned · fact}\n- On Fin day Jack is made a coming fish and is paired with Flirt. {story · author · planned · fact}\n- When the elders try to stop the turtle's digging, Jack, of all fish, thinks it is wrong to block expansion and stands against the elders. {story · author · planned · fact}\n- Jack sees that the turtle is breaking new ground, literally, and recognizes it as progress, whether others agree with it or not. {story · author · planned · fact}\n- Jack was only a bully because others picked on him. {story · author · planned · fact}\n- After the ponds join up, Jack decides to leave Circle Pond. Out in the big new world he gets to be just another dude with a good story, and his lost left fin is part of that story. {story · author · planned · fact}\n- He is called \"Big Jack.\" Before Fin day he already swims the coming way. {story · ai · committed · fact}\n- He calls Flip \"squirt,\" swims right between Flip and Flirt during their practice so his wake sends Flip bobbing, and says \"Nice flips, Flirt.\" {story · ai · committed · fact}\n- On Fin day the elder peers at the place where his left fin used to be and calls him coming. Jack puffs up big and swims up to Flirt nose to nose. {story · ai · committed · fact}\n- At the digging he pushes to the front and says: \"Let him dig.\" \"It's wrong to block him. He's breaking new ground.\" \"That's progress, whether you agree with it or not.\" {story · ai · committed · fact}\n- When a tadpole asks how he lost his fin, Jack says, \"Raccoon. Want to hear about it?\" and they swim off together, Jack talking the whole way. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "2ed7ad31"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/culture.md",
+        "kind": "sauce",
+        "before": "# Culture: the ways of Circle Pond\n\n## Young fish and adults\n- There are some young fish and lots of adult fish. A few of the adults are old. {story · author · planned · fact}\n- Young fish swim around any which way they want. They play a lot, jumping out of the water and splashing, and they get rowdy. {story · author · planned · fact}\n- Young fish make fun of the sleepy old turtle. {story · author · planned · fact}\n- Adult fish swim in only one direction around the pond. {story · author · planned · fact}\n- One direction is called 'coming' and the other is called 'going'. {story · author · planned · fact}\n- Adults partner up in couples with a fish that goes the opposite way, because otherwise they could never look their partner face to face. {story · author · planned · fact}\n- Partners who meet can look each other in the face, \"and not at the tail.\" {story · ai · committed · fact}\n- Every coming fish is paired with a going fish, and that is the way it has always been. {story · author · planned · fact}\n- The fish say, \"Coming and going, going and coming. That's the way it's always been.\" {story · ai · committed · fact}\n- The adults look after the young fish while they sleep. {story · author · planned · fact}\n- The adults move rocks around so the young fish can get worms. {story · author · planned · fact}\n- The adults teach the young fish and give them advice. When the young fish act bad, they are in trouble instead. {story · author · planned · fact}\n- The adults teach the young fish where to hide when a kingfisher flies over. {story · ai · committed · fact}\n- The old fish set the rules. {story · author · planned · fact}\n\n## Fin day\n- Fin day is a special day. The oldest fish get together and look at each young fish that has come of age, and they decide which way that fish will swim for the rest of its life. {story · author · planned · fact}\n- Until Fin day, young fish can turn around, jump and play. After it, they must stick to the rules: coming or going, never both, never changing direction. {story · author · planned · fact}\n- Fin-ed adults who are still small enough to turn around are not allowed to. {story · author · planned · fact}\n- Fin day is a celebration. The young fish flip around a few times, then settle in one direction with a partner who goes the other way. {story · author · planned · fact}\n- Before Fin day, young fish practice their flips: \"Flip, flip, settle.\" {story · ai · committed · fact}\n- On Fin day the young fish line up in a row. First comes the flipping, a few last flips each; then comes the looking. {story · ai · committed · fact}\n- After judging, the elder calls out each pair. Two going fish cannot be a pair. {story · ai · committed · fact}\n- For young fish already getting too large, Fin day is their last chance to turn around. {story · author · planned · fact}\n- The elders decide a fish's direction by looking at its fins and judging which fin is bigger. {story · author · planned · fact}\n- The elders can tell which of a fish's fins is bigger. {belief:elders · author · planned · fact}\n- A smaller right fin means a 'going' fish. {story · author · planned · fact}\n- A smaller left fin means a 'coming' fish. Inferred from Jack, who has no left fin and will be coming. {story · ai · planned · fact}\n\n## After the turtle's loop and the big rain\n- Once the turtle's turn-around loop is finished, anyone can go any direction they want. {story · author · planned · fact}\n- The old guard is upset about the loop, but some of the old fish change direction too. {story · author · planned · fact}\n- After the big rain, Circle Pond is forever changed. {story · author · planned · fact}\n- The good parts are still celebrated, like Fin day as a cultural day. {story · author · planned · fact}\n- Now anyone can swim wherever they want, leave the pond to go and learn things, and change who they play with. {story · author · planned · fact}\n- Fin day now: the young fish flip and splash, everybody cheers, and then they swim whichever way they like. Some leave the pond to learn what the otters know. {story · ai · committed · fact}\n- The fish of the pond elect Flip to run it, calling \"Flip! Flip!\" {story · ai · committed · fact}\n",
+        "after": "# Culture: the ways of Circle Pond\n\n## Young fish and adults\n- There are some young fish and lots of adult fish. A few of the adults are old. {story · author · planned · fact}\n- Young fish swim around any which way they want. They play a lot, jumping out of the water and splashing, and they get rowdy. {story · author · planned · fact}\n- Young fish make fun of the sleepy old turtle. {story · author · planned · fact}\n- Adult fish swim in only one direction around the pond. {story · author · planned · fact}\n- One direction is called 'coming' and the other is called 'going'. {story · author · planned · fact}\n- Grown-up fish are coming or going, never both: \"Some coming, some going, but never both.\" {story · author · committed · fact}\n- Adults partner up in couples with a fish that goes the opposite way, because otherwise they could never look their partner face to face. {story · author · planned · fact}\n- Every coming fish has a going fish partner, so when they meet they can look at each other. {story · author · committed · fact}\n- Every coming fish is paired with a going fish, and that is the way it has always been. {story · author · planned · fact}\n- The fish say, \"Coming and going, going and coming. That's the way it's always been.\" {story · ai · committed · fact}\n- Circle Pond is beautiful and fun. {story · author · committed · opinion}\n- The adults look after the young fish while they sleep. {story · author · planned · fact}\n- The adults move rocks around so the young fish can get worms. {story · author · planned · fact}\n- The adults teach the young fish and give them advice. When the young fish act bad, they are in trouble instead. {story · author · planned · fact}\n- The adults teach the young fish where to hide when a kingfisher flies over. {story · ai · committed · fact}\n- The old fish set the rules. {story · author · planned · fact}\n\n## Fin day\n- Fin day is a special day. The oldest fish get together and look at each young fish that has come of age, and they decide which way that fish will swim for the rest of its life. {story · author · planned · fact}\n- Until Fin day, young fish can turn around, jump and play. After it, they must stick to the rules: coming or going, never both, never changing direction. {story · author · planned · fact}\n- Fin-ed adults who are still small enough to turn around are not allowed to. {story · author · planned · fact}\n- Fin day is a celebration. The young fish flip around a few times, then settle in one direction with a partner who goes the other way. {story · author · planned · fact}\n- Before Fin day, young fish practice their flips: \"Flip, flip, settle.\" {story · ai · committed · fact}\n- On Fin day the young fish line up in a row. First comes the flipping, a few last flips each; then comes the looking. {story · ai · committed · fact}\n- After judging, the elder calls out each pair. Two going fish cannot be a pair. {story · ai · committed · fact}\n- For young fish already getting too large, Fin day is their last chance to turn around. {story · author · planned · fact}\n- The elders decide a fish's direction by looking at its fins and judging which fin is bigger. {story · author · planned · fact}\n- The elders can tell which of a fish's fins is bigger. {belief:elders · author · planned · fact}\n- A smaller right fin means a 'going' fish. {story · author · planned · fact}\n- A smaller left fin means a 'coming' fish. Inferred from Jack, who has no left fin and will be coming. {story · ai · planned · fact}\n\n## After the turtle's loop and the big rain\n- Once the turtle's turn-around loop is finished, anyone can go any direction they want. {story · author · planned · fact}\n- The old guard is upset about the loop, but some of the old fish change direction too. {story · author · planned · fact}\n- After the big rain, Circle Pond is forever changed. {story · author · planned · fact}\n- The good parts are still celebrated, like Fin day as a cultural day. {story · author · planned · fact}\n- Now anyone can swim wherever they want, leave the pond to go and learn things, and change who they play with. {story · author · planned · fact}\n- Fin day now: the young fish flip and splash, everybody cheers, and then they swim whichever way they like. Some leave the pond to learn what the otters know. {story · ai · committed · fact}\n- The fish of the pond elect Flip to run it, calling \"Flip! Flip!\" {story · ai · committed · fact}\n",
+        "intentIds": [
+          "a4c3c99e"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/style.md",
+        "kind": "sauce",
+        "before": "# Style\n\n- Tense: the opening sections, which show the pond and Flip, are mostly in present tense; the story events (sections 5–12) are in past tense; the ending (sections 13–14) returns to present tense. {story · ai · committed · fact}\n- Refrain: \"That's the way it's always been\" (section 2, section 11, and the elder's \"That is not the way it has always been!\" in section 10). {story · ai · committed · fact}\n- Refrain: the Fin day practice flip, \"Flip, flip, settle.\" {story · ai · committed · fact}\n- Sound words carry the read-aloud: SPLASH!, CHOMP!, Squirt!, Whoosh!, Scrape. Scrape. Scoop., Plip, plop... PLOOSH! {story · ai · committed · fact}\n- Motif: being face to face versus seeing only a tail, from the pairing rule through Flip seeing only Flirt's tail on Fin day. {story · ai · committed · fact}\n- The ending echoes the opening: the book opens with a little fish flying over the turtle's log with a splash and closes with a little fish jumping the log and splashing the turtle. {story · ai · committed · fact}\n- The draft uses the author's verbatim lines for Flirt joining the catfish, Jack leaving, Flip's election and the turtle's grin. {story · ai · committed · fact}\n",
+        "after": "# Style\n\n- Tense: the opening sections, which show the pond and Flip, are mostly in present tense; the story events (sections 5–12) are in past tense; the ending (sections 13–14) returns to present tense. {story · ai · committed · fact}\n- Spelling: the book spells it \"doughnut\" (the author's edit to the opening line). {story · author · committed · fact}\n- Refrain: \"That's the way it's always been\" (section 2, section 11, and the elder's \"That is not the way it has always been!\" in section 10). {story · ai · committed · fact}\n- Refrain: the Fin day practice flip, \"Flip, flip, settle.\" {story · ai · committed · fact}\n- Sound words carry the read-aloud: SPLASH!, CHOMP!, Squirt!, Whoosh!, Scrape. Scrape. Scoop., Plip, plop... PLOOSH! {story · ai · committed · fact}\n- Motif: being face to face versus seeing only a tail. Partners meet so they can look at each other (section 2); Flip turns to see Flirt's face while he still can (section 8); on Fin day all he can see of Flirt is her tail (section 9). {story · ai · committed · fact}\n- The ending echoes the opening: the book opens with a little fish flying over the turtle's log with a splash and closes with a little fish jumping the log and splashing the turtle. {story · ai · committed · fact}\n- The draft uses the author's verbatim lines for Flirt joining the catfish, Jack leaving, Flip's election and the turtle's grin. {story · ai · committed · fact}\n",
+        "intentIds": [
+          "73a66151",
+          "a4c3c99e"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "sauce/timeline.md",
+        "kind": "sauce",
+        "before": "# Timeline\n\nNo calendar dates. Times are relative to Fin day (FD).\n\n- Before the story · Circle Pond · Jack, a raccoon — Jack fights off a raccoon and loses his left fin. {story · author · planned · fact}\n- Before FD (story opening) · the log · the turtle, a little fish — The turtle opens one eye and shuts it again; a little fish flies right over his log, SPLASH. {story · ai · committed · fact}\n- Before FD · the log · Flip, the turtle — Flip squirts the turtle between the eyes, jumps the log, spins up a traffic jam, and shouts \"BOO!\" from a mud cloud at an old fish. {story · ai · committed · fact}\n- Days before FD · Circle Pond · Flip, Flirt — Flip and Flirt practice for the big moment of Fin day. {story · author · planned · fact}\n- Days before FD · the ring · Flip, Flirt, Jack — During practice Jack swims between them, calls Flip \"squirt,\" says \"Nice flips, Flirt,\" and stays to watch her. {story · ai · committed · fact}\n- Before FD · the turtle's digging site · the turtle — The turtle starts digging the turn-around side loop. {story · ai · planned · fact}\n- FD-1, morning · Flip's rock, then the log · Flip — Flip wakes up hungry and goes to the log. The turtle is not there; Flip shrugs it off. {story · author · planned · fact}\n- FD-1, morning · the log · Flip — Flip finds no bugs on either side of the log, then sees a worm wiggling in the deep shadows at its very end. {story · ai · committed · fact}\n- FD-1, morning · end of the log · Flip, a raccoon; the turtle watching — Flip goes for a juicy worm that is really a raccoon's claw. He sees the trick almost too late and dives hard. CHOMP: the raccoon bites off half of Flip's right fin, and Flip gets away. {story · author · planned · fact}\n- FD-1, morning · the log · the turtle — The turtle sees the raccoon attack Flip. {story · author · planned · fact}\n- FD-1, morning, after the attack · Flip's rock · Flip, Flirt — Flip flees through the weeds to his rock. Flirt finds him, notices his torn fin, and they both realize he will be a going fish. {story · ai · committed · fact}\n- FD · Circle Pond · elders, Flip, Flirt, Jack, the young fish — The Fin day celebration. The elders judge fins: Flirt is going, Jack is coming, and Flip, with half a right fin, is going. Jack is paired with Flirt. {story · author · planned · fact}\n- FD · the narrow ring · the oldest elder, Flip, Flirt, Jack, the young fish — The young fish line up and flip, Flip highest of all. The oldest elder judges each fish; Flip says his fin has been smaller \"only since yesterday,\" and the elder moves on and calls \"Jack with Flirt!\" {story · ai · committed · fact}\n- After FD · by the bank, the turtle's digging site · the turtle, Flip — Flip hears the digging. The turtle asks about his fin, tells him he saw the raccoon, and explains the loop. {story · ai · committed · fact}\n- After FD · the turtle's digging site · the turtle, elders, Jack — The elders try to stop the digging. Jack says it is wrong to block expansion. {story · author · planned · fact}\n- After FD · the turtle's digging site · the biggest elder, the elders, Jack, the turtle, Flip — The elders bunch up in front of the channel; the biggest elder orders the digging stopped; Jack says \"Let him dig\" and calls it progress; Flip is there; the turtle keeps digging. {story · ai · committed · fact}\n- After FD · the turn-around loop · the turtle, all the fish — The turtle finishes the loop. Anyone can now go any direction; the old guard is upset, but some old fish change direction too. {story · author · planned · fact}\n- After FD · the turn-around loop · a small going fish, the young fish, the oldest fish, two old fish, Flip — A small going fish goes through first and comes out coming; everyone takes turns; the oldest fish cry \"No turning!\"; a slow, wide old fish turns, then a second; Flip goes around both ways. {story · ai · committed · fact}\n- Later · Circle Pond and the ponds around it · everyone, newcomers — A big rain raises the water and joins up a lot of ponds. Fish, snakes, tadpoles, otters and other new kinds of fish arrive. {story · author · planned · fact}\n- Later, all day and all night, then the next morning · Circle Pond and the grass beyond the bank · Flip, Flirt, newcomers — It rains all day and all night. By morning the water is over the bank; Flirt calls Flip to look; tadpoles, a snake, two otters and new fish arrive; Flip talks with a stripy fish and swims out over the grass. {story · ai · committed · fact}\n- After the rain · Circle Pond · Flirt, Flip, the catfish — Flirt joins a school of catfish and stays friends with Flip. {story · author · planned · fact}\n- After the rain · deep in Circle Pond · Flirt, Flip, the catfish — Flirt calls Flip down to see the catfish; their whiskers brush his belly and he laughs. {story · ai · committed · fact}\n- After the rain · Circle Pond and beyond · Jack — Jack decides to leave Circle Pond for the big new world. {story · author · planned · fact}\n- After the rain · Circle Pond and beyond · Jack, a tadpole — A tadpole asks Jack how he lost his fin; they swim off together, Jack telling the story. {story · ai · committed · fact}\n- After the rain · Circle Pond · the young fish, everyone — Fin day is still celebrated with flips, splashes and cheers, then the young fish swim whichever way they like. {story · ai · committed · fact}\n- After the rain · Circle Pond · Flip, the fish of the pond — Flip is elected to run the pond, the youngest elder ever. {story · author · planned · fact}\n- After the rain · Circle Pond, by the log · Flip, a little fish, the turtle — A little fish spins and stirs up mud in front of Flip and asks if she is in trouble; they swim opposite ways, and she jumps the log and splashes the turtle on the nose. {story · ai · committed · fact}\n- After the rain · the turtle's log · the turtle — The turtle just sits back and grins. {story · author · planned · fact}\n",
+        "after": "# Timeline\n\nNo calendar dates. Times are relative to Fin day (FD).\n\n- Before the story · Circle Pond · Jack, a raccoon — Jack fights off a raccoon and wins, but loses his left fin. After that he is a hero. {story · author · committed · fact}\n- Before FD (story opening) · the log · the turtle, a little fish — The turtle opens one eye and shuts it again; a little fish flies right over his log, SPLASH. {story · ai · committed · fact}\n- Before FD · the log · Flip, the turtle — Flip squirts the turtle between the eyes, jumps the log, spins up a traffic jam, and shouts \"BOO!\" from a mud cloud at an old fish. {story · ai · committed · fact}\n- Days before FD · Circle Pond · Flip, Flirt — Flip and Flirt practice for the big moment of Fin day. {story · author · planned · fact}\n- Days before FD · the ring · Flip, Flirt, Jack — During practice Jack swims between them, calls Flip \"squirt\" and says \"Nice flips, Flirt.\" {story · ai · committed · fact}\n- Before FD · the turtle's digging site · the turtle — The turtle starts digging the turn-around side loop. {story · ai · planned · fact}\n- FD-1, morning · Flip's rock, then the log · Flip — Flip wakes up hungry and goes to the log. The turtle is not there; Flip shrugs it off. {story · author · planned · fact}\n- FD-1, morning · the log · Flip — Flip finds no bugs on either side of the log, then sees a worm wiggling in the deep shadows at its very end. {story · ai · committed · fact}\n- FD-1, morning · end of the log · Flip, a raccoon; the turtle watching — Flip goes for a juicy worm that is really a raccoon's claw. He sees the trick almost too late and dives hard. CHOMP: the raccoon bites off half of Flip's right fin, and Flip gets away. {story · author · planned · fact}\n- FD-1, morning · the log · the turtle — The turtle sees the raccoon attack Flip. {story · author · planned · fact}\n- FD-1, morning, after the attack · Flip's rock · Flip, Flirt — Flip flees through the weeds to his rock. Flirt finds him, notices his torn fin, and they both realize he will be a going fish. {story · ai · committed · fact}\n- FD · Circle Pond · elders, Flip, Flirt, Jack, the young fish — The Fin day celebration. The elders judge fins: Flirt is going, Jack is coming, and Flip, with half a right fin, is going. Jack is paired with Flirt. {story · author · planned · fact}\n- FD · the narrow ring · the oldest elder, Flip, Flirt, Jack, the young fish — The young fish line up and flip, Flip highest of all. The oldest elder judges each fish; Flip says his fin has been smaller \"only since yesterday,\" and the elder moves on and calls \"Jack with Flirt!\" {story · ai · committed · fact}\n- After FD · by the bank, the turtle's digging site · the turtle, Flip — Flip hears the digging. The turtle asks about his fin, tells him he saw the raccoon, and explains the loop. {story · ai · committed · fact}\n- After FD · the turtle's digging site · the turtle, elders, Jack — The elders try to stop the digging. Jack says it is wrong to block expansion. {story · author · planned · fact}\n- After FD · the turtle's digging site · the biggest elder, the elders, Jack, the turtle, Flip — The elders bunch up in front of the channel; the biggest elder orders the digging stopped; Jack says \"Let him dig\" and calls it progress; Flip is there; the turtle keeps digging. {story · ai · committed · fact}\n- After FD · the turn-around loop · the turtle, all the fish — The turtle finishes the loop. Anyone can now go any direction; the old guard is upset, but some old fish change direction too. {story · author · planned · fact}\n- After FD · the turn-around loop · a small going fish, the young fish, the oldest fish, two old fish, Flip — A small going fish goes through first and comes out coming; everyone takes turns; the oldest fish cry \"No turning!\"; a slow, wide old fish turns, then a second; Flip goes around both ways. {story · ai · committed · fact}\n- Later · Circle Pond and the ponds around it · everyone, newcomers — A big rain raises the water and joins up a lot of ponds. Fish, snakes, tadpoles, otters and other new kinds of fish arrive. {story · author · planned · fact}\n- Later, all day and all night, then the next morning · Circle Pond and the grass beyond the bank · Flip, Flirt, newcomers — It rains all day and all night. By morning the water is over the bank; Flirt calls Flip to look; tadpoles, a snake, two otters and new fish arrive; Flip talks with a stripy fish and swims out over the grass. {story · ai · committed · fact}\n- After the rain · Circle Pond · Flirt, Flip, the catfish — Flirt joins a school of catfish and stays friends with Flip. {story · author · planned · fact}\n- After the rain · deep in Circle Pond · Flirt, Flip, the catfish — Flirt calls Flip down to see the catfish; their whiskers brush his belly and he laughs. {story · ai · committed · fact}\n- After the rain · Circle Pond and beyond · Jack — Jack decides to leave Circle Pond for the big new world. {story · author · planned · fact}\n- After the rain · Circle Pond and beyond · Jack, a tadpole — A tadpole asks Jack how he lost his fin; they swim off together, Jack telling the story. {story · ai · committed · fact}\n- After the rain · Circle Pond · the young fish, everyone — Fin day is still celebrated with flips, splashes and cheers, then the young fish swim whichever way they like. {story · ai · committed · fact}\n- After the rain · Circle Pond · Flip, the fish of the pond — Flip is elected to run the pond, the youngest elder ever. {story · author · planned · fact}\n- After the rain · Circle Pond, by the log · Flip, a little fish, the turtle — A little fish spins and stirs up mud in front of Flip and asks if she is in trouble; they swim opposite ways, and she jumps the log and splashes the turtle on the nose. {story · ai · committed · fact}\n- After the rain · the turtle's log · the turtle — The turtle just sits back and grins. {story · author · planned · fact}\n",
+        "intentIds": [
+          "2ed7ad31"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "continuity · anthropic/claude-opus-5-5"
+        ]
+      },
+      {
+        "path": "draft/section-14.md",
+        "kind": "draft",
+        "before": "Look at Circle Pond now.\n\nIt is still mostly round, a bit like a donut. The big island still sits in the middle, with the big old tree on top. But there is the turtle's loop, where any fish can turn around. And there is a gap in the bank, where a snake is slipping out and a whole school of new fish is pouring in.\n\n\"Flip! Flip!\" the fish call.\n\nFlip is the youngest elder ever elected to run the pond!\n\nJust then a little fish spins in circles right in front of him. Up comes a cloud of mud. Out pokes a nose.\n\n\"Am I in trouble?\" asks the little fish.\n\n\"Can you see where you're going?\" asks Flip.\n\n\"No.\"\n\n\"Me neither.\"\n\nThey wait for the mud to settle. Then Flip swims one way and the little fish swims the other. She jumps clear over the log and splashes the old turtle right on the nose.\n\nThe turtle just sits back and grins.\n\n![A little fish splashes the old turtle right on the nose, and the turtle just sits back and grins.](images/pond-now-4fc8)",
+        "after": "Look at Circle Pond now.\n\nIt is still mostly round, a bit like a doughnut. The big island still sits in the middle, with the big old tree on top. But there is the turtle's loop, where any fish can turn around. And there is a gap in the bank, where a snake is slipping out and a whole school of new fish is pouring in.\n\n\"Flip! Flip!\" the fish call.\n\nFlip is the youngest elder ever elected to run the pond!\n\nJust then a little fish spins in circles right in front of him. Up comes a cloud of mud. Out pokes a nose.\n\n\"Am I in trouble?\" asks the little fish.\n\n\"Can you see where you're going?\" asks Flip.\n\n\"No.\"\n\n\"Me neither.\"\n\nThey wait for the mud to settle. Then Flip swims one way and the little fish swims the other. She jumps clear over the log and splashes the old turtle right on the nose.\n\nThe turtle just sits back and grins.\n\n![A little fish splashes the old turtle right on the nose, and the turtle just sits back and grins.](images/pond-now-4fc8)\n",
+        "intentIds": [
+          "73a66151"
+        ],
+        "rewritesVerbatim": [],
+        "writtenBy": [
+          "drafter · anthropic/claude-opus-5-5"
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Fish swimming close to a pond bottom can stir up mud and make the water cloudy enough to block their view.\". Source: https://srac.msstate.edu/pdfs/Fact%20Sheets/460%20Control%20of%20Clay%20Turbidity%20in%20Ponds.pdf",
+        "resolved": false,
+        "escalated": false
+      },
+      {
+        "agent": "fact-checker",
+        "severity": "info",
+        "text": "Supported: \"Snakes live in and around ponds and can swim in and out of them.\". Source: https://www.clemson.edu/extension/water/stormwater-ponds/problem-solving/nuisance-wildlife/snakes.html",
+        "resolved": false,
+        "escalated": false
+      }
+    ],
+    "questions": [
+      {
+        "text": "Section 3 now opens: \"When a young fish is old enough, it Hooray! gets a Fin day.\" Should I keep it exactly like that, or move the cheer to the end: \"When a young fish is old enough, it gets a Fin day. Hooray!\"?",
+        "intentIds": [
+          "4cdfa93a"
+        ]
+      },
+      {
+        "text": "Section 5 now calls Jack \"already a hero,\" but section 13 says he was \"only a bully because people picked on him.\" Is it okay that a pond hero also gets picked on? Or should section 13 be adjusted, for example so it says he was picked on outside the pond?",
+        "intentIds": [
+          "2ed7ad31"
+        ]
+      }
+    ],
+    "decisions": [
+      "Carried the spelling \"doughnut\" into section 14 and recorded it in style.md.",
+      "Left the caption on images/pond-from-above-29ea saying \"donut\": picture lines are never altered, and you kept that caption in your own edit.",
+      "Left map.md's \"donut-shaped\" as it is, since that is your original sauce wording.",
+      "Replaced the AI-written culture fact about looking face to face \"not at the tail\" with your line \"so when they meet they can look at each other,\" and updated the tail motif in style.md to match.",
+      "Recorded \"never both\" and \"Circle Pond is beautiful and fun!\" (as an opinion) as committed facts.",
+      "Recorded that Jack won the raccoon fight and is already a hero, in jack.md and timeline.md.",
+      "Removed \"stays to watch her\" from jack.md and timeline.md, because you cut those lines. \"Jack has his eye on Flirt\" stays planned.",
+      "Kept your wording in sections 1, 2, 3 and 5 exactly as typed: double spaces, \"little guys,\" the fragment \"And swam the coming way already,\" and the shorter section 5 ending.",
+      "Section 5 ending on \"Nice flips, Flirt\" is a fine, quieter page-turn. No change.",
+      "Section 2 no longer says outright that little fish turn any which way, but \"Little fish can still turn around\" covers it. No change."
+    ],
+    "proposedFixes": [],
+    "ensembles": [],
+    "sauceFromDraft": [],
+    "runPath": "assistant/runs/2026-12-03T01-28-19-940Z-103f757a",
+    "earlierRuns": [],
+    "authorShare": [
+      {
+        "path": "draft/section-14.md",
+        "percent": 13
+      }
+    ],
+    "intentIds": [
+      "73a66151",
+      "4cdfa93a",
+      "a4c3c99e",
+      "2ed7ad31"
+    ],
+    "traceId": "85d9947435e12908140354b8372fcac9",
+    "webSources": [
+      {
+        "url": "https://soiltesting.tamu.edu/soiltesting/wp-content/uploads/sites/13/2023/05/SCS-2013-02.pdf",
+        "title": "tamu.edu",
+        "query": "fish stirring up sediment pond turbidity",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/improve-your-property/habitat-management/pond-and-stream-management/ponds-water-quality/clearing",
+        "title": "mo.gov",
+        "query": "fish stirring up sediment pond turbidity",
+        "use": "consulted"
+      },
+      {
+        "url": "https://srac.msstate.edu/pdfs/Fact%20Sheets/460%20Control%20of%20Clay%20Turbidity%20in%20Ponds.pdf",
+        "title": "msstate.edu",
+        "query": "fish stirring up sediment pond turbidity",
+        "use": "cited"
+      },
+      {
+        "url": "https://uapb.edu/academics/safhs/department-of-aquaculture-fisheries/pond-management/muddy-water/",
+        "title": "uapb.edu",
+        "query": "fish stirring up sediment pond turbidity",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/sites/default/files/2020-06/4886.pdf",
+        "title": "mo.gov",
+        "query": "bottom-feeding fish cause muddy water visibility",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.southamptontownny.gov/DocumentCenter/View/17929/Mill-Pond-Water-Quality-Application----Presentation",
+        "title": "southamptontownny.gov",
+        "query": "bottom-feeding fish cause muddy water visibility",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/carp-suckers",
+        "title": "michigan.gov",
+        "query": "bottom-feeding fish cause muddy water visibility",
+        "use": "consulted"
+      },
+      {
+        "url": "https://extension.psu.edu/pond-and-lake-wildlife-northern-water-snakes",
+        "title": "psu.edu",
+        "query": "water snakes ponds swimming behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.clemson.edu/extension/water/stormwater-ponds/problem-solving/nuisance-wildlife/snakes.html",
+        "title": "clemson.edu",
+        "query": "water snakes ponds swimming behavior",
+        "use": "cited"
+      },
+      {
+        "url": "https://ourjourneywestward.com/water-snakes-nature-study/",
+        "title": "ourjourneywestward.com",
+        "query": "water snakes ponds swimming behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.biokids.umich.edu/critters/Nerodia_sipedon/",
+        "title": "umich.edu",
+        "query": "water snakes ponds swimming behavior",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13096984/",
+        "title": "nih.gov",
+        "query": "do snakes swim in ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12940559/",
+        "title": "nih.gov",
+        "query": "do snakes swim in ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39476761/",
+        "title": "nih.gov",
+        "query": "do snakes swim in ponds",
+        "use": "consulted"
+      }
+    ],
+    "benchmarkRefs": [
+      "author/chat/2026-12-02T20-55-55-294Z-lets-do-illustrations-on-every-other-pag.md",
+      "author/chat/2026-12-02T21-01-43-428Z-yes-snakes-flirt-is-friends-with-flip-bu.md",
+      "author/chat/2026-12-02T21-04-43-423Z-flip-is-the-youngest-elder-ever-elected.md",
+      "author/edits/2026-12-02T23-44-38-674Z-section-02.md",
+      "author/edits/2026-12-03T01-10-49-887Z-section-05.md"
+    ],
+    "images": [
+      {
+        "id": "pond-from-above-29ea",
+        "caption": "From up high, Circle Pond looks like a donut, and a little fish flies right over the sleepy turtle's log.",
+        "attempt": 1,
+        "source": "assistant/images/pond-from-above-29ea/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "rowdy-little-koi-90c5",
+        "caption": "The little fish jump and splash, and the grown-ups swim one way only, meeting face to face.",
+        "attempt": 1,
+        "source": "assistant/images/rowdy-little-koi-90c5/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "elders-judge-fins-9bcf",
+        "caption": "On Fin day the elders float in a row and look at a young fish's fins.",
+        "attempt": 1,
+        "source": "assistant/images/elders-judge-fins-9bcf/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "flip-squirts-turtle-1b81",
+        "caption": "Squirt! Flip gets the sleepy old turtle right between the eyes.",
+        "attempt": 1,
+        "source": "assistant/images/flip-squirts-turtle-1b81/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "flip-flirt-practice-72c7",
+        "caption": "Flip and Flirt practice their Fin day flips, until Big Jack pushes right between them.",
+        "attempt": 1,
+        "source": "assistant/images/flip-flirt-practice-72c7/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "worm-at-log-end-453e",
+        "caption": "No turtle on the log, just a big juicy worm wiggling in the shadows at the very end.",
+        "attempt": 1,
+        "source": "assistant/images/worm-at-log-end-453e/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "raccoon-claw-e1e9",
+        "caption": "That was not a worm. That was a raccoon's claw!",
+        "attempt": 1,
+        "source": "assistant/images/raccoon-claw-e1e9/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "torn-fin-at-rock-9aa6",
+        "caption": "Flip's right fin has a ragged edge, and Flirt looks at her own small right fin.",
+        "attempt": 1,
+        "source": "assistant/images/torn-fin-at-rock-9aa6/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "fin-day-pairing-b67e",
+        "caption": "Jack and Flirt meet nose to nose. All Flip can see of Flirt is her tail.",
+        "attempt": 1,
+        "source": "assistant/images/fin-day-pairing-b67e/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "turtle-digs-loop-20eb",
+        "caption": "The turtle digs a side loop, the elders bunch up to stop him, and Jack pushes to the front.",
+        "attempt": 1,
+        "source": "assistant/images/turtle-digs-loop-20eb/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "loop-opens-32cb",
+        "caption": "The loop is open! Fish go in coming and come out going, and Flip goes around on a fin and a half.",
+        "attempt": 1,
+        "source": "assistant/images/loop-opens-32cb/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "flood-newcomers-d7b1",
+        "caption": "After the big rain the ponds join up, and a stripy newcomer looks Flip right in the eye.",
+        "attempt": 1,
+        "source": "assistant/images/flood-newcomers-d7b1/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "flirt-catfish-4e83",
+        "caption": "Flirt calls Flip down to the catfish, and their whiskers tickle his belly.",
+        "attempt": 1,
+        "source": "assistant/images/flirt-catfish-4e83/a1.jpg",
+        "changed": false
+      },
+      {
+        "id": "pond-now-4fc8",
+        "caption": "A little fish splashes the old turtle right on the nose, and the turtle just sits back and grins.",
+        "attempt": 1,
+        "source": "assistant/images/pond-now-4fc8/a1.jpg",
+        "changed": false
+      }
+    ],
+    "plannedImages": [],
+    "plannedImagesUsd": 0,
+    "plannedImagesModel": ""
+  },
+  "stale": false,
+  "committedVersion": 3
+}

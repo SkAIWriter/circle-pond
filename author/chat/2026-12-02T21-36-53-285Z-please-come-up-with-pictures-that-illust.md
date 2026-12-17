@@ -1,0 +1,1 @@
+Please come up with pictures that illustrate the book: plan where they should go and how to prompt them. Art style: soft watercolor, warm greens and golds, gentle ink lines, like a classic picture book. The koi should look like real koi.

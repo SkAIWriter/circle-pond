@@ -1,0 +1,986 @@
+{
+  "format": 1,
+  "version": 9,
+  "committedAt": "2026-12-07T13:14:08.970Z",
+  "changeSetId": "4617ce11-a77d-4089-a12f-cf38c2e7a562",
+  "baseVersion": 8,
+  "previous": {
+    "version": 8,
+    "sha256": "c408bb5b6718b8a4e343311e857055f2eaf65b8784656bad3467c31ffc8d4b6c"
+  },
+  "reconstructed": false,
+  "human": {
+    "inputs": [
+      {
+        "kind": "chat",
+        "ref": "author/chat/2026-12-07T12-38-42-699Z-thats-fine-for-the-small-fish-which-i.md",
+        "sha256": "206730933a3ac6e1a2e4614c02a40ebf9286ab5aaf903e5669be8ae3104d24aa",
+        "at": "2026-12-07T12:38:57.865Z",
+        "summary": "Proofreading fixes: missing apostrophe in \"Thats\", and consistent capitals for \"Circle Pond\" and \"Fin Day\", including two picture captions",
+        "intentIds": [
+          "60b20f1c"
+        ],
+        "verbatimWords": 0,
+        "readBy": "anthropic/claude-opus-5-5"
+      },
+      {
+        "kind": "chat",
+        "ref": "author/chat/2026-12-07T12-57-45-004Z-do-another-pass-for-typos-and-inconsiste.md",
+        "sha256": "ad99967b7a1d78462882f81ac62917272bf930c42015a497f8ab210c684a0eda",
+        "at": "2026-12-07T12:58:00.223Z",
+        "summary": "Another full pass over the whole book for typos and inconsistencies",
+        "intentIds": [
+          "862de32a"
+        ],
+        "verbatimWords": 0,
+        "readBy": "anthropic/claude-opus-5-5"
+      },
+      {
+        "kind": "comment",
+        "ref": "",
+        "sha256": "missing",
+        "at": "2026-12-07T13:06:05.824Z",
+        "summary": "Apply these fixes:\n- Run the planned typo sweep on sections 06 and 07, which were skipped. It covers spelling, apostrophes, its/it's, stray capitals, Fin Day/Circle Pond, Grown-ups, straight quotes and the Coming/Going rule, with no wording or picture changes.\n- Section 12: change \"Bean pond\" to \"Bean Pond\" so pond names are capitalized like \"Circle Pond\". Update the shape-motif line in style.md to match.",
+        "intentIds": [],
+        "verbatimWords": 0
+      }
+    ],
+    "dropped": [],
+    "keptExact": [],
+    "delegations": "# Standing authorizations\n\nWhat the Producer may decide on its own during a merge run, without asking.\nEverything it decides is still only a proposal: you review and approve every\nchange-set before it is committed.\n\nWrite one rule per line. The Producer adds rules here only when you tell it to.\n\n- Make the book the right length to tell the story: the Producer decides the word count and number of sections/spreads.\n",
+    "decisionsAccepted": [
+      "Changed only the capital D in the two picture captions (sections 03 and 05). Image paths and placement are unchanged.",
+      "Capitalized \"Bean Pond\" in section 12 and in every sauce fact that mentions it, to match Circle Pond.",
+      "Left sections 06 and 07 unchanged: the sweep found no typos there.",
+      "Left the Fin Day order wording in sections 03 and 09 untouched, as you asked. The question stays open for later.",
+      "Did not act on the voice checker's suggestions (\"Once a year on a very special day\" in 03, \"He's super bold\" in 04), since you asked for typos and simple fixes only. They can come back in a later pass.",
+      "Kept \"You're ruining our Circle!\" (section 10) with its capital C, reading it as the elder's name for the pond.",
+      "Added style rules to sauce for the conventions this pass followed: Fin Day and Circle Pond capitals, contractions keeping their apostrophe, Coming/Going capitals by meaning, and hyphenated grown-ups."
+    ],
+    "acceptedAt": "2026-12-07T13:14:08.970Z"
+  },
+  "ai": {
+    "calls": [
+      {
+        "agent": "producer",
+        "purpose": "chat",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 2
+      },
+      {
+        "agent": "continuity",
+        "purpose": "chapter-summary",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 14
+      },
+      {
+        "agent": "continuity",
+        "purpose": "sauce-update",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 3
+      },
+      {
+        "agent": "producer",
+        "purpose": "plan-check",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 2
+      },
+      {
+        "agent": "continuity",
+        "purpose": "sauce-edit",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 11
+      },
+      {
+        "agent": "drafter",
+        "purpose": "draft",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 2
+      },
+      {
+        "agent": "audience",
+        "purpose": "check",
+        "model": "gemini/gemini-4-hydrogen",
+        "calls": 2
+      },
+      {
+        "agent": "voice",
+        "purpose": "check",
+        "model": "openai/gpt-6.2-sol",
+        "calls": 2
+      },
+      {
+        "agent": "continuity",
+        "purpose": "check",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 2
+      },
+      {
+        "agent": "continuity",
+        "purpose": "sauce-catchup",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 2
+      },
+      {
+        "agent": "fact-checker",
+        "purpose": "plan",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 2
+      },
+      {
+        "agent": "fact-checker",
+        "purpose": "verify",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 2
+      },
+      {
+        "agent": "producer",
+        "purpose": "merge-summary",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 2
+      }
+    ],
+    "ensembles": []
+  },
+  "sources": {
+    "web": [
+      {
+        "url": "https://scottishwildlifetrust.org.uk/2024/01/what-is-a-kingfishers-diet-a-kingfisher-pellet-analysis/",
+        "title": "scottishwildlifetrust.org.uk",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.allaboutbirds.org/guide/Belted_Kingfisher/lifehistory",
+        "title": "allaboutbirds.org",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.rwtwales.org/blog/sue-muller/tales-hide-2",
+        "title": "rwtwales.org",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://uk.birdfy.com/blogs/blogs/what-do-kingfishers-eat",
+        "title": "birdfy.com",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.allaboutbirds.org/guide/Belted_Kingfisher/overview",
+        "title": "allaboutbirds.org",
+        "query": "belted kingfisher what do they eat",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.audubon.org/field-guide/bird/belted-kingfisher",
+        "title": "audubon.org",
+        "query": "belted kingfisher what do they eat",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.chesapeakebay.net/discover/field-guide/entry/belted-kingfisher",
+        "title": "chesapeakebay.net",
+        "query": "belted kingfisher what do they eat",
+        "use": "consulted"
+      },
+      {
+        "url": "https://sdakotabirds.com/species/belted_kingfisher_info.htm",
+        "title": "sdakotabirds.com",
+        "query": "belted kingfisher what do they eat",
+        "use": "consulted"
+      },
+      {
+        "url": "https://ucanr.edu/site/uc-marin-master-gardeners/document/raccoons",
+        "title": "ucanr.edu",
+        "query": "do raccoons eat koi from ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/raccoons/",
+        "title": "ucanr.edu",
+        "query": "do raccoons eat koi from ponds",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.tn.gov/twra/wildlife/birds/faq.html",
+        "title": "tn.gov",
+        "query": "do raccoons eat koi from ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.buttecounty.ca.gov/DocumentCenter/View/3372/Living-with-Small-Wild-Animals-PDF?bidId=",
+        "title": "ca.gov",
+        "query": "do raccoons eat koi from ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/CNRE/cnre-148/CNRE-148.pdf",
+        "title": "vt.edu",
+        "query": "raccoon predation garden pond fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/raccoon",
+        "title": "pa.gov",
+        "query": "raccoon predation garden pond fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://zamzows.com/blogs/pets-animals/controling-pond-fish-predators",
+        "title": "zamzows.com",
+        "query": "raccoon predation garden pond fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://icwdm.org/management/prevention/protect-fish-ponds/",
+        "title": "icwdm.org",
+        "query": "raccoon predation garden pond fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://hanoverkoifarms.com/about-koi/kohaku/",
+        "title": "hanoverkoifarms.com",
+        "query": "koi color varieties orange and white kohaku",
+        "use": "cited"
+      },
+      {
+        "url": "https://playitkoi.com/blogs/koi-faqs/kohaku-koi-complete-guide",
+        "title": "playitkoi.com",
+        "query": "koi color varieties orange and white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://support.aquascapeinc.com/hc/en-us/articles/48373578451220-Kohaku-Koi-The-Popular-Fish-in-the-Pond",
+        "title": "aquascapeinc.com",
+        "query": "koi color varieties orange and white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://koistory.com/blog/all-about-the-incredible-kohaku-koi-fish",
+        "title": "koistory.com",
+        "query": "koi color varieties orange and white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://vdict.com/fish%20fry,7,0,0.html?lang=en",
+        "title": "vdict.com",
+        "query": "what is a fish fry definition young fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://sanctuaries.noaa.gov/education/voicesofthebay/glossary.html",
+        "title": "noaa.gov",
+        "query": "what is a fish fry definition young fish",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.merriam-webster.com/wordplay/idioms-and-phrases-with-big-and-small-big-league-small-fry",
+        "title": "merriam-webster.com",
+        "query": "what is a fish fry definition young fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/fish-fry",
+        "title": "cambridge.org",
+        "query": "what is a fish fry definition young fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://dosits.org/glossary/wake/",
+        "title": "dosits.org",
+        "query": "wake definition water wave behind moving object",
+        "use": "consulted"
+      },
+      {
+        "url": "https://nauticalknowhow.mysailingcourse.com/glossary/wake/",
+        "title": "mysailingcourse.com",
+        "query": "wake definition water wave behind moving object",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.collinsdictionary.com/us/dictionary/english/wake",
+        "title": "collinsdictionary.com",
+        "query": "wake definition water wave behind moving object",
+        "use": "cited"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wake_(physics)",
+        "title": "wikipedia.org",
+        "query": "wake definition water wave behind moving object",
+        "use": "consulted"
+      },
+      {
+        "url": "http://path.medrounds.org/2006/02/lacrimal-gland-histology.html",
+        "title": "medrounds.org",
+        "query": "can fish cry tear glands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.psu.edu/news/eberly-college-science/story/blinking-fish-reveals-clues-how-our-ancestors-evolved-water-land",
+        "title": "psu.edu",
+        "query": "can fish cry tear glands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lacrimal_gland",
+        "title": "wikipedia.org",
+        "query": "can fish cry tear glands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2220404120",
+        "title": "pnas.org",
+        "query": "can fish cry tear glands",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.livescience.com/32168-do-fish-cry.html",
+        "title": "livescience.com",
+        "query": "do fish produce tears",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10778588/",
+        "title": "nih.gov",
+        "query": "do fish produce tears",
+        "use": "consulted"
+      },
+      {
+        "url": "https://zoo.org/turtles/",
+        "title": "zoo.org",
+        "query": "pond turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.tandfonline.com/doi/full/10.1080/02705060.2011.580536",
+        "title": "tandfonline.com",
+        "query": "pond turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=1259",
+        "title": "usgs.gov",
+        "query": "pond turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.fs.usda.gov/r6/issssp/downloads/xvertebrates/ca-hr-actinemys-marmorata-200911.pdf",
+        "title": "usda.gov",
+        "query": "pond turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://dwr.virginia.gov/wildlife/information/midland-painted-turtle/",
+        "title": "virginia.gov",
+        "query": "painted turtle eats bugs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.nps.gov/bica/learn/nature/painted-turtle.htm",
+        "title": "nps.gov",
+        "query": "painted turtle eats bugs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://portal.ct.gov/deep/wildlife/fact-sheets/painted-turtle",
+        "title": "ct.gov",
+        "query": "painted turtle eats bugs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/montana-outdoors/outdoor-portraits/2014/westernpaintedturtle.pdf",
+        "title": "mt.gov",
+        "query": "painted turtle eats bugs",
+        "use": "cited"
+      },
+      {
+        "url": "https://forums.pondboss.com/ubbthreads.php?ubb=showflat&Number=15760",
+        "title": "Does Koi make a muddy pond? - Pond Boss Forum",
+        "query": "koi root in mud for worms pond bottom",
+        "use": "consulted"
+      },
+      {
+        "url": "https://drjohnson.com/worms-in-koi-and-pond-fish/",
+        "title": "Worms in Koi and Pond Fish",
+        "query": "koi root in mud for worms pond bottom",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.gardenpondforum.com/threads/red-worms.20357/",
+        "title": "Red (?) Worms",
+        "query": "koi root in mud for worms pond bottom",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.koi-bito.com/forum/forum/koi-hobbyists/main-forum/8157-why-mud-ponds",
+        "title": "Why Mud Ponds? - Koi-Bito Online Koi Forum",
+        "query": "koi root in mud for worms pond bottom",
+        "use": "consulted"
+      },
+      {
+        "url": "https://naturalresources.extension.iastate.edu/encyclopedia/ponds-managing-cloudy-or-muddy-water",
+        "title": "iastate.edu",
+        "query": "koi stir up mud cloudy water feeding",
+        "use": "cited"
+      },
+      {
+        "url": "https://extension.psu.edu/management-of-fish-ponds-in-pennsylvania",
+        "title": "psu.edu",
+        "query": "koi stir up mud cloudy water feeding",
+        "use": "consulted"
+      },
+      {
+        "url": "https://soiltesting.tamu.edu/soiltesting/wp-content/uploads/sites/13/2023/05/SCS-2013-02.pdf",
+        "title": "tamu.edu",
+        "query": "koi stir up mud cloudy water feeding",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.pca.state.mn.us/news-and-stories/middle-lake-carp",
+        "title": "pca.state.mn.us",
+        "query": "koi stir up mud cloudy water feeding",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.nps.gov/subjects/aknatureandscience/wildlifemarineotters.htm",
+        "title": "nps.gov",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://farallones.noaa.gov/gallery/social.html",
+        "title": "noaa.gov",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/topic/Whats-the-difference-between-river-otters-and-sea-otters",
+        "title": "britannica.com",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://aqua.org/stories/2026-04-15-mistaken-identities-sea-otters-vs-river-otters",
+        "title": "aqua.org",
+        "query": "do river otters float on their backs",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.seattleaquarium.org/animal/river-otters/",
+        "title": "seattleaquarium.org",
+        "query": "North American river otter swimming behavior floating on back",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/animal/North-American-river-otter",
+        "title": "britannica.com",
+        "query": "North American river otter swimming behavior floating on back",
+        "use": "cited"
+      },
+      {
+        "url": "https://nationalzoo.si.edu/animals/north-american-river-otter",
+        "title": "si.edu",
+        "query": "North American river otter swimming behavior floating on back",
+        "use": "consulted"
+      },
+      {
+        "url": "https://snake-identifier.app/blog/can-snakes-swim",
+        "title": "snake-identifier.app",
+        "query": "how do snakes swim head above water",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10886812/",
+        "title": "nih.gov",
+        "query": "how do snakes swim head above water",
+        "use": "consulted"
+      },
+      {
+        "url": "https://ruk.usc.edu/bio/gupta/BB09_Hopkins_draft.pdf",
+        "title": "usc.edu",
+        "query": "how do snakes swim head above water",
+        "use": "consulted"
+      },
+      {
+        "url": "https://journals.biologists.com/jeb/article/127/1/27/5040/Surface-and-Subsurface-Swimming-of-the-Sea-Snake",
+        "title": "biologists.com",
+        "query": "how do snakes swim head above water",
+        "use": "consulted"
+      },
+      {
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/10/The-Venomous-Snakes-of-Texas-Health-Service-Region-65S-A-Reference-to-Snake-Identification-Field-Safety-Basic-Safe-Capture-and-Handling-Methods-and-First-Aid-Measures-for-Reptile-Envenomation.pdf",
+        "title": "tamu.edu",
+        "query": "water snake swimming posture head raised",
+        "use": "consulted"
+      },
+      {
+        "url": "https://webapps.fhsu.edu/ksHerp/bibFiles/22437.pdf",
+        "title": "fhsu.edu",
+        "query": "water snake swimming posture head raised",
+        "use": "consulted"
+      },
+      {
+        "url": "https://fw.ky.gov/Wildlife/Documents/kysnakebook.pdf",
+        "title": "ky.gov",
+        "query": "water snake swimming posture head raised",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.britannica.com/animal/Natrix",
+        "title": "britannica.com",
+        "query": "water snake swimming posture head raised",
+        "use": "consulted"
+      },
+      {
+        "url": "https://midwestponds.com/blogs/midwestponds-blog/how-do-fish-get-in-ponds",
+        "title": "How Do Fish Get in Ponds?",
+        "query": "flooding connects ponds fish move between ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.yourpondpros.com/blogs/news/how-do-fish-get-in-ponds",
+        "title": "How Do Fish End Up in Ponds Nobody Stocked? — Your Pond Pros",
+        "query": "flooding connects ponds fish move between ponds",
+        "use": "cited"
+      },
+      {
+        "url": "https://wildlifeconservation.blog/fish-arrive-ponds",
+        "title": "Pond Pioneers: Unlocking How Fish Mysteriously Arrive in Ponds - Wildlifeconservation.blog",
+        "query": "flooding connects ponds fish move between ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://sealifeplanet.com/how-do-fish-get-in-ponds/",
+        "title": "How Do Fish Get in Ponds? The Surprisingly Mundane Answer",
+        "query": "flooding connects ponds fish move between ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/227624629_Effects_of_floods_on_fish_assemblages_in_an_intermittent_prairie_stream",
+        "title": "(PDF) Effects of floods on fish assemblages in an intermittent prairie stream",
+        "query": "fish dispersal between ponds during floods",
+        "use": "consulted"
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/5a7ca8a240f0b65b3de0a57d/scho0808bomd-e-e.pdf",
+        "title": "Factors affecting the dispersal of coarse fish",
+        "query": "fish dispersal between ponds during floods",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pondinformer.com/how-do-fish-get-into-lakes/",
+        "title": "How Do Fish Get Into Lakes And Ponds? (7 Ways) - Pond Informer",
+        "query": "fish dispersal between ponds during floods",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pondsinfo.com/how-do-fish-spread-from-pond-to-pond/",
+        "title": "Curious how do fish spread from pond to pond Find out now -",
+        "query": "fish dispersal between ponds during floods",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11955275/",
+        "title": "nih.gov",
+        "query": "tadpoles move between ponds during flooding",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/381363514_Developmental_plasticity_to_desiccation_risk_in_tadpoles_of_a_tropical_inselberg_specialist",
+        "title": "researchgate.net",
+        "query": "tadpoles move between ponds during flooding",
+        "use": "consulted"
+      },
+      {
+        "url": "https://brill.com/view/journals/amre/37/2/article-p179_4.xml?language=en",
+        "title": "brill.com",
+        "query": "tadpoles move between ponds during flooding",
+        "use": "cited"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952816/",
+        "title": "nih.gov",
+        "query": "tadpole dispersal flooded wetlands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/370856739_Hydrology_is_a_major_influence_on_amphibian_abundance_in_a_large_European_floodplain",
+        "title": "researchgate.net",
+        "query": "tadpole dispersal flooded wetlands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/your-council/council-meetings/archive-minutes-and-agendas/2015/2015.05.28-agenda-ordinary-meeting.pdf",
+        "title": "nsw.gov.au",
+        "query": "tadpole dispersal flooded wetlands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://herpetologynotes.org/index.php/hn/article/download/266/211/4003",
+        "title": "herpetologynotes.org",
+        "query": "tadpole dispersal flooded wetlands",
+        "use": "consulted"
+      }
+    ],
+    "uploads": []
+  },
+  "files": [
+    {
+      "path": "draft/section-01.md",
+      "sha256": "37d5a636da32a6a6943e8eb18205b9b928cb298211d80cedda387ccf39a2ddf9",
+      "words": 207,
+      "changed": true,
+      "intentIds": [
+        "60b20f1c",
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 25
+    },
+    {
+      "path": "draft/section-02.md",
+      "sha256": "01f6a29c53febc7e43fe6aede01c76ddb643a4b37f0cc83cea884869d53d3526",
+      "words": 264,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 29
+    },
+    {
+      "path": "draft/section-03.md",
+      "sha256": "dca67e99c399b962a416b98ea7f5c0d8ebfb9134ab2bcf45bb75d16891feea8c",
+      "words": 222,
+      "changed": true,
+      "intentIds": [
+        "60b20f1c",
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 34
+    },
+    {
+      "path": "draft/section-04.md",
+      "sha256": "082d1fd0fc360e17a30666334b531dfadc3c6d0593aefb885f6e47448a8e2419",
+      "words": 190,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 0
+    },
+    {
+      "path": "draft/section-05.md",
+      "sha256": "420f5235e69d792b0c5cbdccac50ebf129be9773d1194ca41c3654df52c7058e",
+      "words": 233,
+      "changed": true,
+      "intentIds": [
+        "60b20f1c",
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 35
+    },
+    {
+      "path": "draft/section-06.md",
+      "sha256": "710232a63e2ecc25a1d7cbd36d7e4f0d58225019b8bd8616a9b08a994e39103c",
+      "words": 187,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-07.md",
+      "sha256": "963389a31b420b3e023883c578474d2fc4d5e0759a7287551ba8f8eab7991437",
+      "words": 115,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-08.md",
+      "sha256": "0fc757167c773d426da6d31968917cdff89cf72bdee546b8144265b22086fa1e",
+      "words": 189,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-09.md",
+      "sha256": "f71e781d9b32e926be14451ad037d9ff31d9c5301982884ad7117745d64b1e86",
+      "words": 196,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 4
+    },
+    {
+      "path": "draft/section-10.md",
+      "sha256": "7c4c04e719ecfbe433137853c49b5d96fe9d7b2b1d1e5ea4e27b2b333e69053e",
+      "words": 286,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 39
+    },
+    {
+      "path": "draft/section-11.md",
+      "sha256": "0c515b4dd24ce713a82b6a50d9f1052b58a923ba13c0967cfa567eb4de3dacf2",
+      "words": 267,
+      "changed": true,
+      "intentIds": [
+        "60b20f1c",
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 24
+    },
+    {
+      "path": "draft/section-12.md",
+      "sha256": "daa7d56198a595c44c0d3d63f73fdf060bff58c8664886f0d50785ee734e2cfc",
+      "words": 203,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 16
+    },
+    {
+      "path": "draft/section-13.md",
+      "sha256": "8158087b2e1183c002abd349e738d9864cbaac1f549d7bdab2e0141034ba0211",
+      "words": 175,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-14.md",
+      "sha256": "b48258985b05c70766773df2942fe26b734e33035b9bbd208e4da63eb7e9e6af",
+      "words": 123,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "drafter · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": 54
+    },
+    {
+      "path": "sauce/art.md",
+      "sha256": "e2ff9637f8b8c07d4aee63971cc2d1fa52fda42a72ca08ab2110ddc6cb21ff48",
+      "words": 520,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/elders.md",
+      "sha256": "a421ae716f2c4b6d311b999723688197b6b8072e45c5a3234e8dcaa8506d5264",
+      "words": 553,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/flip.md",
+      "sha256": "ef830feff339df8b83954959b2318934457a1cdab429a77ead628dd9b372cad4",
+      "words": 753,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/flirt.md",
+      "sha256": "f863def7e40b6230140783b7a5f8113bd5a0816e5df3491a393bea45595f4442",
+      "words": 358,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/jack.md",
+      "sha256": "275a16e75cae19693c34f007f8c31a192cc9cd2a09a7d287707ff73fcd1589d0",
+      "words": 353,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/others.md",
+      "sha256": "26ddc1368a45bfc5d7877dbd9644bb21de970c42655829a54940976a888941ab",
+      "words": 127,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/turtle.md",
+      "sha256": "47e5a42fdb0bacf198dda1c86b24f0b579ad13bf799fe089ae4a6b190ea8f354",
+      "words": 463,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/creatures.md",
+      "sha256": "0581442f1b4647aecb5eb5df0d514026839bdf16b661feab694750261a33e360",
+      "words": 336,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/culture.md",
+      "sha256": "326b0e0dc7afd275d339509b53c2be225f709eed8ef43ab907a9168bc73b7018",
+      "words": 1159,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/genre.md",
+      "sha256": "f16a62c566fc3d7b2a7ee5fa2a91f98a6ad5feaffad79b53a5356e611722b655",
+      "words": 1066,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/map.md",
+      "sha256": "ce8acb943b3615d5203938f599315bea89eecd601a1e211daeca2d09d2f7d661",
+      "words": 430,
+      "changed": true,
+      "intentIds": [
+        "60b20f1c",
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/physics.md",
+      "sha256": "94ca7adf2df2366ff79071eab3434831a4e0c9953b2f211f538f602e44d6eac5",
+      "words": 254,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/plot.md",
+      "sha256": "218e2ae53d2f314317826106d8872be652fb27355bbe6787e996286a3476215b",
+      "words": 447,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/relationships.md",
+      "sha256": "f15a228c8807178b9f2a7bfd338af2bfba1f98d23fe76f3c2928a197afda8dbc",
+      "words": 406,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/style.md",
+      "sha256": "cbff7f44cc8a088cb0dab28489cea25f0a23b92d9d9aa4b93559fc0d44bd643f",
+      "words": 622,
+      "changed": true,
+      "intentIds": [
+        "60b20f1c",
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/timeline.md",
+      "sha256": "01a75849f0a24988d28b5b9ed27c3f323e9e61a444c8d79ed6af80bfa7f783c1",
+      "words": 1482,
+      "changed": true,
+      "intentIds": [
+        "862de32a"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    }
+  ],
+  "runPath": "assistant/runs/2026-12-07T13-06-05-830Z-4617ce11",
+  "traceId": "730de98a79e8cdd14ec190443d2cf558"
+}

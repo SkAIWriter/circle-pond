@@ -1,0 +1,18 @@
+{
+  "createdAt": "2026-12-02T21:36:48.619Z",
+  "fields": {
+    "targetFormat": "illustrated read-aloud storybook, illustration on every other page",
+    "workingTitle": "circle pond",
+    "audienceEducation": "children",
+    "audienceMaturity": "under 8",
+    "targetLength": "the right length to tell the story (about 2,000 words as a guide, in short sections)",
+    "genreAndSubject": "coming of age",
+    "sophistication": "children"
+  },
+  "extraRequiredFields": {},
+  "budget": {
+    "alertUsd": 100,
+    "capUsd": 250
+  },
+  "clonedFrom": "circle pond"
+}

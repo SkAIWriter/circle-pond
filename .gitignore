@@ -1,0 +1,7 @@
+# Written by SkAIWriter on every save to GitHub; edits here are replaced.
+/snapshots/
+/assistant/audio/
+/assistant/images/
+/output/*/builds/
+/output/*/build-*.pdf
+.DS_Store

@@ -1,0 +1,937 @@
+{
+  "format": 1,
+  "version": 6,
+  "committedAt": "2026-12-04T15:36:09.929Z",
+  "changeSetId": "6aa4e0f7-c273-4b18-8049-c3fe4cc2dd33",
+  "baseVersion": 5,
+  "previous": {
+    "version": 5,
+    "sha256": "510d72dc33a0d432df9f1f1aee30b526dd795db5590bb75c8150307beb0b7d85"
+  },
+  "reconstructed": false,
+  "human": {
+    "inputs": [
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-260Z-section-01.md",
+        "sha256": "574e0f71308bbb96e7d59fde744de96bae8c2e20cc98a95770ca456543edc89e",
+        "at": "2026-12-04T13:06:33.262Z",
+        "summary": "Direct edit to the draft: section-01.md",
+        "intentIds": [
+          "fad2d70d"
+        ],
+        "path": "output/v0005/draft/section-01.md",
+        "verbatimWords": 8
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-267Z-section-02.md",
+        "sha256": "7c9213b8d71bb917c1857ea5f304f4a19d8e148c6d8b1a339581d3a3607d1d4e",
+        "at": "2026-12-04T13:06:33.270Z",
+        "summary": "Direct edit to the draft: section-02.md",
+        "intentIds": [
+          "da45870b"
+        ],
+        "path": "output/v0005/draft/section-02.md",
+        "verbatimWords": 89
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-272Z-section-03.md",
+        "sha256": "f03eecaf6b1a1cc709fea38ce9341b9a6cead317beb98b3c126d5f0be2948839",
+        "at": "2026-12-04T13:06:33.274Z",
+        "summary": "Direct edit to the draft: section-03.md",
+        "intentIds": [
+          "f196477a"
+        ],
+        "path": "output/v0005/draft/section-03.md",
+        "verbatimWords": 66
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-275Z-section-04.md",
+        "sha256": "f32bfa74457f2836a3abd2d38b9d73ac27394113d21e514ceb318b5b64b0a5f2",
+        "at": "2026-12-04T13:06:33.275Z",
+        "summary": "Direct edit to the draft: section-04.md",
+        "intentIds": [
+          "cdfc2a02"
+        ],
+        "path": "output/v0005/draft/section-04.md",
+        "verbatimWords": 0
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-277Z-section-05.md",
+        "sha256": "f98c9e4fcc30811dfb95b33746173f17c8749e78d3bb75a313896559481cab14",
+        "at": "2026-12-04T13:06:33.278Z",
+        "summary": "Direct edit to the draft: section-05.md",
+        "intentIds": [
+          "2b53bf2b"
+        ],
+        "path": "output/v0005/draft/section-05.md",
+        "verbatimWords": 81
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-280Z-section-08.md",
+        "sha256": "905df01d20b4f68344a45f80a309c8b67c15b9833af94c66f2e2ba25da7b1a15",
+        "at": "2026-12-04T13:06:33.280Z",
+        "summary": "Direct edit to the draft: section-08.md",
+        "intentIds": [
+          "a9308a08"
+        ],
+        "path": "output/v0005/draft/section-08.md",
+        "verbatimWords": 12
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-281Z-section-09.md",
+        "sha256": "c0b4a882845c5963bb8da1df168691db16c532482763e39664dcf756412aa571",
+        "at": "2026-12-04T13:06:33.282Z",
+        "summary": "Direct edit to the draft: section-09.md",
+        "intentIds": [
+          "3263390e"
+        ],
+        "path": "output/v0005/draft/section-09.md",
+        "verbatimWords": 14
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-283Z-section-10.md",
+        "sha256": "069f5adfa44dc48c9acee2c53cd326f9befca94e5e6caeba2fb3152f5be8257a",
+        "at": "2026-12-04T13:06:33.285Z",
+        "summary": "Direct edit to the draft: section-10.md",
+        "intentIds": [
+          "aebf8667"
+        ],
+        "path": "output/v0005/draft/section-10.md",
+        "verbatimWords": 92
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-286Z-section-06.md",
+        "sha256": "6f55727d59da3aa01943988b56128582068fd4cf0b0eca46735fe135e18aa1bb",
+        "at": "2026-12-04T13:06:33.287Z",
+        "summary": "Direct edit to the draft: section-06.md",
+        "intentIds": [
+          "29fa535f"
+        ],
+        "path": "output/v0005/draft/section-06.md",
+        "verbatimWords": 0
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-288Z-section-11.md",
+        "sha256": "79710bedde4e39c9dca08c658fd66e432516e7089c081afc264907e859c98d61",
+        "at": "2026-12-04T13:06:33.289Z",
+        "summary": "Direct edit to the draft: section-11.md",
+        "intentIds": [
+          "b3c2239c"
+        ],
+        "path": "output/v0005/draft/section-11.md",
+        "verbatimWords": 0
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-290Z-section-13.md",
+        "sha256": "4a59114a536e5fdb9147a6516a0d12592b3d8f4058625cdab54e20bd13ffbc9b",
+        "at": "2026-12-04T13:06:33.291Z",
+        "summary": "Pictures placed or moved: section-13.md",
+        "intentIds": [
+          "649cf076"
+        ],
+        "path": "output/v0005/draft/section-13.md",
+        "verbatimWords": 0
+      },
+      {
+        "kind": "edit",
+        "ref": "author/edits/2026-12-04T13-06-33-292Z-section-14.md",
+        "sha256": "6740309c68471bab64b985960a796b6ccb1e8c0fd2ead86517efe1db2fdfc461",
+        "at": "2026-12-04T13:06:33.292Z",
+        "summary": "Direct edit to the draft: section-14.md",
+        "intentIds": [
+          "242dc140"
+        ],
+        "path": "output/v0005/draft/section-14.md",
+        "verbatimWords": 38
+      }
+    ],
+    "dropped": [],
+    "keptExact": [],
+    "delegations": "# Standing authorizations\n\nWhat the Producer may decide on its own during a merge run, without asking.\nEverything it decides is still only a proposal: you review and approve every\nchange-set before it is committed.\n\nWrite one rule per line. The Producer adds rules here only when you tell it to.\n\n- Make the book the right length to tell the story: the Producer decides the word count and number of sections/spreads.\n",
+    "decisionsAccepted": [
+      "Kept your section 4 lines \"He knows enough to stay safe without them\" and \"He has already learned everything he can from the old fish.\" Your own edit of that section kept them, so your words win over the voice checker's suggestion to trim them.",
+      "Kept the planned facts that Jack and Flirt are partners. Section 9 no longer says it outright (\"Jack with Flirt!\" is gone), but Jack and Flirt meeting nose to nose still implies it.",
+      "Changed Jack's two facts from planned to committed, because section 5 now states them: he swims the coming way, and he'll be a Coming fish. I folded the duplicate ai guess into them.",
+      "Kept art.md's convention that Coming fish swim clockwise with the oak on their right. It is now only an illustrator's consistency choice, since the right-eye line it came from is gone.",
+      "Read Flip becoming \"the youngest elder ever elected\" as a deliberate twist: elder becomes an office, not just an age. No change made.",
+      "Kept \"It is still mostly round\" in section 14 alongside the 8 from section 11. The closing art should still show the loop.",
+      "Kept \"swim deep where its always cool\" for the catfish. Deep pond water is cooler and catfish are bottom-dwellers, so it works as storybook truth even though channel catfish like warm water.",
+      "Kept the turtle snapping bugs off the log and the grown-ups rolling rocks to uncover worms for the little ones. Both are fine storybook licence, and nothing contradicts them.",
+      "Left every picture line and caption exactly as placed, including the \"Fin day\" spelling inside the section 3 and section 5 captions."
+    ],
+    "acceptedAt": "2026-12-04T15:36:09.929Z"
+  },
+  "ai": {
+    "calls": [
+      {
+        "agent": "continuity",
+        "purpose": "sauce-update",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "voice",
+        "purpose": "check",
+        "model": "openai/gpt-6.2-sol",
+        "calls": 1
+      },
+      {
+        "agent": "audience",
+        "purpose": "check",
+        "model": "gemini/gemini-4-hydrogen",
+        "calls": 1
+      },
+      {
+        "agent": "continuity",
+        "purpose": "check",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "continuity",
+        "purpose": "sauce-catchup",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "fact-checker",
+        "purpose": "plan",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "fact-checker",
+        "purpose": "verify",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      },
+      {
+        "agent": "producer",
+        "purpose": "merge-summary",
+        "model": "anthropic/claude-opus-5-5",
+        "calls": 1
+      }
+    ],
+    "ensembles": []
+  },
+  "sources": {
+    "web": [
+      {
+        "url": "https://www.audubon.org/field-guide/bird/belted-kingfisher",
+        "title": "audubon.org",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.allaboutbirds.org/guide/Belted_Kingfisher/lifehistory",
+        "title": "allaboutbirds.org",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.researchgate.net/publication/384484970_The_diet_of_common_kingfisher_Alcedo_atthis_a_comparison_of_classical_nest_sediment_analyses_and_camera_trap_records",
+        "title": "researchgate.net",
+        "query": "kingfisher diet small fish ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.audubon.org/field-guide/bird/green-kingfisher",
+        "title": "audubon.org",
+        "query": "kingfisher diet small fish ponds",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.britannica.com/animal/How-do-kingfishers-catch-prey-from-a-perch",
+        "title": "britannica.com",
+        "query": "how do kingfishers catch fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.smithsonianmag.com/smart-news/how-kingfishers-dive-head-first-into-water-without-getting-concussions-180983214/",
+        "title": "smithsonianmag.com",
+        "query": "how do kingfishers catch fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/animal/Which-kingfishers-dive-headfirst-into-water-for-fish",
+        "title": "britannica.com",
+        "query": "how do kingfishers catch fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://extension.psu.edu/pond-ecology",
+        "title": "psu.edu",
+        "query": "do raccoons catch fish from ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.patersonnj.gov/egov/documents/1648950490_97308.pdf",
+        "title": "patersonnj.gov",
+        "query": "do raccoons catch fish from ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://icwdm.org/identification/inspection/inspection-course/inspection-unit-4d/",
+        "title": "icwdm.org",
+        "query": "do raccoons catch fish from ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://naturalresources.extension.iastate.edu/encyclopedia/raccoons-damage-management",
+        "title": "iastate.edu",
+        "query": "do raccoons catch fish from ponds",
+        "use": "consulted"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/raccoons/",
+        "title": "ucanr.edu",
+        "query": "raccoon predation on koi pond fish",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.cdc.gov/baylisascaris/prevention/index.html",
+        "title": "cdc.gov",
+        "query": "raccoon predation on koi pond fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.tn.gov/twra/wildlife/birds/faq.html",
+        "title": "tn.gov",
+        "query": "raccoon predation on koi pond fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.vt.edu/content/dam/pubs_ext_vt_edu/426/426-045/HORT-126.pdf",
+        "title": "vt.edu",
+        "query": "raccoon predation on koi pond fish",
+        "use": "consulted"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fish_anatomy",
+        "title": "wikipedia.org",
+        "query": "do fish have a heart",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/science/How-does-circulation-in-fish-differ-from-circulation-in-mammals",
+        "title": "britannica.com",
+        "query": "do fish have a heart",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.ck12.org/flexi/life-science/arthropods/do-fish-have-an-open-or-closed-circulatory-system/",
+        "title": "ck12.org",
+        "query": "do fish have a heart",
+        "use": "consulted"
+      },
+      {
+        "url": "https://actascientific.com/ASVS/pdf/ASVS-02-0107.pdf",
+        "title": "actascientific.com",
+        "query": "do fish have a heart",
+        "use": "consulted"
+      },
+      {
+        "url": "https://iastate.pressbooks.pub/aquaticanimalhealth/chapter/3-6-cardiovascular-system/",
+        "title": "pressbooks.pub",
+        "query": "fish heart anatomy two chambers",
+        "use": "consulted"
+      },
+      {
+        "url": "https://bio.libretexts.org/Courses/Hanover_College/Comparative_Anatomy_and_Physiology_of_Animals/10%3A_The_Circulatory_System/10.02%3A_Overview_of_the_Circulatory_System",
+        "title": "libretexts.org",
+        "query": "fish heart anatomy two chambers",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6142174/",
+        "title": "nih.gov",
+        "query": "fish heart anatomy two chambers",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.livescience.com/32168-do-fish-cry.html",
+        "title": "livescience.com",
+        "query": "can fish cry tears",
+        "use": "cited"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340148/",
+        "title": "nih.gov",
+        "query": "can fish cry tears",
+        "use": "consulted"
+      },
+      {
+        "url": "https://science.psu.edu/news/blinking-fish-reveals-clues-how-our-ancestors-evolved-water-land",
+        "title": "psu.edu",
+        "query": "can fish cry tears",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.livescience.com/planet-earth/evolution/weirdo-blinking-fish-could-hold-the-secrets-to-how-our-ancestors-evolved-to-live-on-land-new-study-reveals",
+        "title": "livescience.com",
+        "query": "can fish cry tears",
+        "use": "consulted"
+      },
+      {
+        "url": "http://path.medrounds.org/2006/02/lacrimal-gland-histology.html?m=0",
+        "title": "medrounds.org",
+        "query": "do fish have tear glands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Harderian_gland",
+        "title": "wikipedia.org",
+        "query": "do fish have tear glands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8186739/",
+        "title": "nih.gov",
+        "query": "do fish have tear glands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7559104/",
+        "title": "nih.gov",
+        "query": "do fish have tear glands",
+        "use": "consulted"
+      },
+      {
+        "url": "https://hanoverkoifarms.com/about-koi/kohaku/",
+        "title": "hanoverkoifarms.com",
+        "query": "koi color varieties orange and white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://playitkoi.com/blogs/koi-faqs/kohaku-koi-complete-guide",
+        "title": "playitkoi.com",
+        "query": "koi color varieties orange and white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://support.aquascapeinc.com/hc/en-us/articles/48373578451220-Kohaku-Koi-The-Popular-Fish-in-the-Pond",
+        "title": "aquascapeinc.com",
+        "query": "koi color varieties orange and white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://koistory.com/blog/all-about-the-incredible-kohaku-koi-fish",
+        "title": "koistory.com",
+        "query": "koi color varieties orange and white kohaku",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.aquascapeinc.com/water-gardening/pond-fish/kohaku-koi-the-popular-fish-in-the-pond",
+        "title": "aquascapeinc.com",
+        "query": "orange and white koi variety",
+        "use": "cited"
+      },
+      {
+        "url": "https://www.thekoitank.com/koi-identification.php",
+        "title": "thekoitank.com",
+        "query": "orange and white koi variety",
+        "use": "consulted"
+      },
+      {
+        "url": "https://tranquilityscapes.com/all-about-koi-fish/",
+        "title": "tranquilityscapes.com",
+        "query": "orange and white koi variety",
+        "use": "consulted"
+      },
+      {
+        "url": "https://dainichi.com/koi-color-food/",
+        "title": "dainichi.com",
+        "query": "orange and white koi variety",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.nps.gov/miss/learn/nature/channel-catfish-ictalurus-punctatus-and-flathead-catfish-pylodictis-olivaris.htm",
+        "title": "nps.gov",
+        "query": "catfish barbels whiskers purpose",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.britannica.com/animal/ostariophysan/Fin-spines-and-adipose-fin",
+        "title": "britannica.com",
+        "query": "catfish barbels whiskers purpose",
+        "use": "consulted"
+      },
+      {
+        "url": "https://gf.nd.gov/wildlife-notes/catfish-taste-receptors",
+        "title": "nd.gov",
+        "query": "catfish barbels whiskers purpose",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pressbooks.lib.vt.edu/fishandconservation/chapter/sensory-capabilities-of-fish/",
+        "title": "vt.edu",
+        "query": "catfish barbels whiskers purpose",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/improve-your-property/habitat-management/pond-and-stream-management/ponds-fish-frog-management-1",
+        "title": "mo.gov",
+        "query": "catfish habitat deep cool water pond",
+        "use": "cited"
+      },
+      {
+        "url": "https://file.lacounty.gov/bos/supdocs/62478.pdf",
+        "title": "lacounty.gov",
+        "query": "catfish habitat deep cool water pond",
+        "use": "consulted"
+      },
+      {
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Guidelines-for-Producing-Food-Size-Channel-Catfish.pdf",
+        "title": "tamu.edu",
+        "query": "catfish habitat deep cool water pond",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.fws.gov/species/channel-catfish-ictalurus-punctatus",
+        "title": "fws.gov",
+        "query": "catfish habitat deep cool water pond",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.fws.gov/species/western-pond-turtle-actinemys-marmorata",
+        "title": "fws.gov",
+        "query": "pond turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.denix.osd.mil/dodparc/parc-resources/materials-for-installation-personnel/bmp-western-pond-turtle",
+        "title": "osd.mil",
+        "query": "pond turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Emys_marmorata/",
+        "title": "animaldiversity.org",
+        "query": "pond turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12349971/",
+        "title": "nih.gov",
+        "query": "pond turtle diet insects",
+        "use": "consulted"
+      },
+      {
+        "url": "https://nhnature.org/animal/painted-turtle/",
+        "title": "nhnature.org",
+        "query": "do painted turtles eat bugs while basking",
+        "use": "consulted"
+      },
+      {
+        "url": "https://cosleyzoo.org/midland-painted-turtle/",
+        "title": "cosleyzoo.org",
+        "query": "do painted turtles eat bugs while basking",
+        "use": "consulted"
+      },
+      {
+        "url": "https://longpointlandtrust.ca/painted-turtle/",
+        "title": "longpointlandtrust.ca",
+        "query": "do painted turtles eat bugs while basking",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.iowadnr.gov/news-release/2015-09-08/6-things-you-might-not-know-about-iowas-turtles",
+        "title": "iowadnr.gov",
+        "query": "do painted turtles eat bugs while basking",
+        "use": "consulted"
+      },
+      {
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/tubificid-worms-tubifex-worms",
+        "title": "mo.gov",
+        "query": "do worms live in pond bottom mud fish food",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.thepondguy.com/learning-center/red-worms-in-your-pond-filter/",
+        "title": "thepondguy.com",
+        "query": "do worms live in pond bottom mud fish food",
+        "use": "consulted"
+      },
+      {
+        "url": "https://pondhaven.com/blogs/pond/red-worms-in-water",
+        "title": "pondhaven.com",
+        "query": "do worms live in pond bottom mud fish food",
+        "use": "consulted"
+      },
+      {
+        "url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.105636/Cyprinus_carpio",
+        "title": "natureserve.org",
+        "query": "koi rooting in mud for worms",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.iiseagrant.org/NabInvader/AItoolkit/AI_koi.pdf",
+        "title": "iiseagrant.org",
+        "query": "koi rooting in mud for worms",
+        "use": "consulted"
+      },
+      {
+        "url": "https://seagrant.psu.edu/wp-content/uploads/2025/07/Common-Carp-AIS-factsheet-1.pdf",
+        "title": "psu.edu",
+        "query": "koi rooting in mud for worms",
+        "use": "consulted"
+      },
+      {
+        "url": "https://www.bonniesplants.com/WormsInKoi.html",
+        "title": "bonniesplants.com",
+        "query": "koi rooting in mud for worms",
+        "use": "consulted"
+      }
+    ],
+    "uploads": []
+  },
+  "files": [
+    {
+      "path": "draft/section-01.md",
+      "sha256": "574e0f71308bbb96e7d59fde744de96bae8c2e20cc98a95770ca456543edc89e",
+      "words": 207,
+      "changed": true,
+      "intentIds": [
+        "fad2d70d"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 26
+    },
+    {
+      "path": "draft/section-02.md",
+      "sha256": "7c9213b8d71bb917c1857ea5f304f4a19d8e148c6d8b1a339581d3a3607d1d4e",
+      "words": 263,
+      "changed": true,
+      "intentIds": [
+        "da45870b"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 35
+    },
+    {
+      "path": "draft/section-03.md",
+      "sha256": "f03eecaf6b1a1cc709fea38ce9341b9a6cead317beb98b3c126d5f0be2948839",
+      "words": 222,
+      "changed": true,
+      "intentIds": [
+        "f196477a"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 36
+    },
+    {
+      "path": "draft/section-04.md",
+      "sha256": "f32bfa74457f2836a3abd2d38b9d73ac27394113d21e514ceb318b5b64b0a5f2",
+      "words": 190,
+      "changed": true,
+      "intentIds": [
+        "cdfc2a02"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 0
+    },
+    {
+      "path": "draft/section-05.md",
+      "sha256": "f98c9e4fcc30811dfb95b33746173f17c8749e78d3bb75a313896559481cab14",
+      "words": 233,
+      "changed": true,
+      "intentIds": [
+        "2b53bf2b"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 35
+    },
+    {
+      "path": "draft/section-06.md",
+      "sha256": "6f55727d59da3aa01943988b56128582068fd4cf0b0eca46735fe135e18aa1bb",
+      "words": 187,
+      "changed": true,
+      "intentIds": [
+        "29fa535f"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 0
+    },
+    {
+      "path": "draft/section-07.md",
+      "sha256": "9342f097b62f4f8631a377391ac79c2291ba3dcff03ea5385ded39288952c258",
+      "words": 115,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-08.md",
+      "sha256": "905df01d20b4f68344a45f80a309c8b67c15b9833af94c66f2e2ba25da7b1a15",
+      "words": 189,
+      "changed": true,
+      "intentIds": [
+        "a9308a08"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 3
+    },
+    {
+      "path": "draft/section-09.md",
+      "sha256": "c0b4a882845c5963bb8da1df168691db16c532482763e39664dcf756412aa571",
+      "words": 196,
+      "changed": true,
+      "intentIds": [
+        "3263390e"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 4
+    },
+    {
+      "path": "draft/section-10.md",
+      "sha256": "069f5adfa44dc48c9acee2c53cd326f9befca94e5e6caeba2fb3152f5be8257a",
+      "words": 286,
+      "changed": true,
+      "intentIds": [
+        "aebf8667"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 40
+    },
+    {
+      "path": "draft/section-11.md",
+      "sha256": "79710bedde4e39c9dca08c658fd66e432516e7089c081afc264907e859c98d61",
+      "words": 267,
+      "changed": true,
+      "intentIds": [
+        "b3c2239c"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 24
+    },
+    {
+      "path": "draft/section-12.md",
+      "sha256": "33dd03b546bf0ca24fcceabc99f50bedd409de9e3867cf3c8a776ea00ea09d28",
+      "words": 203,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "draft/section-13.md",
+      "sha256": "4a59114a536e5fdb9147a6516a0d12592b3d8f4058625cdab54e20bd13ffbc9b",
+      "words": 175,
+      "changed": true,
+      "intentIds": [
+        "649cf076"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 28
+    },
+    {
+      "path": "draft/section-14.md",
+      "sha256": "6740309c68471bab64b985960a796b6ccb1e8c0fd2ead86517efe1db2fdfc461",
+      "words": 123,
+      "changed": true,
+      "intentIds": [
+        "242dc140"
+      ],
+      "writtenBy": [
+        "author"
+      ],
+      "authorSharePercent": 54
+    },
+    {
+      "path": "sauce/art.md",
+      "sha256": "32ee92083d12a1de9bcb9440ec6a821029495c7d0fff6a93ae8d6ddf15433758",
+      "words": 471,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/elders.md",
+      "sha256": "a421ae716f2c4b6d311b999723688197b6b8072e45c5a3234e8dcaa8506d5264",
+      "words": 553,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/flip.md",
+      "sha256": "315b37cff68e0f66ee7c0ae74ececd944b3df8901629651d6d3dc0247a1f6cc9",
+      "words": 730,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/flirt.md",
+      "sha256": "18ae72a8872a304267c79033a2eff5d775355ddaa51a5c7883eb82df257de288",
+      "words": 358,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/jack.md",
+      "sha256": "6ad15cf4a8c2b3a18ed81a8b11c99a7e89d831613790e8d22d841e1d971d786d",
+      "words": 353,
+      "changed": true,
+      "intentIds": [
+        "2b53bf2b",
+        "3263390e"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/others.md",
+      "sha256": "42b2ee0a6d89493eb4d09621e2fd70a1962695362792c2470f11b669a7609c03",
+      "words": 127,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/characters/turtle.md",
+      "sha256": "47e5a42fdb0bacf198dda1c86b24f0b579ad13bf799fe089ae4a6b190ea8f354",
+      "words": 463,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/creatures.md",
+      "sha256": "2956a6fde9c45fc4ac71b59b60b011b1731b38bcd370c7a6f2fd25ac8119963f",
+      "words": 336,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/culture.md",
+      "sha256": "26839154506aeab2ea980b1093cbbf424499686c661bedc994457194e6a62b63",
+      "words": 1159,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/genre.md",
+      "sha256": "13b4cd2026759c55b1baf7e5bcad263715b520f87e4c4a041e6c7d924e23a681",
+      "words": 1023,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/map.md",
+      "sha256": "278309fbb7da84e014691381ef3a79cca7f6184b9d7fbbbdecec01f7fff86758",
+      "words": 430,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/physics.md",
+      "sha256": "94ca7adf2df2366ff79071eab3434831a4e0c9953b2f211f538f602e44d6eac5",
+      "words": 254,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/plot.md",
+      "sha256": "377392d6ffdfb669ba1c554296c690d92510c713bcedf85d8d27fecaf078c22f",
+      "words": 447,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/relationships.md",
+      "sha256": "f15a228c8807178b9f2a7bfd338af2bfba1f98d23fe76f3c2928a197afda8dbc",
+      "words": 406,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/style.md",
+      "sha256": "da73cc6598f5418320ce5b2b44fc28d09d0e4edb30ca525c9ffaf72c054bb867",
+      "words": 510,
+      "changed": true,
+      "intentIds": [
+        "b3c2239c",
+        "f196477a",
+        "cdfc2a02",
+        "2b53bf2b",
+        "29fa535f",
+        "a9308a08",
+        "3263390e",
+        "da45870b"
+      ],
+      "writtenBy": [
+        "continuity · anthropic/claude-opus-5-5"
+      ],
+      "authorSharePercent": null
+    },
+    {
+      "path": "sauce/timeline.md",
+      "sha256": "eded03ca2579e7f6685d114913bd8f8cf3694b49fb1c8907f1cdf05a8736431c",
+      "words": 1482,
+      "changed": false,
+      "intentIds": [],
+      "writtenBy": [],
+      "authorSharePercent": null
+    }
+  ],
+  "runPath": "assistant/runs/2026-12-04T15-25-33-223Z-6aa4e0f7",
+  "traceId": "ec9c580e4c496ac653ef395a5eb96766"
+}

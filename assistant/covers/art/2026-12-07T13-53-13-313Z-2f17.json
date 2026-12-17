@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07T13-53-13-313Z-2f17",
+  "model": "gemini/gemini-3-pro-image",
+  "design": "a bird'd eye view of a roughly circular pond with a large island where there's a large tree.  A log joins the shore to the island, two orange and white fish can be seen in the water",
+  "note": "",
+  "from": null,
+  "references": [
+    "torn-fin-at-rock-9aa6",
+    "pond-from-above-29ea"
+  ],
+  "prompt": "Paint one single, continuous, seamless painting, 10.4894 inches wide by 8.06 inches tall. It will be printed as a book's wraparound cover, but paint it as one unbroken scene, like a single canvas: no panels, frames, borders, bands, strips, seams, blocks of flat colour or changes of style anywhere. Sky, sea, land and light flow freely across the whole width.\n\nFor your composition only (do not mark these anywhere): the right 49% of the picture becomes the front cover, so put the main subject there; a narrow vertical line of the scene about 49% from the left edge becomes the spine; the left 49% becomes the back cover. The outer 0.125 inches on every edge is trimmed off, so carry the painting right to the edges and keep nothing important there.\n\nPaint no words, letters, numbers, logos or barcodes. Type is set over the painting afterwards: the title, a subtitle near the top of the front and the author's name near its bottom, and a paragraph on the back. Let the painting be naturally quieter where they go (open sky, still water, soft shadow), painted with the same brushwork as the rest, and quieter again at the bottom right of the back, where the barcode goes.\n\nMake the front strong on its own: it is seen as a small thumbnail in shops.\n\nThe book's art style: Soft watercolor, warm greens and golds, gentle ink lines\n\nThe attached pictures are illustrations from the book. Keep its characters looking the same and match their style.\n\nThe author's design for this cover:\n\na bird'd eye view of a roughly circular pond with a large island where there's a large tree.  A log joins the shore to the island, two orange and white fish can be seen in the water",
+  "file": "assistant/covers/art/2026-12-07T13-53-13-313Z-2f17.jpg",
+  "mime": "image/jpeg",
+  "width": 4800,
+  "height": 3584,
+  "at": "2026-12-07T13:53:13.319Z",
+  "authorRef": "author/covers/2026-12-07T13-52-32-854Z-cover.md"
+}
